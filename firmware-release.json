@@ -1,0 +1,9 @@
+{
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.2.0/AFoot-D350-main-20261224.bin",
+  "size": 2338428,
+  "version": "D350-20261224",
+  "releaseNotes": "与 App 0.2.0 同步：矢量道路渲染遇到 OSM 跳跃段自动断线，修复地图上凭空横插的假路。",
+  "sha256": "eff50a931361c896728a6bc0ec4c12306a5f712c2f33619a2310b86922c77fe1",
+  "publishedAt": "2026-12-24",
+  "latestVersion": "0.2.0"
+}
