@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.2.0",
-  "versionCode": 2,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.2.0/AFoot-0.2.0-arm64.apk",
-  "sha256": "4c8fe99b53f0434dc39e3ce523fbc8edb08e5d09e8d7b17840d7204f0264a54b",
-  "size": 172201517,
-  "releaseNotes": "0.2.0：四川全省高清离线地图内置；其他省市地图可在设置→离线地图管理按需下载；删除道路自行车道图标并修复道路凭空横插交叉；设置→App 更新与码表固件更新均可从 GitHub 检测并下载。",
-  "publishedAt": "2026-12-24"
+  "latestVersion": "0.3.0",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.0/AFoot-0.3.0-arm64.apk",
+  "sha256": "3ad1e480c0730cb7e95e76206d67b0d84159a9f83b5d5e3a37b33a2e6acb29f7",
+  "size": 296454489,
+  "releaseNotes": "0.3.0：App 默认内置成都及郊区 z12–15 高清离线地图与全国 z0–8 低精度兜底底图（出川不再灰屏）；四川其余地区保持 z12；修复道路渲染与地图相关 bug；继续优化地图交互与稳定性。",
+  "publishedAt": "2026-12-25"
 }
