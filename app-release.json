@@ -1,0 +1,9 @@
+{
+  "latestVersion": "0.2.0",
+  "versionCode": 2,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.2.0/AFoot-0.2.0-arm64.apk",
+  "sha256": "4c8fe99b53f0434dc39e3ce523fbc8edb08e5d09e8d7b17840d7204f0264a54b",
+  "size": 172201517,
+  "releaseNotes": "0.2.0：四川全省高清离线地图内置；其他省市地图可在设置→离线地图管理按需下载；删除道路自行车道图标并修复道路凭空横插交叉；设置→App 更新与码表固件更新均可从 GitHub 检测并下载。",
+  "publishedAt": "2026-12-24"
+}
