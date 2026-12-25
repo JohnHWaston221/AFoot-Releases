@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.3",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.3/AFoot-0.3.3-arm64.apk",
-  "sha256": "898eb0faa08e7e25710816b96d1e519504da95f362ba056d208ee216ce5a433d",
-  "size": 296847889,
-  "releaseNotes": "0.3.3：新增「设置 → 歌曲传输」——手机选 mp3/wav，码表用自带 WiFi 直接拉取到 /music 本地播放（需码表固件 D361+，手机与码表同一 WiFi/热点）；离线地图省包目录更新为 34 省全部上线，可按需下载、单独删除；其他细节修复。",
+  "latestVersion": "0.3.4",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.4/AFoot-0.3.4-arm64.apk",
+  "sha256": "e23e32d4187b760036b65c294bf69d143735bac3f0ade84748d69a62c7fd1ecf",
+  "size": 391301595,
+  "releaseNotes": "0.3.4：底图全面切换离线 MapLibre 原生渲染（不再联网拉任何在线瓦片/样式）——随包内置成都及郊区 z12–15 + 全国 z0–8 低精度兜底矢量包、中文 SDF 字形、高德风离线样式（含车道标线层与路面材质）；离线地图管理改为按省 .pmtiles 省包（AFoot-Maps pmtiles-v1）：按需下载、进度显示、单独删除、下载后立即生效无需重启；路线规划页与表盘小地图同步适配离线 MapLibre；旧自绘底图仅保留应急回退开关（默认关闭）。",
   "publishedAt": "2026-12-25"
 }
