@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.4",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.4/AFoot-0.3.4-arm64.apk",
-  "sha256": "e23e32d4187b760036b65c294bf69d143735bac3f0ade84748d69a62c7fd1ecf",
-  "size": 391301595,
-  "releaseNotes": "0.3.4：底图全面切换离线 MapLibre 原生渲染（不再联网拉任何在线瓦片/样式）——随包内置成都及郊区 z12–15 + 全国 z0–8 低精度兜底矢量包、中文 SDF 字形、高德风离线样式（含车道标线层与路面材质）；离线地图管理改为按省 .pmtiles 省包（AFoot-Maps pmtiles-v1）：按需下载、进度显示、单独删除、下载后立即生效无需重启；路线规划页与表盘小地图同步适配离线 MapLibre；旧自绘底图仅保留应急回退开关（默认关闭）。",
-  "publishedAt": "2026-12-25"
+  "latestVersion": "0.3.5",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.5/AFoot-0.3.5-arm64.apk",
+  "sha256": "75ccfec5daa4a476271e9843e3c429e7b6e1edb1b2aed1751cf1f33f66ceac73",
+  "size": 383516111,
+  "releaseNotes": "0.3.5：底图按用户要求恢复原样——去掉全部车道线/斑马线/停止线/箭头/导流线/自行车道绿线/路标图标与路面沥青灰改色，回到 34 层高德风原配色（黄主干道+白支路、无标线无图标）；成都离线包重打为无标线版（40.4MB，z12–15 市域及近郊）；离线地图管理省包目录补齐到 34/34 全量（新增台湾 z13–15 省包，共 41,158 张瓦片、137.8MB，AFoot-Maps pmtiles-v1），按需下载/进度/单独删除；离线 MapLibre 原生渲染、中文 SDF 字形、路书续骑同步等功能不变。",
+  "publishedAt": "2026-12-26"
 }
