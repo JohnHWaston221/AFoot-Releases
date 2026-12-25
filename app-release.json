@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.1",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.1/AFoot-0.3.1-arm64.apk",
-  "sha256": "13caca2e486946552c8c6e4dce32975479da4c9cb94439f8ba695be3c7a18724",
-  "size": 296847705,
-  "releaseNotes": "0.3.1：彻底移除在线栅格底图（全部改为自研离线矢量图）；离线地图改为分省 z15 包，按需下载可单独删除并显示真实大小；新增路书同步/删除同步/续骑；App 更新检查优先 api.github.com 并支持断点续传与缓存；修复地图与稳定性问题。",
+  "latestVersion": "0.3.2",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.2/AFoot-0.3.2-arm64.apk",
+  "sha256": "f15d70668c2e6a830a4a29ddc6db7ce62b23c029b3def76f87b3f7d1ca41bb4e",
+  "size": 296847793,
+  "releaseNotes": "0.3.2：离线地图管理修复——尚未发布的省份显示「即将上线」置灰（并按 GitHub packs-v2 实际已发布清单自动刷新，后续新省包上线无需再更新 App 即可下载）；删除离线包失败不再静默而是提示原因；下载失败给出可读原因（手机存储空间不足/网络连接失败）；内置最新已发布省包目录与真实大小。",
   "publishedAt": "2026-12-25"
 }
