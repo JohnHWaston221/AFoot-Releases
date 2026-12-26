@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.5",
-  "versionCode": 8,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.5/AFoot-0.3.5-arm64.apk",
-  "sha256": "75ccfec5daa4a476271e9843e3c429e7b6e1edb1b2aed1751cf1f33f66ceac73",
-  "size": 383516111,
-  "releaseNotes": "0.3.5：底图按用户要求恢复原样——去掉全部车道线/斑马线/停止线/箭头/导流线/自行车道绿线/路标图标与路面沥青灰改色，回到 34 层高德风原配色（黄主干道+白支路、无标线无图标）；成都离线包重打为无标线版（40.4MB，z12–15 市域及近郊）；离线地图管理省包目录补齐到 34/34 全量（新增台湾 z13–15 省包，共 41,158 张瓦片、137.8MB，AFoot-Maps pmtiles-v1），按需下载/进度/单独删除；离线 MapLibre 原生渲染、中文 SDF 字形、路书续骑同步等功能不变。",
-  "publishedAt": "2026-12-26"
+  "latestVersion": "0.3.6",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.6/AFoot-0.3.6-arm64.apk",
+  "sha256": "38f03ab352c2fb8484df7a582b79eb8437552efd5aab8d0d63cf458eb4583587",
+  "size": 383647535,
+  "releaseNotes": "0.3.6：Wi-Fi 推送路书（路线页新增「Wi-Fi 推送路书」按钮——手机本机托管 AFRX v1 路书并经 BLE 0x0F 通知码表自带 Wi-Fi 拉取校验落盘，需固件含 WIFI-2）；路书同步增强（新建保存自动同步码表、离线删除待同步队列上电自动补发）；轨迹回放重写（按实测时钟推进、地图轨迹增量更新不整页重建）；胎压显示（表盘可加前/后轮胎压两格并支持低压红/高压橙提示，传感器页支持目标胎压±报警范围、通用蓝牙胎压被动解析与 ANT+ TPMS Page1 识别、模拟注入）。",
+  "publishedAt": "2026-12-27"
 }
