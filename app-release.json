@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.25",
-  "versionCode": 27,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk",
+  "latestVersion": "0.3.26",
+  "versionCode": 28,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk"
   ],
-  "sha256": "7f95dcb6689e51c01da12acd2595b71c89aad0f50e7da78819ec465dd99cda3c",
-  "size": 151112921,
-  "releaseNotes": "0.3.25（2026-12-28 地图卡顿/详情页/分享/速度漂移修复）：1) 地图卡顿治理：离线瓦片改为回环服务原样透传 gzip（Content-Encoding: gzip），不再在 UI 线程逐个解压；瓦片 LRU 缓存 192→512；样式 URL 带代次参数 v 防旧缓存，瓦片返回可缓存头；2) 地图页离屏 Tab 不再构建 6000 行页面、不订阅罗盘、不做 4 秒高精度定位轮询；罗盘朝向更新限流 4Hz；定位 puck 仅在位置变化时更新圆点；3) 地图初始缩放与旧版一致（16 级，轨迹回放 13 级）；4) 骑行详情页顶部只保留一个「分享」按钮，去掉乱码标题与地图/CSV/GPX/FIT/TCX 一排图标；点分享直接调起系统分享面板发送文本摘要，不在应用目录生成任何文件；5) 详情页数据补齐并常显：平均/最大心率、平均/最大踏频、最高/最低海拔、累计爬升/下降、VAM、平均/最大坡度、卡路里、平均/最大功率、NP、IF、TSS、W/kg、移动/静止时间、负荷、左右平衡、温度；6) 详情页下方新增多图表：海拔剖面、累计爬升（起点→终点）、按距离的速度/心率/功率/踏频/温度曲线、每公里平均速度柱状图 + 每公里分段表；7) 空记录拦截：2–15 秒 0 里程且无传感器数据的误触记录不入库并提示；8) 静止速度漂移治理：定位精度差（>8m，室内 WiFi/基站）不再采信 GPS 上报速度，改用 2–7 秒窗口位移核验并需连续确认，躺床上不再飘 13.6 km/h，也不累计漂移里程。",
+  "sha256": "6a4ca112f1ee4f8cf6744f216d105334021e1c09f1ce4b7d604453b37ea2ed3c",
+  "size": 151112969,
+  "releaseNotes": "0.3.26（2026-12-28 地图卡死/缩放失效/地图自移动/导航乱画修复）：1) 地图卡死根因修复：MapLibre 模式下不再订阅设备罗盘（旧逻辑每 250ms setState 重建整页 6000 行+原生地图视图）；2) 缩放按钮修复：MapLibre 开启相机位置跟踪 trackCameraPosition，放大缩小改用 zoomIn/zoomOut，不再点了没反应；3) 地图不再自己移动：用户手动拖动后迟到的首次定位不再把镜头猛拉走，跟随模式静止时 GPS 抖动小于 2.5m 不拽镜头，并关闭原生罗盘控件避免压住按钮；4) 底图 POI 图标（厕所/医院/餐厅/KFC/商店等）重新可点：点击原生瓦片 POI 弹出信息卡（名称/分类/距我多远）并有「导航去这里」按钮；5) 路线乱画修复：人偏离路线超过 10m 时导航蓝线直接从路上最近点开始，不再从当前位置拉直线横插进主路；6) 算路少绕远：推荐路线按里程优先选更短的方案（8% 内再比耗时），离线算路第一条改为最短路线。",
   "publishedAt": "2026-12-28"
 }
