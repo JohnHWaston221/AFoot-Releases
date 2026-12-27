@@ -1,9 +1,14 @@
 {
-  "latestVersion": "0.3.21",
-  "versionCode": 24,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.21/AFoot-0.3.21-arm64.apk",
-  "sha256": "7e45b14fd0b31acd47756e156588f02ec365ec7a2a22660503708cc0d1a2ac27",
-  "size": 151004129,
-  "releaseNotes": "0.3.21（2026-12-27 地图修复）：1) 修“进地图就卡死”：不再每次启动/省包 reload 把两个 40MB 内置底图包从 APK 全量读入内存，并去掉拖动/缩放后全量重建全部 POI 叠加层的卡顿源；2) 底图路面恢复原来高德风沥青灰（#5A5A5A~#6E6E6E，按道路等级亮度+宽度+深灰 casing），路名改白字深色描边保证沥青路上清晰；3) 0.3.19 起支持 8 路分段并发更新下载。",
+  "latestVersion": "0.3.23",
+  "versionCode": 25,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.23/AFoot-0.3.23-arm64.apk",
+  "apkMirrors": [
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.23/AFoot-0.3.23-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.23/AFoot-0.3.23-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.23/AFoot-0.3.23-arm64.apk"
+  ],
+  "sha256": "5d24728f728dfd4415acfcd66a5d14a4e4d18fae308268a2b15f37809694d67c",
+  "size": 151040341,
+  "releaseNotes": "0.3.23（2026-12-27 地图/数据/路书大修）：1) 地图卡死修复：骑行表盘页与地图页不再同时各挂一张原生 MapLibre 地图（离屏 Tab 释放原生地图，此前是两张原生地图同时渲染把手机拖死）；2) 恢复公共设施图标：医院/学校/餐饮/酒店/停车/商店/公园/银行/厕所/维修/运动/火车站/地铁/公交/加油/警务（z15 起显示图标，z15.5 起带名称），不再只剩灰点；3) 细节与图标增强：z15 起恢复公共设施图标+名称（之前图标全无、名称要 z16 才出），修复 POI 层过滤掉的红绿灯/斑马线误占位，主次干道配色与路名描边重新校准；4) 更新下载提速：清单带多镜像（ghproxy.net / gh-proxy / ghfast），下载前并发测速自动选最快线路，仍保留 8 路分段并发；5) 默认主题改为白色浅色（不再默认夜间），旧硬编码深色块全部按主题适配；6) 数据页：骑行日历置顶、统计改为分行对齐的大字卡片（总里程/骑行次数/移动时间/均速/累计爬升/最长单次/最高速度）+ 个人纪录两列分行；7) 骑行详情：顶部显示该次骑行的地图与轨迹，下方按 iGPSPORT 风格分行展示数据（新增爬升速度 VAM、平均坡度、累计下降、NP、IF、TSS、左/右平衡、W/kg 等），再往下保留海拔/速度/心率/功率图表；8) 路书：排序新增「最早创建」「爬升由高到低/低到高」，每行最左显示路线预览缩略图（小地图底+路线折线+起终点）。",
   "publishedAt": "2026-12-27"
 }
