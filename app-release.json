@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.12",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.12/AFoot-0.3.12-arm64.apk",
-  "sha256": "18e38386cea7228c30d77589ba74481c5f14170aecb99da3ab1a149f35f79b35",
-  "size": 383781063,
-  "releaseNotes": "0.3.12（用户 17:52–18:05 决定）：① 撤销「地图自动下载省包」（方案 A，用户认为与手动下无区别）、撤销「码表查找/定位」（APP-FIND-DEVICE-1）；② 我的→地图与算路 删除旧项：「地图信息密度」下拉、「旧自绘底图应急回退」开关（底图固定走离线 MapLibre，代码里 legacy 回退判断一并删除）；③ 沿用 0.3.11：出川省包提示与手动下载（点提示条加载当前省省包）、我的页二级设置、超远算路预检、App 内直接安装。",
+  "latestVersion": "0.3.13",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.13/AFoot-0.3.13-arm64.apk",
+  "sha256": "d3a6be11d89be6ed5db6547ab4a0625249ffe3c3faddd24a1e7c5dbdac500141",
+  "size": 383781059,
+  "releaseNotes": "0.3.13（2026-12-27 19:xx 真机反馈修复）：① 我的页全部条目统一卡片框；② App 更新从帮助与支持拆出为独立卡片（检查更新/下载校验/直装）；③ Android 安装不再回退系统分享面板，失败给明确原因；④ 下载低速看门狗(8KB/s×20s)+.part 续传（修 50% 涓流假死）；⑤ 地图/路书/实时地图预览 _mlHex 颜色字节序修复（定位点不再变品红）；⑥ 含 0.3.12 全部内容。",
   "publishedAt": "2026-12-27"
 }
