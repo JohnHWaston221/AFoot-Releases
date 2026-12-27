@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.24",
-  "versionCode": 26,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.24/AFoot-0.3.24-arm64.apk",
+  "latestVersion": "0.3.25",
+  "versionCode": 27,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.24/AFoot-0.3.24-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.24/AFoot-0.3.24-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.24/AFoot-0.3.24-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.25/AFoot-0.3.25-arm64.apk"
   ],
-  "sha256": "ca27f6c039c6b5864c099abc522717418c4541662b82b750a09fa710861ceeeb",
-  "size": 151047321,
-  "releaseNotes": "0.3.24（2026-12-27 地图画面回归旧版 1:1）：1) 离线 MapLibre 样式不再另写一套，逐条按旧版自绘底图 vector_map_layer.dart 规则重译：水系 #A6C8E4、林地 #B4D8AC、用地 6 类原配色、道路非沥青（橙黄/白路网+灰路缘）与 z14.1 起沥青灰路面、分级线宽与各 zoom 显隐、建筑 z15 起米色+描边、铁路深灰底+白色节段虚线；2) 公共设施图标全部补回并恢复旧版配色与出现时机（z14.2 起按分类 14.2~16.0 逐级出现，22 个分类补齐交通设施/红绿灯/地铁出入口/快递驿站），名称旧规则（z15.2 前仅高优先级显示、16 起字号 11.2）；3) 地名/路名/水系名恢复旧版字号与配色规则（地名 14*scale #30343B、路名 #4A4F57、水系 #235E8C）；4) 全国低缩放兜底同步旧版配色；5) 骑行详情页 320px 大字体下顶部大数字不再溢出（FittedBox 缩放）；6) 骑行详情页小地图被上层页面盖住时暂停渲染，避免两张原生地图同时活跃。",
-  "publishedAt": "2026-12-27"
+  "sha256": "7f95dcb6689e51c01da12acd2595b71c89aad0f50e7da78819ec465dd99cda3c",
+  "size": 151112921,
+  "releaseNotes": "0.3.25（2026-12-28 地图卡顿/详情页/分享/速度漂移修复）：1) 地图卡顿治理：离线瓦片改为回环服务原样透传 gzip（Content-Encoding: gzip），不再在 UI 线程逐个解压；瓦片 LRU 缓存 192→512；样式 URL 带代次参数 v 防旧缓存，瓦片返回可缓存头；2) 地图页离屏 Tab 不再构建 6000 行页面、不订阅罗盘、不做 4 秒高精度定位轮询；罗盘朝向更新限流 4Hz；定位 puck 仅在位置变化时更新圆点；3) 地图初始缩放与旧版一致（16 级，轨迹回放 13 级）；4) 骑行详情页顶部只保留一个「分享」按钮，去掉乱码标题与地图/CSV/GPX/FIT/TCX 一排图标；点分享直接调起系统分享面板发送文本摘要，不在应用目录生成任何文件；5) 详情页数据补齐并常显：平均/最大心率、平均/最大踏频、最高/最低海拔、累计爬升/下降、VAM、平均/最大坡度、卡路里、平均/最大功率、NP、IF、TSS、W/kg、移动/静止时间、负荷、左右平衡、温度；6) 详情页下方新增多图表：海拔剖面、累计爬升（起点→终点）、按距离的速度/心率/功率/踏频/温度曲线、每公里平均速度柱状图 + 每公里分段表；7) 空记录拦截：2–15 秒 0 里程且无传感器数据的误触记录不入库并提示；8) 静止速度漂移治理：定位精度差（>8m，室内 WiFi/基站）不再采信 GPS 上报速度，改用 2–7 秒窗口位移核验并需连续确认，躺床上不再飘 13.6 km/h，也不累计漂移里程。",
+  "publishedAt": "2026-12-28"
 }
