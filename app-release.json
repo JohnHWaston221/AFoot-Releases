@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.14",
-  "versionCode": 17,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.14/AFoot-0.3.14-arm64.apk",
-  "sha256": "5fc54f74e77c4699d9496b908d42bf7083f8eaf3caa8a28a8a63fccfd40fae0e",
-  "size": 383846595,
-  "releaseNotes": "0.3.14（2026-12-27 骑行页改版）：① 开始骑行后整页变成表盘（默认预设表盘一），左右滑切换其他已保存表盘（同码表翻页逻辑），底部导航栏保留；② 骑行中再点底部「开始骑行」弹小面板：暂停/继续骑行、结束骑行（含确认）；③ 暂停时页面顶部提示继续/结束入口；④ 含 0.3.13 全部（我的页卡片化、App 更新独立、直装不回退分享、低速看门狗、_mlHex 修复）。",
+  "latestVersion": "0.3.15",
+  "versionCode": 18,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.15/AFoot-0.3.15-arm64.apk",
+  "sha256": "7658652ff558ffd679ce085eb7dcadf24a2218ec79a44703bae76e5d7930660c",
+  "size": 383846599,
+  "releaseNotes": "0.3.15（2026-12-27 地图黑块根因修复）：MapLibre 定位 puck sprite（48×48 me-puck/me-avatar）的 iconSize 之前误写成 20/18（MapLibre 是相对 sprite 原尺寸倍率），把 48px 图放大到 960/864px 盖满屏幕形成像素黑块；改为 20/48、18/48（约 20/18 逻辑像素）。含 0.3.14 全部（骑行页整页表盘、暂停/继续/结束面板、旧 APK 清理）与 0.3.13 全部（我的页卡片化、App 更新独立、直装不回退分享、_mlHex 修复、低速看门狗）。",
   "publishedAt": "2026-12-27"
 }
