@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.26",
-  "versionCode": 28,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk",
+  "latestVersion": "0.3.27",
+  "versionCode": 29,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.27/AFoot-0.3.27-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.26/AFoot-0.3.26-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.27/AFoot-0.3.27-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.27/AFoot-0.3.27-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.27/AFoot-0.3.27-arm64.apk"
   ],
-  "sha256": "6a4ca112f1ee4f8cf6744f216d105334021e1c09f1ce4b7d604453b37ea2ed3c",
+  "sha256": "dd5270ddb3ac17a997633bb3bb5c1a640bea817554f5d3fbeddd67a61b3e4cec",
   "size": 151112969,
-  "releaseNotes": "0.3.26（2026-12-28 地图卡死/缩放失效/地图自移动/导航乱画修复）：1) 地图卡死根因修复：MapLibre 模式下不再订阅设备罗盘（旧逻辑每 250ms setState 重建整页 6000 行+原生地图视图）；2) 缩放按钮修复：MapLibre 开启相机位置跟踪 trackCameraPosition，放大缩小改用 zoomIn/zoomOut，不再点了没反应；3) 地图不再自己移动：用户手动拖动后迟到的首次定位不再把镜头猛拉走，跟随模式静止时 GPS 抖动小于 2.5m 不拽镜头，并关闭原生罗盘控件避免压住按钮；4) 底图 POI 图标（厕所/医院/餐厅/KFC/商店等）重新可点：点击原生瓦片 POI 弹出信息卡（名称/分类/距我多远）并有「导航去这里」按钮；5) 路线乱画修复：人偏离路线超过 10m 时导航蓝线直接从路上最近点开始，不再从当前位置拉直线横插进主路；6) 算路少绕远：推荐路线按里程优先选更短的方案（8% 内再比耗时），离线算路第一条改为最短路线。",
+  "releaseNotes": "0.3.27（2026-12-28 地图卡死/缩放失效/地图自移动/导航乱画修复）：1) 地图卡死根因修复：MapLibre 模式下不再订阅设备罗盘（旧逻辑每 250ms setState 重建整页 6000 行+原生地图视图）；2) 缩放按钮修复：MapLibre 开启相机位置跟踪 trackCameraPosition，放大缩小改用 zoomIn/zoomOut，不再点了没反应；3) 地图不再自己移动：用户手动拖动后迟到的首次定位不再把镜头猛拉走，跟随模式静止时 GPS 抖动小于 2.5m 不拽镜头，并关闭原生罗盘控件避免压住按钮；4) 底图 POI 图标（厕所/医院/餐厅/KFC/商店等）重新可点：点击原生瓦片 POI 弹出信息卡（名称/分类/距我多远）并有「导航去这里」按钮；5) 路线乱画修复：人偏离路线超过 10m 时导航蓝线直接从路上最近点开始，不再从当前位置拉直线横插进主路；6) 算路少绕远：推荐路线按里程优先选更短的方案（8% 内再比耗时），离线算路第一条改为最短路线；7) 骑行数据页顶部去掉分享按钮：不再生成 ride_overview_*.csv 总览文件，只保留单次骑行详情页的分享。",
   "publishedAt": "2026-12-28"
 }
