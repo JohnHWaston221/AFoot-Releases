@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.30",
-  "versionCode": 32,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk",
+  "latestVersion": "0.3.31",
+  "versionCode": 33,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.31/AFoot-0.3.31-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.31/AFoot-0.3.31-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.31/AFoot-0.3.31-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.31/AFoot-0.3.31-arm64.apk"
   ],
-  "sha256": "009fa4af83c32e63d366c8526af53c0416101b95d9cc29ea6346dd3c02e714ab",
-  "size": 151627997,
-  "releaseNotes": "0.3.30（2026-12-28 底图三修：POI 图标与名称 + 地铁连续线 + 全国低缩放兜底）：1) 放大地标图标消失/点开无名：POI 图层改为仅画有 name 的要素（数据里 15%-45% 的 poi 无名称，画出来点开只能显示未命名），图标出现即同时显示名称（不再按类别优先级延迟到 z16 才给餐厅/厕所出名字），点击必有名字；2) 地铁双股且与马路交叉：瓦片 rail 层排除 rail=2（OSM 地铁双线/地下线会成两股并穿过马路），改由 metro.json 16 条线路生成连续地铁线（白底描边 + 官方线路色，z>=12，与旧版自绘一致）；3) 缩小时其他省一片空白/一条路都没有：样式 afoot 源加动态 bounds（回环服务按已加载包头注入），afoot_low 限全国覆盖范围，消除低缩放满屏无效 z12 请求占满队列；内置底图解包版本升 v2 并校验 PMTiles 头完整性后复用；4) 保留 0.3.29 道路线宽/过街算路与 0.3.28 防卡死全部修复。安装后请真机确认：放大地图看 POI 图标与名字/地铁线/其他省缩小是否正常，有问题截图反馈。",
+  "sha256": "701ee4d6149377aff0a66ed81ac6d285f5e154215d89ee73cbde7d8caf5176ec",
+  "size": 151627993,
+  "releaseNotes": "0.3.31（2026-12-28 导航与定位三修：绿点不乱飘 + 路线从当前位置开始 + 导航线稳定不跳）：1) 定位滤波统一接入地图预览绿点、骑行记录与导航：精度>50m 丢弃、瞬移门限/连续两帧确认、静止死区钉住（原地±4m 抖动抑制）、运动低通平滑，定位不再到处乱飘；2) 路线起点接线：规划结果前自动补“当前位置→路网吸附点”短接线（≤2m 不补、>300m 不拉长直线），在线/离线/打车轮渡/偏航重算都生效，导航从你站的位置开始画；3) 导航线头按稳定沿线里程裁剪（不再对整条路线找最近段），GPS 横向漂移不会让线尾跟着跳；偏航重算仅在定位已匹配且精度≤40m 时触发，15/45/120s 退避，已过的途经点不再带回；4) 保留 0.3.30 的 POI 名称、地铁连续线、全国低缩放与 0.3.29 道路线宽/过街算路。安装后请真机确认：静止看绿点是否钉住、算路蓝线是否从当前位置接出、骑行转弯后路线是否稳定。",
   "publishedAt": "2026-12-28"
 }
