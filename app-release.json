@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.32",
-  "versionCode": 34,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.32/AFoot-0.3.32-arm64.apk",
+  "latestVersion": "0.3.33",
+  "versionCode": 35,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.33/AFoot-0.3.33-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.32/AFoot-0.3.32-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.32/AFoot-0.3.32-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.32/AFoot-0.3.32-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.33/AFoot-0.3.33-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.33/AFoot-0.3.33-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.33/AFoot-0.3.33-arm64.apk"
   ],
-  "sha256": "7a2bbcc9d103e4a9281e0b9c2d282f9cbead559d054e0a4da2d062ba06d38b9f",
-  "size": 151832285,
-  "releaseNotes": "0.3.32（2026-12-28 底图图标/地铁/铁路大修）：1) POI 图标放大不再消失：把 poi-icon 和 poi-name 合并成同一个 symbol 层，图标+名字一起参与碰撞（实测 z17.5 同样视野 42 个图标此前只剩 3 个，现在保留 29 个且全部带名字）；没有名字的 POI 不再绘制、点空白不再弹“未命名地点”。2) 地铁线不再用站点直线硬连：改用四川省 OSM 真实地铁线路几何（46 条线路、官方线路色、细线+白底带），不再横穿铁路/街区拉直线；新增地铁站圆点+站名（z13 起）、A/B/C/D 出入口小点+字母（z15 起）；公交站提前到 z14.8 显示（此前 z15.6）。3) 铁路不再粗黑虚线乱麻：成都东站几十股轨道改成 0.6–1.2px 中性灰细实线并去掉白色节段虚线，高缩放不再是粗虚线交叉；4) POI 图标错标修复：修掉生成脚本把 stationery（文具店）前缀当成 station 映射为火车站 cat 的 bug，重建成都 z12–15 全部 26849 块瓦片（晨光文具等不再显示火车图标）；点击底图 POI 的信息卡不再一律显示橙色商店图标，按类别显示地铁/公交/餐饮/医院/酒店/学校/公园/银行/厕所等对应图标。5) 说明：导航在比华利国际城路口“多走一截”的绕行本轮未改（已复现：静明路两侧车行道在该处无跨街连通边，路由只能绕行），留待下一版处理，请勿当作已修。安装后请真机确认：放大图标在不在、狮子山/四川师大站名和 A/B/C/D 口、东站铁路和地铁走线是否正常。",
+  "sha256": "89b62d344f4015dc783e491588d3787f46e050fa1c5c51743bae839626ecb419",
+  "size": 151953569,
+  "releaseNotes": "0.3.33（2026-12-28 离线导航路口绕行修复）：修掉比华利国际城路口「明明能过马路却多绕一截」。根因是离线路由图里静明路两侧车行道在 T 字路口没有跨街连接边（佳宏北路只接到一侧车行道），规划器只能往西绕到上游路口掉头再折回。本版在构建离线路网时对 T 字路口（已连通度>=3）补跨对向车行道的过街连接：同层 cls2–5 单行机动车道、近反平行（夹角>=155°）、垂距 3–35m、投影落在目标边内 4%–96%、横向过街，全图新增 8088 条连接边（routing.bin 4,287,712→4,544,288 B）；同一起终点复测 537m→208m（直线 177m），不再绕大圈。底图样式/瓦片/地铁/铁路/图标与 0.3.32 相同，未改固件。说明：本版为离线算路自动化复测，仍需真机实际骑行确认路口转向与提示。",
   "publishedAt": "2026-12-28"
 }
