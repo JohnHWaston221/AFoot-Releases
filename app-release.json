@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.16",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.16/AFoot-0.3.16-arm64.apk",
-  "sha256": "2ddb4a26895a5e1635f5485c538900ba9841876fe51eef6cfc13267d65abc22f",
-  "size": 150936101,
-  "releaseNotes": "0.3.16（2026-12-27 APK 瘦身）：把已被离线 MapLibre pmtiles 底图取代的旧自绘底图资源 vmap2_chengdu_ext / vmap2_sichuan / vmap2_national_low / vmap_chengdu 移出安装包（压缩后约省 212MB），vmap2_chengdu 只保留离线算路在用的 routing.bin 与 metro.json；地图渲染、离线算路、地铁规划、离线省包功能不变，包体从约 366MB 降到约 140MB。含 0.3.15 地图黑块根因修复与 0.3.14 全部。",
+  "latestVersion": "0.3.17",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.17/AFoot-0.3.17-arm64.apk",
+  "sha256": "c4e338617cc432951b20d770083fdaff2e7372fe3613aea2a2c95211fe6493d2",
+  "size": 151001637,
+  "releaseNotes": "0.3.17（2026-12-27 防止 App 数据叠加）：① App 启动时就清理旧版更新安装包与残留 .part（已安装过或比当前版本旧的都删，只保留比已装版本新的待安装/待续传目标；非 Android 或取不到版本时不删）；② 内置底图离线包解压目录只保留当前版本（以后升级素材版本不再残留旧的 builtin_* 目录，每个约 78MB）；③ 打开 App 更新页仍保留原有清理。含 0.3.16 APK 瘦身（366MB→约140MB）与 0.3.15 地图黑块修复。",
   "publishedAt": "2026-12-27"
 }
