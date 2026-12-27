@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.20",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.20/AFoot-0.3.20-arm64.apk",
-  "sha256": "df81a835fa06aa841a5da8bb718362439e549ff81a34eb8c7f7db8da2d47e0ed",
-  "size": 151004121,
-  "releaseNotes": "0.3.20（2026-12-27 地图修复）：1) 彻底修“进地图就卡死”：不再每次启动/省包 reload 把两个 40MB 内置底图包从 APK 全量读入内存（旧逻辑每次卡数秒），并去掉拖动/缩放后全量重建全部 POI 叠加层的卡顿源；2) 底图路面恢复原来高德风沥青灰（#5A5A5A~#6E6E6E，按道路等级亮度+宽度+深灰 casing，主路/次路/支路/小路统一沥青底），不再一片白。",
+  "latestVersion": "0.3.21",
+  "versionCode": 24,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.21/AFoot-0.3.21-arm64.apk",
+  "sha256": "7e45b14fd0b31acd47756e156588f02ec365ec7a2a22660503708cc0d1a2ac27",
+  "size": 151004129,
+  "releaseNotes": "0.3.21（2026-12-27 地图修复）：1) 修“进地图就卡死”：不再每次启动/省包 reload 把两个 40MB 内置底图包从 APK 全量读入内存，并去掉拖动/缩放后全量重建全部 POI 叠加层的卡顿源；2) 底图路面恢复原来高德风沥青灰（#5A5A5A~#6E6E6E，按道路等级亮度+宽度+深灰 casing），路名改白字深色描边保证沥青路上清晰；3) 0.3.19 起支持 8 路分段并发更新下载。",
   "publishedAt": "2026-12-27"
 }
