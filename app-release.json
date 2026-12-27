@@ -4,6 +4,6 @@
   "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.7/AFoot-0.3.7-arm64.apk",
   "sha256": "1db11f806ba4cb7de843ebe84152f1f93373c5a19bab12d9ea559b997f992537",
   "size": 383713319,
-  "releaseNotes": "0.3.7：修地图页白屏/黑块/闪屏。① 离线瓦片回环服务并发读竞争（MapLibre 打开地图会同时并发十几个瓦片请求，旧 PMTiles 读取复用同一文件句柄交错 setPosition/read 抛 An async operation is currently pending → 绝大多数瓦片返回 500，全图只剩白底黑块并反复重试闪屏）→ 改为单条 IO 队列串行化读与关闭；② 离线样式改双源：afoot 细节 z13–15（去掉四川 bounds 限制，省包可正常请求）+ afoot_low 全国低精度兜底 z0–8（新增 /low 路由），修复 9 级以下/川外无图与省包在 z12 取不到瓦片；③ 定位点与路线叠加层按签名去重（仅定位变化时 updateCircle/updateSymbol，不再每帧清空重画）修闪烁；④ 先停回环服务再关归档文件，修关闭竞态。",
+  "releaseNotes": "0.3.7：修地图页白屏/黑块/闪屏 + 全国低缩放橙色路网糊块。① 离线瓦片回环服务并发读竞争：MapLibre 打开地图并发十几个瓦片请求，旧 PMTiles 读取复用同一文件句柄交错 setPosition/read 抛异常 → 瓦片返回 500、白底黑块闪屏 → 改单条 IO 队列串行化读与关闭；② 离线样式改双源：afoot 细节 z12–15（去掉四川 bounds 限制）+ afoot_low 全国低精度兜底 z0–8（新增 /low 路由），低精度层全缩放常驻并随缩放淡出、线宽封顶，修复 9 级以下/川外无图与橙色路网糊成一片；③ 定位点/路线/表盘与路线规划页叠加层按签名去重+串行化+代际守卫，仅变化时增量 update，不再每帧清空重画（修闪烁）；④ 先停回环服务再关归档文件，修关闭竞态；⑤ 旧自绘兜底 VectorMapLayer 低缩放线宽随缩放收细、低缩放不描边。注：0.3.8 另修复 App 更新下载中断/卡住与「当前版本」显示错误，请以 0.3.8 为准。",
   "publishedAt": "2026-12-27"
 }
