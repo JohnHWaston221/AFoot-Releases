@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.17",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.17/AFoot-0.3.17-arm64.apk",
-  "sha256": "c4e338617cc432951b20d770083fdaff2e7372fe3613aea2a2c95211fe6493d2",
+  "latestVersion": "0.3.18",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.18/AFoot-0.3.18-arm64.apk",
+  "sha256": "fb31c90208498876459ec9883a4cffb972545225cdc713581cec475d5e33b2bd",
   "size": 151001637,
-  "releaseNotes": "0.3.17（2026-12-27 防止 App 数据叠加）：① App 启动时就清理旧版更新安装包与残留 .part（已安装过或比当前版本旧的都删，只保留比已装版本新的待安装/待续传目标；非 Android 或取不到版本时不删）；② 内置底图离线包解压目录只保留当前版本（以后升级素材版本不再残留旧的 builtin_* 目录，每个约 78MB）；③ 打开 App 更新页仍保留原有清理。含 0.3.16 APK 瘦身（366MB→约140MB）与 0.3.15 地图黑块修复。",
+  "releaseNotes": "0.3.18（2026-12-27 启动清理竞态修复）：修复 App 刚启动时后台清理旧更新包与用户立刻点下载之间的竞态——之前清理还没结束就开始下载时，刚创建的 .part 可能被当旧文件删掉导致下载报错/归零；现在下载与恢复都会排队等启动清理完成后再动 app_update 目录。含 0.3.17 防数据叠加（启动清理旧更新包与旧内置底图目录）与 0.3.16 瘦身（约144MB）。",
   "publishedAt": "2026-12-27"
 }
