@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.8",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.8/AFoot-0.3.8-arm64.apk",
-  "sha256": "9e1b2917174917b75b4680fb4cabdab24f1ad2dc50cb44e5d938e7057a881300",
-  "size": 383714863,
-  "releaseNotes": "0.3.8：① App 更新下载彻底修复（真机反馈：下载停在 20% 卡住、退出更新页/切后台就进度归零重下）。根因：下载任务放在「App 更新」页面 State 里，页面关闭时 dispose 直接强制关闭 HTTP 客户端，连接被掐断；重试又被写死最多 5 次，网络差时连续断流 5 次就整次失败。修复：下载改由 App 级单例管理器持有（页面只监听进度，退出本页/切其它页面下载继续）；只要每次重试有进展就自动续传到完成（不再被 5 次上限卡死）；每 500ms 落盘断点并背压，防止内存堆积卡顿；Android 新增前台服务常驻进度通知保活，断点状态落盘，App 被杀重开自动续传，下载完成后通知点击返回安装。② 「当前版本」改读安装包真实 versionName（旧代码写死 0.3.3，装完新版仍显示旧版本并反复提示发现新版本）。③ 含 0.3.7 全部地图修复；表盘小地图叠加层按签名去重增量更新（修 1Hz 全量清空重画闪屏）；路线规划页叠加层串行化+代际守卫（修并发重影）；全国低缩放橙色路网糊块修复（MapLibre 样式线宽封顶、低精度层常驻淡出、afoot minzoom 12、旧自绘兜底线宽收细）。",
+  "latestVersion": "0.3.9",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.9/AFoot-0.3.9-arm64.apk",
+  "sha256": "0481cc85edecf004abccc58ddb9c20f566d4ec976be0b88e2e5776761a52d1db",
+  "size": 383714751,
+  "releaseNotes": "0.3.9：① 身体数据只留一处：删掉「身体数据与显示阈值」独立页和入口，年龄/身高/体重/最大心率/静息心率/乳酸阈值心率/FTP/最大功率/性别 + 表盘显示阈值（速度/心率/功率/踏频 + 恢复自动阈值）全部并入设置页「身体数据与显示参数」，不再两处重复填写，「同步到码表」保留。② 补给提醒只留一个开关：删掉设置页骑行区的「补给提醒」重复下拉，只保留语音播报区「补给提醒播报」开关（默认开，每 30 分钟提示补水/补给；关闭后既不播报也不弹补给卡片）。③ 修复码表固件更新页「检查失败：… raw.githubusercontent.com Connection reset by peer」：根因是 GitHub API 返回的 base64 清单带换行，旧代码正则写成双反斜杠没去掉换行 → api.github.com 候选每次都解析失败被迫回退 raw，而 raw 在国内网络被 reset；现已修正解码，候选顺序改为 api.github.com 默认分支（不猜 main/master）→ api main/master → jsDelivr 镜像 → raw，每个地址失败自动重试，全部失败时回退本机上次成功拉到的清单缓存并标注「缓存清单」。④ 含 0.3.8 全部更新（App 更新下载退页不中断/断点续传/真实版本号显示）。",
   "publishedAt": "2026-12-27"
 }
