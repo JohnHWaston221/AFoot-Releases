@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.29",
-  "versionCode": 31,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.29/AFoot-0.3.29-arm64.apk",
+  "latestVersion": "0.3.30",
+  "versionCode": 32,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.29/AFoot-0.3.29-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.29/AFoot-0.3.29-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.29/AFoot-0.3.29-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.30/AFoot-0.3.30-arm64.apk"
   ],
-  "sha256": "b05505d46f772d53bec99b50b5fe4c913ff4fa4bda058804fa5bb9a877650faf",
-  "size": 151627857,
-  "releaseNotes": "0.3.29（2026-12-28 底图道路修复+过街算路）：1) 修复 0.3.28 引入的马路乱画/巨型灰块：匝道 link 与桥面 casing 的线宽表达式误把缩放档位当线宽乘了系数，缩放 15+ 时线宽指数级暴涨把路口糊成大片灰色；现已按正确宽度/缩放档位重新生成离线样式（60 层不变、配色与旧版一致）；2) 离线算路路网纳入步道/人行横道边（cls7，新增 6.35 万条、与道路 4407 个连通点），过马路可直接就近走人行横道，不再只能绕到前方路口；3) 0.3.28 已确认地图可正常滑动不再卡死，本次保留全部 0.3.28 卡死/缩放/POI 点选/定位接线/数据页去分享改动。",
+  "sha256": "009fa4af83c32e63d366c8526af53c0416101b95d9cc29ea6346dd3c02e714ab",
+  "size": 151627997,
+  "releaseNotes": "0.3.30（2026-12-28 底图三修：POI 图标与名称 + 地铁连续线 + 全国低缩放兜底）：1) 放大地标图标消失/点开无名：POI 图层改为仅画有 name 的要素（数据里 15%-45% 的 poi 无名称，画出来点开只能显示未命名），图标出现即同时显示名称（不再按类别优先级延迟到 z16 才给餐厅/厕所出名字），点击必有名字；2) 地铁双股且与马路交叉：瓦片 rail 层排除 rail=2（OSM 地铁双线/地下线会成两股并穿过马路），改由 metro.json 16 条线路生成连续地铁线（白底描边 + 官方线路色，z>=12，与旧版自绘一致）；3) 缩小时其他省一片空白/一条路都没有：样式 afoot 源加动态 bounds（回环服务按已加载包头注入），afoot_low 限全国覆盖范围，消除低缩放满屏无效 z12 请求占满队列；内置底图解包版本升 v2 并校验 PMTiles 头完整性后复用；4) 保留 0.3.29 道路线宽/过街算路与 0.3.28 防卡死全部修复。安装后请真机确认：放大地图看 POI 图标与名字/地铁线/其他省缩小是否正常，有问题截图反馈。",
   "publishedAt": "2026-12-28"
 }
