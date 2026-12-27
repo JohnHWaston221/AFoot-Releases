@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.15",
-  "versionCode": 18,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.15/AFoot-0.3.15-arm64.apk",
-  "sha256": "7658652ff558ffd679ce085eb7dcadf24a2218ec79a44703bae76e5d7930660c",
-  "size": 383846599,
-  "releaseNotes": "0.3.15（2026-12-27 地图黑块根因修复）：MapLibre 定位 puck sprite（48×48 me-puck/me-avatar）的 iconSize 之前误写成 20/18（MapLibre 是相对 sprite 原尺寸倍率），把 48px 图放大到 960/864px 盖满屏幕形成像素黑块；改为 20/48、18/48（约 20/18 逻辑像素）。含 0.3.14 全部（骑行页整页表盘、暂停/继续/结束面板、旧 APK 清理）与 0.3.13 全部（我的页卡片化、App 更新独立、直装不回退分享、_mlHex 修复、低速看门狗）。",
+  "latestVersion": "0.3.16",
+  "versionCode": 19,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.16/AFoot-0.3.16-arm64.apk",
+  "sha256": "2ddb4a26895a5e1635f5485c538900ba9841876fe51eef6cfc13267d65abc22f",
+  "size": 150936101,
+  "releaseNotes": "0.3.16（2026-12-27 APK 瘦身）：把已被离线 MapLibre pmtiles 底图取代的旧自绘底图资源 vmap2_chengdu_ext / vmap2_sichuan / vmap2_national_low / vmap_chengdu 移出安装包（压缩后约省 212MB），vmap2_chengdu 只保留离线算路在用的 routing.bin 与 metro.json；地图渲染、离线算路、地铁规划、离线省包功能不变，包体从约 366MB 降到约 140MB。含 0.3.15 地图黑块根因修复与 0.3.14 全部。",
   "publishedAt": "2026-12-27"
 }
