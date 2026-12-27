@@ -1,9 +1,9 @@
 {
-  "latestVersion": "0.3.19",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.19/AFoot-0.3.19-arm64.apk",
-  "sha256": "c08fe06590a4ffe78b325f0bff1a04d8cf7480b6f39efdbb8f1a7df4066a4fde",
-  "size": 151001637,
-  "releaseNotes": "0.3.19（2026-12-27 下载提速）：针对国内到 GitHub Release 单链接被限到几十 KB/s 的问题，APK 大文件改为 8 路 Range 分段并发下载（每段独立 .part.segN 断点续传，合并后仍做 SHA256 与签名校验），实测总速度可从约 34KB/s 提升到约 1.1MB/s；并保留服务器不支持 Range 时的单流回退、断流续传与低速看门狗。",
+  "latestVersion": "0.3.20",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.20/AFoot-0.3.20-arm64.apk",
+  "sha256": "df81a835fa06aa841a5da8bb718362439e549ff81a34eb8c7f7db8da2d47e0ed",
+  "size": 151004121,
+  "releaseNotes": "0.3.20（2026-12-27 地图修复）：1) 彻底修“进地图就卡死”：不再每次启动/省包 reload 把两个 40MB 内置底图包从 APK 全量读入内存（旧逻辑每次卡数秒），并去掉拖动/缩放后全量重建全部 POI 叠加层的卡顿源；2) 底图路面恢复原来高德风沥青灰（#5A5A5A~#6E6E6E，按道路等级亮度+宽度+深灰 casing，主路/次路/支路/小路统一沥青底），不再一片白。",
   "publishedAt": "2026-12-27"
 }
