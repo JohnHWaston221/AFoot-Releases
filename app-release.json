@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.45",
-  "versionCode": 47,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk",
+  "latestVersion": "0.3.46",
+  "versionCode": 48,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk"
   ],
-  "sha256": "e2b36dcf1c3e1232b69796849b0a3b0bafd20404775486d1a46c168bbb235cc0",
-  "size": 162214681,
-  "releaseNotes": "0.3.45（2026-12-28 19:14 真机反馈修复）：1) 高架/立交匝道收细提亮（link 层 z>=16 宽约 0.70-0.72 倍、填充 #B2B9C0/描边 #8E959D），主干略收窄并微调灰色层级，缓解双桥子等密集立交多条灰带糊成一团；仍使用 0.3.41 全量真实道路数据，不删路不改拓扑；2) 修复刚进 App 时 GPS 先飘几百米再跳回正确位置：LocationFilter 首帧也必须过 50m 精度门限，地图页 getLastKnownPosition 只接受 30 秒内且精度 <=50m 的缓存并同样过滤波，粗定位不再先画到屏幕上；3) 样式资产 v10、版本 0.3.45+47。真机渲染与 GPS 冷启动待验收。",
+  "sha256": "7fe6c3e8eddbde859addbe055073c1e1944778db57f70b388f240d364998f027",
+  "size": 162214773,
+  "releaseNotes": "0.3.46（2026-12-28 19:14 真机反馈续修）：1) 立交/高架匝道层级绘制：带 bridge=1 的匝道(link)从平铺 link 层拆出，新增 4 类 road-link-*-bridge-casing + 4 类 road-link-*-bridge，深色描边 #79808A + 浅色桥面 #B2B9C0 叠在主线桥面之上，跨线匝道不再与底层道路糊成一片；仍使用 0.3.41 全量真实道路，不删路不改拓扑；2) 保留 0.3.45 匝道收细提亮、GPS 首帧防飘、路中公交站清理（OSM 站点 1585→1189 + 隐藏瓦片通用公交站 POI）；3) 样式 71 层、资产 v11、版本 0.3.46+48。真机渲染与 GPS 冷启动待验收。",
   "publishedAt": "2026-12-28"
 }
