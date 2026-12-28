@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.37",
-  "versionCode": 39,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk",
+  "latestVersion": "0.3.38",
+  "versionCode": 40,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk"
   ],
-  "sha256": "9500051ddbacfb74297b9e92df838fa1a3939452b4aa34d08385a141a26ac816",
-  "size": 162201645,
-  "releaseNotes": "0.3.37（2026-12-28 二次复查修复）：① 修复 0.3.36 “地铁站同名/180m 跳过”误删成都东站的回归——现在 min_zoom<=14 的重要铁路车站强制保留火车图标，只有 min_zoom>=15 且同名/贴地铁线的 station 才按地铁站跳过；② 铁路多股去重只作用于普速/高铁（ri=1），不再让地铁/有轨电车占用去重栅格把真铁路丢掉；③ 同步重打成都瓦片/pmtiles（39,958,608B）并重建 routing.bin（29,513,500B）；④ 修复更新包下载到 100% 后界面卡死：SHA256/签名校验与 8 段合并全部移到后台 isolate，进度更新改为直接 notify 并降到 1.5s 一次，不再反复 startService；⑤ 保留 0.3.36 的全部图标、导航、路宽与搜索修复；全国其他省份仍需按同一 build_afvt 管线重打省包后生效。",
+  "sha256": "0e22ba51c019a2a211b29fd15732f3f6b9ba0e027b67ca1d2e942dbd42221038",
+  "size": 162194153,
+  "releaseNotes": "0.3.38（2026-12-28 傍晚）：① 导航“先往前多走一段再折回/过马路”：修 routing.bin 长边跨路口不连通（POST_SPLIT 共线节点切分，佳宏北路 295m→52m/99m 直达）；② 地图残留旧狮子山蓝火车/A2/A口与道路断口：内置成都底图解包版本 v3→v4 强制重解包，并让内置成都包优先于旧下载包；③ 静明路中间莫名黄色细线：low-road-major/secondary/low-waterway 加 maxzoom 12.5 高缩放不再叠画；④ 骑行停车速度延迟归零：去掉单帧位移反算假速度，停车当帧归零；⑤ 定位飘几十米：静止门限 18/35m→10/22m，两帧锚定→三帧移动证据/六帧恢复，静止多径不再把绿点钉到几十米外。",
   "publishedAt": "2026-12-28"
 }
