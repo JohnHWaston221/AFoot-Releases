@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.49",
-  "versionCode": 51,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk",
+  "latestVersion": "0.3.50",
+  "versionCode": 52,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk"
   ],
-  "sha256": "c5a0e63d753c696abe67fd1671708213e8af56eddd7a2368544c293e85233413",
-  "size": 162214745,
-  "releaseNotes": "0.3.49（2026-12-28 21:35 地图审计修复）：1) 恢复安全公交站显示：transit.geojson 中 1189 个已过滤安全公交站此前没有任何图层渲染（瓦片 cat18 通用公交 POI 仍被样式屏蔽），新增独立 bus-stop-icon 层（poi-bus 图标+站名，z>=14.8），可点击弹公交站信息卡；2) 修复高缩放建筑消失：building 层原有 maxzoom 17.5 导致 z>=17.5 建筑轮廓全部不画，已移除，建筑始终显示；3) 修复自检脚本旧基线：verify_offline_style/verify_offline_map_server/verify_offline_maplibre_wiring/verify_asset_pins 同步到 72 层（57 细节+6 地铁/公交+8 低精度+background）；style 72 层 31950B，assetBundleVersion v14。提示：若真机公交站过密或建筑观感需调整请反馈。",
+  "sha256": "598f6d9289d687a67fb49b3956874d7c2b4bc825e4ec0bce61686e9515994b5a",
+  "size": 162216977,
+  "releaseNotes": "0.3.50（2026-12-28 21:55 高架/立交系统性修复）：1) 瓦片构建修复共享节点误剪：snapRoadEndpoints 不再裁剪/吸附已与其它道路端点重合的节点，修复双成二路/汇泉北路/匝道等同一 OSM 节点被拆成 9~10m 悬空断头（全量重建成都 z12-15 共 26849 片瓦片并重打 chengdu.pmtiles，39950956B）；2) 样式修复“像另一图层叠在上面/圆头胶囊”：桥面层 paint/layout 与同等级地面层完全一致，不再加宽；全部道路重排为所有 casing 一遍→所有 fill 一遍（service→motorway，同组先 link 后 main、先地面后桥），主路 casing 不再切断匝道 fill；匝道端点改 butt 避免圆头压在主路；3) 内置资源解包版本 v15，assetBundleVersion 同步。",
   "publishedAt": "2026-12-28"
 }
