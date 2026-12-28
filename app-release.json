@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.42",
-  "versionCode": 44,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk",
+  "latestVersion": "0.3.43",
+  "versionCode": 45,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk"
   ],
-  "sha256": "700a91a2ebfa61895c4fc0b8b22673daff7fca626c52c36535405faf746cffa5",
-  "size": 160560185,
-  "releaseNotes": "0.3.42（2026-12-28 晚）：针对高架/立交复杂路段道路乱画、多股/交叉/断路重做离线路网显示级综合：① 同名/同级平行双幅路（含双向分离车道）、高架桥面与地面主干并行线、不同等级跨桥并行线在瓦片内合并为中心线，不再画成多条平行灰线；② 无名重复支线/匝道折叠丢弃，减少主路旁并行细线；③ 垂直跨线（立交）不再被过冲裁剪误裁成断头，合并/丢弃副线后留下的端头沿原方向 ≤30m 内正视接回主路中心线，修复断路；④ 成都 z12–15 全量 26849 瓦片重建成 chengdu.pmtiles（38.3MB），内置解包版本 v6→v7；⑤ 保留 0.3.41 的骑行中左右滑切预设表盘与页码提示。",
+  "sha256": "954d6539eb87cc92a5c06dac6e91e31e106519b52890e59f1b7574f333c8d8ef",
+  "size": 162220833,
+  "releaseNotes": "0.3.43（2026-12-28 18:25 紧急回退修复）：0.3.42 的路网显示级合并/丢弃规则导致 0.3.42 出现道路被删、瓦片边界断头、匝道缺失，较 0.3.41 更严重。本版立即回退离线路网数据到 0.3.41 全量瓦片基线（保留 0.3.41 道路边界吸附/BRT过滤/butt+bevel/线宽收敛，全部真实道路与匝道恢复），重新打包 chengdu.pmtiles，内置资源解包版本 v8；表盘左右滑沿用 0.3.41。0.3.42 的激进合并逻辑已停用，后续只在保证不删路、不跨瓦片错位的前提下逐项验证。",
   "publishedAt": "2026-12-28"
 }
