@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.39",
-  "versionCode": 41,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk",
+  "latestVersion": "0.3.40",
+  "versionCode": 42,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk"
   ],
-  "sha256": "a4114bc391dde5fdfdb84cd3b87fef143e1d3ab598d19c89e04d73e48760172d",
-  "size": 162194153,
-  "releaseNotes": "0.3.39（2026-12-28 傍晚）：① 地图旋转：取消手势/双指手动旋转，导航开始后自动按路线朝向“路线始终朝上”，结束/退出导航恢复正北朝上；码表端地图仍是北向固定，不参与旋转；② 开始骑行立即响应：无阻断项不再弹出发前检查页，记录器先置 recording 再异步申请定位/前台服务；③ 新增“低速不计入骑行数据”门限：App 设置与码表设置均可调 0–20 km/h（0=关闭，默认关闭），App 与码表 0xFF1C 同步同一门限，低于门限的里程、用时、采样不计入（实时速度仍显示），码表端里程/用时/保存摘要同步生效；④ 保留并复核爬坡规划与高程文件（离线 elevation/ .hgt/.cdem 未改动，爬坡测试 29 项全过）。",
+  "sha256": "5c902a91b3e36300a86801db924f2ec2446e62f0ca2fe4291f8a7b4636894231",
+  "size": 162230673,
+  "releaseNotes": "0.3.40（2026-12-28 傍晚）：① 地铁出口恢复独立字母徽标图标：A/B/C/D 各自使用独立 sprite 图标，去掉旧纯文字“A口/D口”和重复文字，点击仍显示“X口”弹卡；② 修复大观公园/大观堰站旁绿地内两处被 OSM 误标为 building=yes 的米色矩形（按核实清单剔除并重打成都 z12–15 瓦片/ chengdu.pmtiles）；③ 内置地图资源解包版本 v4→v5，强制老装机重新解包新成都瓦片、transit.geojson 与 sprite，确保修复立即生效；④ 继承 0.3.39 的导航自动旋转/开始骑行立即响应/低速不计入门限，爬坡高程文件保持不变。",
   "publishedAt": "2026-12-28"
 }
