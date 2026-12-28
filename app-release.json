@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.48",
-  "versionCode": 50,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk",
+  "latestVersion": "0.3.49",
+  "versionCode": 51,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.49/AFoot-0.3.49-arm64.apk"
   ],
-  "sha256": "1a1a7a9089dda1e34fc0062903f7fab599328fd98a01a8129f4e45a29a0b7659",
-  "size": 162214673,
-  "releaseNotes": "0.3.48（2026-12-28 20:55 道路结构续修）：1) 修复桥面匝道 filter 矛盾：8 个 road-link-*-bridge(-casing) 层同时写了 !=bridge 与 ==bridge，导致所有 bridge=1 的匝道桥段整段不绘制、在高架旁变成钝头断头；现已删除矛盾的 !=bridge 条件，桥面匝道连续显示；2) 修复道路叠层：同类组内改为 minor→tertiary→secondary→primary→motorway 叠放，motorway 最上层，辅道/匝道的圆头不再压住高速/主路（如东三环路三段辅道压沪蓉高速、东三环路二段红圈处）；3) 瓦片几何零删除、零合并；style 71 层 31373B，assetBundleVersion v13。提示：若真机仍看到叠层/断头，请确认已安装 0.3.48。",
+  "sha256": "c5a0e63d753c696abe67fd1671708213e8af56eddd7a2368544c293e85233413",
+  "size": 162214745,
+  "releaseNotes": "0.3.49（2026-12-28 21:35 地图审计修复）：1) 恢复安全公交站显示：transit.geojson 中 1189 个已过滤安全公交站此前没有任何图层渲染（瓦片 cat18 通用公交 POI 仍被样式屏蔽），新增独立 bus-stop-icon 层（poi-bus 图标+站名，z>=14.8），可点击弹公交站信息卡；2) 修复高缩放建筑消失：building 层原有 maxzoom 17.5 导致 z>=17.5 建筑轮廓全部不画，已移除，建筑始终显示；3) 修复自检脚本旧基线：verify_offline_style/verify_offline_map_server/verify_offline_maplibre_wiring/verify_asset_pins 同步到 72 层（57 细节+6 地铁/公交+8 低精度+background）；style 72 层 31950B，assetBundleVersion v14。提示：若真机公交站过密或建筑观感需调整请反馈。",
   "publishedAt": "2026-12-28"
 }
