@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.34",
-  "versionCode": 36,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.34/AFoot-0.3.34-arm64.apk",
+  "latestVersion": "0.3.35",
+  "versionCode": 37,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.35/AFoot-0.3.35-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.34/AFoot-0.3.34-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.34/AFoot-0.3.34-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.34/AFoot-0.3.34-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.35/AFoot-0.3.35-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.35/AFoot-0.3.35-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.35/AFoot-0.3.35-arm64.apk"
   ],
-  "sha256": "a7bd7886506de2e6720a73aacbd09d88d86a28c9d992e1a3de87c81af8edeb60",
-  "size": 151804717,
-  "releaseNotes": "0.3.34（2026-12-28 紧急整改）：修复底图道路几何本身存在断口、错位、支路伸过路口（小比例尺就可见，放大后线宽翻倍变成粗灰块更显眼）：① 全量重建成都 z12–15 共 26849 片瓦片，所有道路首尾端点 5m 内吸附/裁切到相交道路，支路汇入主路直接融进交点；② 高缩放（z>17）线宽封顶在 z17 值不再继续翻倍；③ 建筑层限制在 z17.5 以下并过滤过小/圆形伪建筑（公园/学校不再出现假楼）；④ 地铁按线路去重（46→19 条，不再双线并行），同名站点合并（378→368），有 A/B/C/D 出口的站点不再重复画站标；⑤ 铁路改深灰节段线型。全国其他城市/省份复用同一 build_afvt.mjs，重打包时同样生效（本轮已更新成都包 chengdu.pmtiles）。导航到点绕行与站/地铁/公交图标区分在 0.3.35 继续修复。",
+  "sha256": "765d01755931ab5389635663ced38fece5721381fb4bbd9fd5776e3ffd243ea6",
+  "size": 151791913,
+  "releaseNotes": "0.3.35（2026-12-28 续修）：① 导航到点不再冲过路口再折回：终点吸附若落在单行道旁 20m 内有双向主路优先吸附主路，12:18 比华利/工商银行路线 348m→305m 且不再经过东北侧路口节点，新增 REG-1218 回归测试（比华利原回归 208→185m）；② POI 图标彻底区分：火车站=深蓝方底机车、地铁=绿色圆底 M、公交=橙色圆底巴士正脸、交通枢纽=紫色方底枢纽、出入口=橙色方底门+箭头，其他公共设施仍按类别不同配色/图形；③ 地铁站不再画成火车站图标：无出口站用绿色 M 图标，有 A/B/C/D 出口站用橙色实心圆白字徽标（不再空心圆），瓦片重建时跳过同名地铁站 POI（惠王陵不再出现重复蓝图标，成都瓦片 26849 片重打 40.25MB）；④ 含 0.3.34 的成都道路端点吸附/线宽封顶/圆形伪建筑过滤/地铁单线/铁路节段线。全国其他省份需按同一管线重打省包后生效。",
   "publishedAt": "2026-12-28"
 }
