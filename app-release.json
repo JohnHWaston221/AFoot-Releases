@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.36",
-  "versionCode": 38,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.36/AFoot-0.3.36-arm64.apk",
+  "latestVersion": "0.3.37",
+  "versionCode": 39,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.36/AFoot-0.3.36-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.36/AFoot-0.3.36-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.36/AFoot-0.3.36-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.37/AFoot-0.3.37-arm64.apk"
   ],
-  "sha256": "e52669578467e376350d402deae0100575831e9217c3e863da66426a89045650",
-  "size": 162125613,
-  "releaseNotes": "0.3.36（2026-12-28 图标纠偏）：① 撤回 0.3.35 自造的绿色圆底 M/橙色实心圆 A-B-C-D 徽标，火车站/地铁/公交/交通枢纽/出入口全部改回各自标准公共标识（Material 标准图形：train/directions_subway/directions_bus/hub/exit_to_app），仅用不同底色区分，22 类公共设施图标码位两两不同并加自动化断言；② 删除“无出口站才显示地铁站标”的错误逻辑：每个地铁站永远只显示 1 个标准地铁图标，不再因有出口而消失；③ 出口不再画成第二个/第五个大徽标：仅 z>=16.4 放大后显示小号“A口/B口”文字 + 小灰点，主体站标唯一；④ 含 0.3.35 导航到点单行道旁优先吸附双向主路修复、0.3.34 成都道路断口吸附/线宽封顶/伪建筑过滤；全国其他省份仍需按同一管线重打省包后生效。",
+  "sha256": "9500051ddbacfb74297b9e92df838fa1a3939452b4aa34d08385a141a26ac816",
+  "size": 162201645,
+  "releaseNotes": "0.3.37（2026-12-28 二次复查修复）：① 修复 0.3.36 “地铁站同名/180m 跳过”误删成都东站的回归——现在 min_zoom<=14 的重要铁路车站强制保留火车图标，只有 min_zoom>=15 且同名/贴地铁线的 station 才按地铁站跳过；② 铁路多股去重只作用于普速/高铁（ri=1），不再让地铁/有轨电车占用去重栅格把真铁路丢掉；③ 同步重打成都瓦片/pmtiles（39,958,608B）并重建 routing.bin（29,513,500B）；④ 修复更新包下载到 100% 后界面卡死：SHA256/签名校验与 8 段合并全部移到后台 isolate，进度更新改为直接 notify 并降到 1.5s 一次，不再反复 startService；⑤ 保留 0.3.36 的全部图标、导航、路宽与搜索修复；全国其他省份仍需按同一 build_afvt 管线重打省包后生效。",
   "publishedAt": "2026-12-28"
 }
