@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.38",
-  "versionCode": 40,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk",
+  "latestVersion": "0.3.39",
+  "versionCode": 41,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.38/AFoot-0.3.38-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.39/AFoot-0.3.39-arm64.apk"
   ],
-  "sha256": "0e22ba51c019a2a211b29fd15732f3f6b9ba0e027b67ca1d2e942dbd42221038",
+  "sha256": "a4114bc391dde5fdfdb84cd3b87fef143e1d3ab598d19c89e04d73e48760172d",
   "size": 162194153,
-  "releaseNotes": "0.3.38（2026-12-28 傍晚）：① 导航“先往前多走一段再折回/过马路”：修 routing.bin 长边跨路口不连通（POST_SPLIT 共线节点切分，佳宏北路 295m→52m/99m 直达）；② 地图残留旧狮子山蓝火车/A2/A口与道路断口：内置成都底图解包版本 v3→v4 强制重解包，并让内置成都包优先于旧下载包；③ 静明路中间莫名黄色细线：low-road-major/secondary/low-waterway 加 maxzoom 12.5 高缩放不再叠画；④ 骑行停车速度延迟归零：去掉单帧位移反算假速度，停车当帧归零；⑤ 定位飘几十米：静止门限 18/35m→10/22m，两帧锚定→三帧移动证据/六帧恢复，静止多径不再把绿点钉到几十米外。",
+  "releaseNotes": "0.3.39（2026-12-28 傍晚）：① 地图旋转：取消手势/双指手动旋转，导航开始后自动按路线朝向“路线始终朝上”，结束/退出导航恢复正北朝上；码表端地图仍是北向固定，不参与旋转；② 开始骑行立即响应：无阻断项不再弹出发前检查页，记录器先置 recording 再异步申请定位/前台服务；③ 新增“低速不计入骑行数据”门限：App 设置与码表设置均可调 0–20 km/h（0=关闭，默认关闭），App 与码表 0xFF1C 同步同一门限，低于门限的里程、用时、采样不计入（实时速度仍显示），码表端里程/用时/保存摘要同步生效；④ 保留并复核爬坡规划与高程文件（离线 elevation/ .hgt/.cdem 未改动，爬坡测试 29 项全过）。",
   "publishedAt": "2026-12-28"
 }
