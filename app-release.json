@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.43",
-  "versionCode": 45,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk",
+  "latestVersion": "0.3.44",
+  "versionCode": 46,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.43/AFoot-0.3.43-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk"
   ],
-  "sha256": "954d6539eb87cc92a5c06dac6e91e31e106519b52890e59f1b7574f333c8d8ef",
-  "size": 162220833,
-  "releaseNotes": "0.3.43（2026-12-28 18:25 紧急回退修复）：0.3.42 的路网显示级合并/丢弃规则导致 0.3.42 出现道路被删、瓦片边界断头、匝道缺失，较 0.3.41 更严重。本版立即回退离线路网数据到 0.3.41 全量瓦片基线（保留 0.3.41 道路边界吸附/BRT过滤/butt+bevel/线宽收敛，全部真实道路与匝道恢复），重新打包 chengdu.pmtiles，内置资源解包版本 v8；表盘左右滑沿用 0.3.41。0.3.42 的激进合并逻辑已停用，后续只在保证不删路、不跨瓦片错位的前提下逐项验证。",
+  "sha256": "8f2f900e7431f1e6f71d28993a2be371eaa4bb2aa0b11e8b9ebc08dd738cf32e",
+  "size": 162220801,
+  "releaseNotes": "0.3.44（2026-12-28 18:50 真机反馈修复）：1) 成都东站等铁路恢复为连续细实线（0.3.41 从旧备份恢复样式时把 0.3.32 已修好的铁路实线又退回成白色节段虚线，看起来像铁路全断）；2) 道路 cap/join 改为圆角衔接，填掉 Y 形路口/匝道汇入处 butt+bevel 留下的 V 形小缺口（用户 18:40 截图里道路仍有断开）；3) 路网数据沿用 0.3.43 的 0.3.41 全量道路基线，不删任何真实道路与匝道，样式资产 v9、版本 0.3.44+46。真机渲染待验收。",
   "publishedAt": "2026-12-28"
 }
