@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.47",
-  "versionCode": 49,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk",
+  "latestVersion": "0.3.48",
+  "versionCode": 50,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.48/AFoot-0.3.48-arm64.apk"
   ],
-  "sha256": "6382bfb8481e819e59a0b972228b62befe5b7b6fe5b42f26fcd6b172d430a2c9",
-  "size": 162214757,
-  "releaseNotes": "0.3.47（2026-12-28 20:05 真机反馈续修）：1) 修复 0.3.46 引入的匝道/主路叠层：bridge link 层移到主桥层之前绘制并与主桥同色（#9BA2AA 填充/#79808A 描边），匝道末端被主路覆盖不再出现浅色胶囊和双边线；2) 定位修复：首帧/持续定位精度门限 50m→100m，城区楼间 60–90m 合法 GPS 不再被全部丢弃，粗定位(>100m)仍拒绝；定位被拒时状态栏明确显示可重试不再卡在“正在定位…”；3) 更新下载提速：并行连接 8→16（实测 8 路 469KB/s→16 路 640KB/s），分段元数据 .segmeta 防止升级后旧 8 路分段错拼，分段重连按镜像池轮换不锁死慢线路。高架路网几何跨瓦片合并/悬空端点仍在后续处理。",
+  "sha256": "1a1a7a9089dda1e34fc0062903f7fab599328fd98a01a8129f4e45a29a0b7659",
+  "size": 162214673,
+  "releaseNotes": "0.3.48（2026-12-28 20:55 道路结构续修）：1) 修复桥面匝道 filter 矛盾：8 个 road-link-*-bridge(-casing) 层同时写了 !=bridge 与 ==bridge，导致所有 bridge=1 的匝道桥段整段不绘制、在高架旁变成钝头断头；现已删除矛盾的 !=bridge 条件，桥面匝道连续显示；2) 修复道路叠层：同类组内改为 minor→tertiary→secondary→primary→motorway 叠放，motorway 最上层，辅道/匝道的圆头不再压住高速/主路（如东三环路三段辅道压沪蓉高速、东三环路二段红圈处）；3) 瓦片几何零删除、零合并；style 71 层 31373B，assetBundleVersion v13。提示：若真机仍看到叠层/断头，请确认已安装 0.3.48。",
   "publishedAt": "2026-12-28"
 }
