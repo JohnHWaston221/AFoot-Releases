@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.50",
-  "versionCode": 52,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk",
+  "latestVersion": "0.3.51",
+  "versionCode": 53,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.51/AFoot-0.3.51-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.50/AFoot-0.3.50-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.51/AFoot-0.3.51-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.51/AFoot-0.3.51-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.51/AFoot-0.3.51-arm64.apk"
   ],
-  "sha256": "598f6d9289d687a67fb49b3956874d7c2b4bc825e4ec0bce61686e9515994b5a",
-  "size": 162216977,
-  "releaseNotes": "0.3.50（2026-12-28 21:55 高架/立交系统性修复）：1) 瓦片构建修复共享节点误剪：snapRoadEndpoints 不再裁剪/吸附已与其它道路端点重合的节点，修复双成二路/汇泉北路/匝道等同一 OSM 节点被拆成 9~10m 悬空断头（全量重建成都 z12-15 共 26849 片瓦片并重打 chengdu.pmtiles，39950956B）；2) 样式修复“像另一图层叠在上面/圆头胶囊”：桥面层 paint/layout 与同等级地面层完全一致，不再加宽；全部道路重排为所有 casing 一遍→所有 fill 一遍（service→motorway，同组先 link 后 main、先地面后桥），主路 casing 不再切断匝道 fill；匝道端点改 butt 避免圆头压在主路；3) 内置资源解包版本 v15，assetBundleVersion 同步。",
+  "sha256": "23553dc30e3a96df0ec31490bfd7b2467af964c37c4eb5ecf04a7b233667bc57",
+  "size": 162216397,
+  "releaseNotes": "0.3.51（2026-12-28 23:00 GPS 定位恢复+匝道汇入过冲修复）：1) 手机定位修复：冷启动/地图预览不再用 5s 超时反复重启定位请求（高精度 18s 连续等待 + 中精度 6s 兜底，首轮取点与周期轮询不再并发），室内/楼间拿不到 ≤100m GPS 时 12s 后允许 ≤3000m 粗定位兜底并显示“定位较粗”，真 GPS 首点到达立即无跳帧切换；系统只授予“大致位置”时明确提示并支持点按跳设置，回到 App 自动重试；2) 高架/立交匝道汇入修复：瓦片构建对匝道/同级同层汇入允许更大夹角，按从起点遇到的第一条主路裁剪并把端点回退到主路中心线内侧（抵消 z15 整数量化残留的 1–2m 尾巴），pass B 不再把已裁端点吸回中心线，全量重建成都 z12–15 共 26849 瓦片并重打 chengdu.pmtiles；3) 内置资源解包版本 v16，assetBundleVersion 同步。",
   "publishedAt": "2026-12-28"
 }
