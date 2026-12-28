@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.41",
-  "versionCode": 43,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk",
+  "latestVersion": "0.3.42",
+  "versionCode": 44,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.42/AFoot-0.3.42-arm64.apk"
   ],
-  "sha256": "f798c01aab1f940c92a2e6115a7359d2428dc2178b816cabacf139003ecc9745",
-  "size": 162220829,
-  "releaseNotes": "0.3.41（2026-12-28 傍晚）：① 修复道路错位/多股乱画/支路横穿：瓦片边界裁切端点不再被吸附（消除高缩放横向台阶），支路只做 2.2m 非平行断头吸附与越线过冲裁剪；不画 BRT/公交专用道作为普通道路；② 道路样式高缩放线宽收敛（z18–20 不再按倍暴涨）、全部改为平头端点+斜切转角、桥梁单独后画以区分高架；③ 成都 z12–15 共 26849 瓦片与 chengdu.pmtiles、样式、资产校验基线更新，内置资源解包版本 v5→v6；④ 修复骑行开始后左右滑切表盘：无第二套“我的表盘”时自动纳入系统预设表盘并显示页码/滑动提示。",
+  "sha256": "700a91a2ebfa61895c4fc0b8b22673daff7fca626c52c36535405faf746cffa5",
+  "size": 160560185,
+  "releaseNotes": "0.3.42（2026-12-28 晚）：针对高架/立交复杂路段道路乱画、多股/交叉/断路重做离线路网显示级综合：① 同名/同级平行双幅路（含双向分离车道）、高架桥面与地面主干并行线、不同等级跨桥并行线在瓦片内合并为中心线，不再画成多条平行灰线；② 无名重复支线/匝道折叠丢弃，减少主路旁并行细线；③ 垂直跨线（立交）不再被过冲裁剪误裁成断头，合并/丢弃副线后留下的端头沿原方向 ≤30m 内正视接回主路中心线，修复断路；④ 成都 z12–15 全量 26849 瓦片重建成 chengdu.pmtiles（38.3MB），内置解包版本 v6→v7；⑤ 保留 0.3.41 的骑行中左右滑切预设表盘与页码提示。",
   "publishedAt": "2026-12-28"
 }
