@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.46",
-  "versionCode": 48,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk",
+  "latestVersion": "0.3.47",
+  "versionCode": 49,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.46/AFoot-0.3.46-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.47/AFoot-0.3.47-arm64.apk"
   ],
-  "sha256": "7fe6c3e8eddbde859addbe055073c1e1944778db57f70b388f240d364998f027",
-  "size": 162214773,
-  "releaseNotes": "0.3.46（2026-12-28 19:14 真机反馈续修）：1) 立交/高架匝道层级绘制：带 bridge=1 的匝道(link)从平铺 link 层拆出，新增 4 类 road-link-*-bridge-casing + 4 类 road-link-*-bridge，深色描边 #79808A + 浅色桥面 #B2B9C0 叠在主线桥面之上，跨线匝道不再与底层道路糊成一片；仍使用 0.3.41 全量真实道路，不删路不改拓扑；2) 保留 0.3.45 匝道收细提亮、GPS 首帧防飘、路中公交站清理（OSM 站点 1585→1189 + 隐藏瓦片通用公交站 POI）；3) 样式 71 层、资产 v11、版本 0.3.46+48。真机渲染与 GPS 冷启动待验收。",
+  "sha256": "6382bfb8481e819e59a0b972228b62befe5b7b6fe5b42f26fcd6b172d430a2c9",
+  "size": 162214757,
+  "releaseNotes": "0.3.47（2026-12-28 20:05 真机反馈续修）：1) 修复 0.3.46 引入的匝道/主路叠层：bridge link 层移到主桥层之前绘制并与主桥同色（#9BA2AA 填充/#79808A 描边），匝道末端被主路覆盖不再出现浅色胶囊和双边线；2) 定位修复：首帧/持续定位精度门限 50m→100m，城区楼间 60–90m 合法 GPS 不再被全部丢弃，粗定位(>100m)仍拒绝；定位被拒时状态栏明确显示可重试不再卡在“正在定位…”；3) 更新下载提速：并行连接 8→16（实测 8 路 469KB/s→16 路 640KB/s），分段元数据 .segmeta 防止升级后旧 8 路分段错拼，分段重连按镜像池轮换不锁死慢线路。高架路网几何跨瓦片合并/悬空端点仍在后续处理。",
   "publishedAt": "2026-12-28"
 }
