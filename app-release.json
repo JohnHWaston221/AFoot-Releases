@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.40",
-  "versionCode": 42,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk",
+  "latestVersion": "0.3.41",
+  "versionCode": 43,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.40/AFoot-0.3.40-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.41/AFoot-0.3.41-arm64.apk"
   ],
-  "sha256": "5c902a91b3e36300a86801db924f2ec2446e62f0ca2fe4291f8a7b4636894231",
-  "size": 162230673,
-  "releaseNotes": "0.3.40（2026-12-28 傍晚）：① 地铁出口恢复独立字母徽标图标：A/B/C/D 各自使用独立 sprite 图标，去掉旧纯文字“A口/D口”和重复文字，点击仍显示“X口”弹卡；② 修复大观公园/大观堰站旁绿地内两处被 OSM 误标为 building=yes 的米色矩形（按核实清单剔除并重打成都 z12–15 瓦片/ chengdu.pmtiles）；③ 内置地图资源解包版本 v4→v5，强制老装机重新解包新成都瓦片、transit.geojson 与 sprite，确保修复立即生效；④ 继承 0.3.39 的导航自动旋转/开始骑行立即响应/低速不计入门限，爬坡高程文件保持不变。",
+  "sha256": "f798c01aab1f940c92a2e6115a7359d2428dc2178b816cabacf139003ecc9745",
+  "size": 162220829,
+  "releaseNotes": "0.3.41（2026-12-28 傍晚）：① 修复道路错位/多股乱画/支路横穿：瓦片边界裁切端点不再被吸附（消除高缩放横向台阶），支路只做 2.2m 非平行断头吸附与越线过冲裁剪；不画 BRT/公交专用道作为普通道路；② 道路样式高缩放线宽收敛（z18–20 不再按倍暴涨）、全部改为平头端点+斜切转角、桥梁单独后画以区分高架；③ 成都 z12–15 共 26849 瓦片与 chengdu.pmtiles、样式、资产校验基线更新，内置资源解包版本 v5→v6；④ 修复骑行开始后左右滑切表盘：无第二套“我的表盘”时自动纳入系统预设表盘并显示页码/滑动提示。",
   "publishedAt": "2026-12-28"
 }
