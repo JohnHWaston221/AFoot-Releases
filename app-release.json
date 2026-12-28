@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.44",
-  "versionCode": 46,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk",
+  "latestVersion": "0.3.45",
+  "versionCode": 47,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.44/AFoot-0.3.44-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.45/AFoot-0.3.45-arm64.apk"
   ],
-  "sha256": "8f2f900e7431f1e6f71d28993a2be371eaa4bb2aa0b11e8b9ebc08dd738cf32e",
-  "size": 162220801,
-  "releaseNotes": "0.3.44（2026-12-28 18:50 真机反馈修复）：1) 成都东站等铁路恢复为连续细实线（0.3.41 从旧备份恢复样式时把 0.3.32 已修好的铁路实线又退回成白色节段虚线，看起来像铁路全断）；2) 道路 cap/join 改为圆角衔接，填掉 Y 形路口/匝道汇入处 butt+bevel 留下的 V 形小缺口（用户 18:40 截图里道路仍有断开）；3) 路网数据沿用 0.3.43 的 0.3.41 全量道路基线，不删任何真实道路与匝道，样式资产 v9、版本 0.3.44+46。真机渲染待验收。",
+  "sha256": "e2b36dcf1c3e1232b69796849b0a3b0bafd20404775486d1a46c168bbb235cc0",
+  "size": 162214681,
+  "releaseNotes": "0.3.45（2026-12-28 19:14 真机反馈修复）：1) 高架/立交匝道收细提亮（link 层 z>=16 宽约 0.70-0.72 倍、填充 #B2B9C0/描边 #8E959D），主干略收窄并微调灰色层级，缓解双桥子等密集立交多条灰带糊成一团；仍使用 0.3.41 全量真实道路数据，不删路不改拓扑；2) 修复刚进 App 时 GPS 先飘几百米再跳回正确位置：LocationFilter 首帧也必须过 50m 精度门限，地图页 getLastKnownPosition 只接受 30 秒内且精度 <=50m 的缓存并同样过滤波，粗定位不再先画到屏幕上；3) 样式资产 v10、版本 0.3.45+47。真机渲染与 GPS 冷启动待验收。",
   "publishedAt": "2026-12-28"
 }
