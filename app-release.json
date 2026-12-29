@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.55",
-  "versionCode": 57,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.55/AFoot-0.3.55-arm64.apk",
+  "latestVersion": "0.3.56",
+  "versionCode": 58,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.56/AFoot-0.3.56-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.55/AFoot-0.3.55-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.55/AFoot-0.3.55-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.55/AFoot-0.3.55-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.56/AFoot-0.3.56-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.56/AFoot-0.3.56-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.56/AFoot-0.3.56-arm64.apk"
   ],
-  "sha256": "6c23ec7089d462de9d73d5581dcbd758f537c80df3f11bd93045cc2c2c45eab0",
-  "size": 162007761,
+  "sha256": "7bc4f3bbf86c430e907f150e9c318ac78625dad0820cf22f9504ea93afdddd8f",
+  "size": 162007765,
   "releaseNotes": "",
   "publishedAt": "2026-12-29"
 }
