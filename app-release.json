@@ -9,6 +9,6 @@
   ],
   "sha256": "6c23ec7089d462de9d73d5581dcbd758f537c80df3f11bd93045cc2c2c45eab0",
   "size": 162007761,
-  "releaseNotes": "0.3.55（2026-12-29 17:10 全量地图重打 pmtiles-v2 + 地铁 POI 断崖修复 + 内置包切换）：1) 用最新统一构建逻辑（build_afvt.mjs 含铁路 service 站场剔除/道路拓扑保护/支路真截断）全量重打全部地图：全国低精度 national_low.pmtiles（z0-8）、成都 chengdu.pmtiles（z12-15，含地铁 POI 补丁）以及 34 个省/港澳台高精度省包（z13-15，均含地铁 POI 补丁），全部上传 AFoot-Maps 新 Release pmtiles-v2（旧 pmtiles-v1/vmap-v1 保留）；2) 地铁 POI 断崖修复：区外恢复 cat17、subway 任意缩放恢复、subway_entrance 仍跳过，修复部分城市地铁站点/线路数量骤降；3) App 内置成都包与全国低精度包同步切换为新重打批次，离线地图目录切到 pmtiles-v2（34/34 省包可下载），assetBundleVersion v18→v19，旧缓存自动失效重建。",
+  "releaseNotes": "",
   "publishedAt": "2026-12-29"
 }
