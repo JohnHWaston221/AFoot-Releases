@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.78",
-  "versionCode": 80,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.78/AFoot-0.3.78-arm64.apk",
+  "latestVersion": "0.3.79",
+  "versionCode": 81,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.79/AFoot-0.3.79-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.78/AFoot-0.3.78-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.78/AFoot-0.3.78-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.78/AFoot-0.3.78-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.79/AFoot-0.3.79-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.79/AFoot-0.3.79-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.79/AFoot-0.3.79-arm64.apk"
   ],
-  "sha256": "842edc62a6a770c35159e6913388243874f448560953bbb38c97d5edf0f62827",
-  "size": 139676220,
-  "releaseNotes": "0.3.78 更新内容\n- 修复高缩放整屏灰色、道路与建筑被盖住：casing 边框线宽按官方曲线末档封顶 1px，不再被外推到几百像素；路面在 z>18 仅温和加宽（最大 2 倍）\n- 修复道路方向箭头歪斜、不在道路中线：箭头贴图本身朝上，去掉多余的 90 度旋转，箭头沿道路方向居中\n- 修复导航/预览蓝线与定位圆盘之间留空隙、不从当前定位点出发：圆盘圆心与贴图画布中心对齐，按实际显示半径裁头使线头贴住圆盘外缘；长按选终点必须有真实定位，不再从地图中心算路",
+  "sha256": "208e542caaee6bf458c63f937105ada22232ce4b497010b807616d3ee4b973fa",
+  "size": 139676252,
+  "releaseNotes": "0.3.79 更新内容\r\n- 修复预览/导航蓝线不从当前定位点出发：裁头只裁第一段接线且用相机真实缩放，定位到道路的接线不再被整段吃掉，蓝线始终贴着定位盘出线\r\n- 修复道路导向箭头方向错误：实测地图渲染确认箭头贴图朝上，恢复 90 度旋转使箭头顺着道路方向并居中，缩放后仍沿车道中线\r\n- 修复直路放大后出现台阶/断缝：桥梁主路 casing 间隙改为跟随路面宽度（13→26），补全桥端描边；最大缩放限制到 20.5，避免 z15 离线瓦片被过度放大成锯齿台阶",
   "publishedAt": "2026-12-30"
 }
