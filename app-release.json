@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.84",
-  "versionCode": 86,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk",
+  "latestVersion": "0.3.85",
+  "versionCode": 87,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk"
   ],
-  "sha256": "f1624159325cc911c9190fac04c4d4a50fa67142c902761b9120feceff97f194",
+  "sha256": "a924f494ce8e6a61b3ed9d0f9b1f3f3599b52652b85402bfda98ba55215e5231",
   "size": 139676616,
-  "releaseNotes": "0.3.84 更新内容\r\n- 地图定位点：换头像后头像旁的方向箭头偏小，已放大方向箭头；圆盘大小与中心位置、路线贴点与跟随逻辑保持不变\r\n- 我的：资料卡删除“本机头像 · 不登录也可用，地图定位点显示同一头像”说明，昵称字号略放大，在卡片内上下居中并保持左对齐\r\n- 头像与昵称：删除昵称输入框下方的说明文字",
+  "releaseNotes": "0.3.85 更新内容\r\n- 地图定位点：头像圆盘略微放大，刚好盖住方向箭头底边左右两个角；方向箭头再向外面伸一点\r\n- 修复地图偶尔突然闪一下黑屏后恢复正常的问题（安卓底图改用 TextureView 渲染，避免相机移动/重绘时透出黑底）",
   "publishedAt": "2026-12-30"
 }
