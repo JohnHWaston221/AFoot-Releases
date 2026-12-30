@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.89",
-  "versionCode": 91,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk",
+  "latestVersion": "0.3.90",
+  "versionCode": 92,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk"
   ],
-  "sha256": "7ffaf48a40a945bddfdd448c57cfbe00ef7bbf0aaa293f513fd019478816f8b9",
+  "sha256": "5af508e0f125d8fb286154f8f68a6914512a83a1fa33aeefec7c14705b5ea3bb",
   "size": 139677076,
-  "releaseNotes": "0.3.89 更新内容\r\n- 修复导航中定位丢失：Android 强制 GPS 通道设置被注释吞掉的问题；无 GPS 首点时先用路线起点兜底，头像/镜头/转弯卡不再空白\r\n- 修复导航初始下一弯距离错误（之前按整条路线长度算），2×2+ 表盘地图格恢复顶部深色双行转弯卡（当前弯+下一弯）\r\n- 接近转弯/双岔路/连续岔路 140m 内自动放大地图，过弯后恢复\r\n- 「我的」首页新增转弯提示开关与提前距离：可关闭，可在 50–2000m 内预设或自定义\r\n- 表盘地图格与地图页同一套显示：当前头像、起点/终点红点、路线；支持手指缩放平移，删除右下角误触的蓝色悬浮按钮\r\n- 表盘地图格与地图页的定位互通，地图页已定位后表盘格不再显示“等待定位”；全屏导航“回到我”在定位未到时给出明确提示并重试定位\r\n- 表盘爬坡卡“当前坡度/均坡”改为占满整行且自动缩放不截断；普通骑行非爬坡路段也实时显示当前坡度与本次均坡，数据来自实时定位/码表帧",
+  "releaseNotes": "0.3.90 更新内容\r\n- 删除底栏上方“导航中 · 剩余 xx”快捷条，底部导航更干净\r\n- 删除表盘地图右下角蓝色归属信息圆点（MapLibre i 按钮）\r\n- 表盘地图支持双指缩放与拖动，不再被表盘翻页/滚动抢手势\r\n- 放大 1×2 通栏爬坡规划格的坡度/均坡/海拔字体\r\n- 爬坡规划按当前/前方规划坡的真实海拔剖面与局部坡度着色，不再显示固定示意彩虹坡\r\n- 识别到进入爬坡时自动跳到带爬坡规划的表盘",
   "publishedAt": "2026-12-31"
 }
