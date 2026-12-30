@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.85",
-  "versionCode": 87,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk",
+  "latestVersion": "0.3.86",
+  "versionCode": 88,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.85/AFoot-0.3.85-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk"
   ],
-  "sha256": "a924f494ce8e6a61b3ed9d0f9b1f3f3599b52652b85402bfda98ba55215e5231",
+  "sha256": "ece8241ff4548518cc2786469ae69c40ffc30c577483c9d7b90cc806d96fd10f",
   "size": 139676616,
-  "releaseNotes": "0.3.85 更新内容\r\n- 地图定位点：头像圆盘略微放大，刚好盖住方向箭头底边左右两个角；方向箭头再向外面伸一点\r\n- 修复地图偶尔突然闪一下黑屏后恢复正常的问题（安卓底图改用 TextureView 渲染，避免相机移动/重绘时透出黑底）",
+  "releaseNotes": "0.3.86 更新内容\n- 导航转弯提示：手机地图页与表盘地图格（2×2 及以上）显示绿色转向卡片，前方 500m 内实时倒数，过弯自动切到下一弯或消失；码表端 2×2 及以上表盘地图格同步显示\n- 码表端按真实转弯点计算距离与左右方向，密集直行采样点不再误触发或算错转弯距离",
   "publishedAt": "2026-12-30"
 }
