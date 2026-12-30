@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.69",
-  "versionCode": 71,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.69/AFoot-0.3.69-arm64.apk",
+  "latestVersion": "0.3.70",
+  "versionCode": 72,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.69/AFoot-0.3.69-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.69/AFoot-0.3.69-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.69/AFoot-0.3.69-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk"
   ],
-  "sha256": "eb4a31076973755b1a1da62007f2b9ef145620fb08697dc76cb36749ea7ed48f",
-  "size": 139609344,
-  "releaseNotes": "",
+  "sha256": "b3fbe3235ab266eaec634c0e758684e00687039088b3d67757d1f93e71fa7a16",
+  "size": 139543884,
+  "releaseNotes": "0.3.70 更新内容\r\n- 定位点改为“圆圈 + 实心方向箭头”（高德地图样式）\r\n- 删除路面和导航路线上的导向箭头\r\n- 修复高缩放时主干道路面消失（地图样式过滤条件兼容问题）\r\n- 补齐渠江路在锦绣跨线桥处的断口\r\n- 更新页只保留 GitHub 自动更新，并显示本次更新内容",
   "publishedAt": "2026-12-30"
 }
