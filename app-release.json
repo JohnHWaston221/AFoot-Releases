@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.81",
-  "versionCode": 83,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.81/AFoot-0.3.81-arm64.apk",
+  "latestVersion": "0.3.82",
+  "versionCode": 84,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.82/AFoot-0.3.82-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.81/AFoot-0.3.81-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.81/AFoot-0.3.81-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.81/AFoot-0.3.81-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.82/AFoot-0.3.82-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.82/AFoot-0.3.82-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.82/AFoot-0.3.82-arm64.apk"
   ],
-  "sha256": "90e0753f5f5633835359621d6a50185181e8758b04115725762ee47170e6cc27",
-  "size": 139676544,
-  "releaseNotes": "0.3.81 更新内容\n- 桥头衔接优化：桥端改为齐平平接，桥描边线宽与地面道路一致，消除桥头圆头压路和宽度台阶；桥面与描边色差收柔，桥与地面路衔接更自然\n- 桥名标注覆盖所有命名道路桥：按 is_bridge + name 自动标注全部道路桥（不限定单座桥，也不混入铁路/小路线名），成都离线包内 3037 条命名道路桥要素均适用\n- 修复导航蓝线压定位点：路线图层移到标注层之下，定位点压住蓝线；蓝线裁头按白盘半径+蓝线半宽，蓝色圆头刚好贴住定位点外缘，不再盖住白环或方向箭头",
+  "sha256": "dba20893042ab9d33d5c010d3d1ecd12826b875dc3a91827dcdfbf948514459c",
+  "size": 139676756,
+  "releaseNotes": "0.3.82 更新内容\n- 桥与道路衔接按高德地图桥体设计重做：桥面和地面道路同色同宽，桥头不再出现蓝灰色块、平口/圆口接缝或宽度台阶\n- 立体感改由桥下白色镂空与柔和投影表现：跨线桥处下方道路自然断开留缝，桥头阴影柔和渐隐，桥与路衔接更接近高德观感\n- 保留全部命名道路桥标注、路线层在定位点之下、蓝线圆头贴合定位点外缘等 0.3.81 修复",
   "publishedAt": "2026-12-30"
 }
