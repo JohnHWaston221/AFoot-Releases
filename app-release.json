@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.90",
-  "versionCode": 92,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk",
+  "latestVersion": "0.3.91",
+  "versionCode": 93,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.90/AFoot-0.3.90-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk"
   ],
-  "sha256": "5af508e0f125d8fb286154f8f68a6914512a83a1fa33aeefec7c14705b5ea3bb",
+  "sha256": "2c1a038a2262a3d1d99eb48b9af409daf9576e7f4e59d3b34b5a13e86ecafd53",
   "size": 139677076,
-  "releaseNotes": "0.3.90 更新内容\r\n- 删除底栏上方“导航中 · 剩余 xx”快捷条，底部导航更干净\r\n- 删除表盘地图右下角蓝色归属信息圆点（MapLibre i 按钮）\r\n- 表盘地图支持双指缩放与拖动，不再被表盘翻页/滚动抢手势\r\n- 放大 1×2 通栏爬坡规划格的坡度/均坡/海拔字体\r\n- 爬坡规划按当前/前方规划坡的真实海拔剖面与局部坡度着色，不再显示固定示意彩虹坡\r\n- 识别到进入爬坡时自动跳到带爬坡规划的表盘",
+  "releaseNotes": "0.3.91 更新内容\r\n- 修复表盘地图无法拖动/双指缩放：手指按在地图上时临时关闭表盘翻页和页面滚动\r\n- 爬坡规划格改为四列指标，同一格标签/数值字号统一（1×2 标签 10 / 数值 17）\r\n- 设置 → 自定义表盘的爬坡规划预览同步放大字号，与首页/骑行页一致\r\n- 空态不再显示两条细线，有坡度数据时柱状图占满剩余高度并按真实坡度着色\r\n- 爬坡规划继续按当前/前方规划坡的真实海拔剖面与局部坡度着色，识别进入爬坡自动跳到爬坡表盘",
   "publishedAt": "2026-12-31"
 }
