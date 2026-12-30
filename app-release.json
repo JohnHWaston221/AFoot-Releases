@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.83",
-  "versionCode": 85,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.83/AFoot-0.3.83-arm64.apk",
+  "latestVersion": "0.3.84",
+  "versionCode": 86,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.83/AFoot-0.3.83-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.83/AFoot-0.3.83-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.83/AFoot-0.3.83-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.84/AFoot-0.3.84-arm64.apk"
   ],
-  "sha256": "32f684f0fa3337ea1c133104418dfccdbb84a086960ce03c4387ec9c9b960395",
+  "sha256": "f1624159325cc911c9190fac04c4d4a50fa67142c902761b9120feceff97f194",
   "size": 139676616,
-  "releaseNotes": "0.3.83 更新内容\r\n- 修复高缩放桥头出现横向深灰短横线（0.3.82 桥投影层压在地面道路之上、投影端点露到路面形成）；投影层移到地面道路之下，桥面/描边/桥名与白色镂空保持不变\r\n- 修复放大缩小时导航/预览蓝线与定位点之间先空出一截、过一会儿才接上的问题：路线不再按缩放裁头，始终从定位点出发并由定位圆盘自然遮盖线头",
+  "releaseNotes": "0.3.84 更新内容\r\n- 地图定位点：换头像后头像旁的方向箭头偏小，已放大方向箭头；圆盘大小与中心位置、路线贴点与跟随逻辑保持不变\r\n- 我的：资料卡删除“本机头像 · 不登录也可用，地图定位点显示同一头像”说明，昵称字号略放大，在卡片内上下居中并保持左对齐\r\n- 头像与昵称：删除昵称输入框下方的说明文字",
   "publishedAt": "2026-12-30"
 }
