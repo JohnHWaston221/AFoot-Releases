@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.74",
-  "versionCode": 76,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.74/AFoot-0.3.74-arm64.apk",
+  "latestVersion": "0.3.75",
+  "versionCode": 77,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.74/AFoot-0.3.74-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.74/AFoot-0.3.74-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.74/AFoot-0.3.74-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk"
   ],
-  "sha256": "63f6e392a83082870da0b864a9a9ddf1cc8739ae77ee17676ff19b59398ab0b2",
+  "sha256": "571564d7c98595d71d133ff6f6bbcc6cfc011d9b0157cccaf2d32a9b15187ec0",
   "size": 139543752,
-  "releaseNotes": "0.3.74 更新内容\n- 修复长按选终点后开始导航时，路线起点与当前定位点不一致、定位点跑偏的问题：定位点、镜头、路线规划统一使用同一份实时定位\n- 道路导向箭头尺寸 z18 封顶，最大缩放不偏出车道\n- 支路汇入主路修正：不再断头、不贯穿主路\n- 定位点/头像 4× 超采样清晰渲染，换头像内圈自动更新",
+  "releaseNotes": "0.3.75 更新内容\n- 长按选终点后预览路线自动从当前定位点接线，底栏「开始导航」出发前按实时定位重算起点，不再与蓝点错开\n- 道路导向箭头尺寸 z18 封顶，最大缩放不偏出车道\n- 支路汇入主路修正：不再断头、不贯穿主路\n- 导航中蓝线从定位圆盘外缘开始，不再穿进定位点内部\n- 定位点/头像 4× 超采样清晰渲染，换头像内圈自动更新",
   "publishedAt": "2026-12-30"
 }
