@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.72",
-  "versionCode": 74,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.72/AFoot-0.3.72-arm64.apk",
+  "latestVersion": "0.3.73",
+  "versionCode": 75,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.73/AFoot-0.3.73-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.72/AFoot-0.3.72-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.72/AFoot-0.3.72-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.72/AFoot-0.3.72-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.73/AFoot-0.3.73-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.73/AFoot-0.3.73-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.73/AFoot-0.3.73-arm64.apk"
   ],
-  "sha256": "9cf8488dc74849fa75af30e5f09b098f2d25279f5a72ecaf3df3ce1da6804c23",
-  "size": 139543756,
-  "releaseNotes": "0.3.72 更新内容\r\n- 彻底回退自制单行道拆层，恢复 Protomaps 原版双幅路/立交路网，修掉“一条路叠上去”\r\n- 恢复原版路面方向箭头（与原生路网同层对齐）\r\n- 修复双幅路/立交匝道线宽错乱、看起来像一条路叠上去的问题\r\n- 地铁 A/B/C/D 出口、公交站等地图图标点击可弹出信息并导航\r\n- 修复回到我/看全程后定位突然飘走，导航镜头防抖减少闪屏",
+  "sha256": "9cd4032c6969a5dbab83855c7ede69c777f612ba698a7d5aefe75451ddb2fbf8",
+  "size": 139543752,
+  "releaseNotes": "0.3.73 更新内容\n- 道路导向箭头尺寸在 z18 封顶（0.40，约 7.6px），最大缩放不再继续放大，不会偏出 11px 车道\n- 支路汇入主路修正：道路描边先画、支路填充再接主路填充，接入处不再断开也不会贯穿主路\n- 恢复 Protomaps 原版路网，无自制 --oneway 拆层，无叠路台阶\n- 定位点/头像 4× 超采样 192×192 清晰渲染，换头像内圈自动更新\n- 地铁出口、公交站等图标点击可弹信息并导航",
   "publishedAt": "2026-12-30"
 }
