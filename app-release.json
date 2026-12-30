@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.75",
-  "versionCode": 77,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk",
+  "latestVersion": "0.3.76",
+  "versionCode": 78,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.75/AFoot-0.3.75-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk"
   ],
-  "sha256": "571564d7c98595d71d133ff6f6bbcc6cfc011d9b0157cccaf2d32a9b15187ec0",
-  "size": 139543752,
-  "releaseNotes": "0.3.75 更新内容\n- 长按选终点后预览路线自动从当前定位点接线，底栏「开始导航」出发前按实时定位重算起点，不再与蓝点错开\n- 道路导向箭头尺寸 z18 封顶，最大缩放不偏出车道\n- 支路汇入主路修正：不再断头、不贯穿主路\n- 导航中蓝线从定位圆盘外缘开始，不再穿进定位点内部\n- 定位点/头像 4× 超采样清晰渲染，换头像内圈自动更新",
+  "sha256": "a73b169569ce75ddb80927dd199480c997b49c7a3d63cc66307e72cb5085238f",
+  "size": 139676420,
+  "releaseNotes": "0.3.76 更新内容\n- 修复结束导航/移动地图后重新开始导航时定位点与路线脱节：地图蓝线改为直接使用“从当前定位点出发/按已骑里程裁剪”的生效路线，蓝点移动只刷新路线不重建其他图层\n- 导航蓝线不再插进定位圆点：线头停在定位圆盘外缘（按屏幕圆盘半径换算并随缩放变化）\n- 沿途补给入口提前到选完路线即可使用（底部卡片「开始导航」旁新增「沿途补给」按钮），无需先开始导航\n- 最大缩放时“飘在路外”的方向箭头修复：箭头只画在真实渲染的道路上，不再出现在未渲染的小径/人行道上\n- 最大缩放滑动掉帧优化：高缩放道路线宽改为每放大一级×2 等比变宽（原样式每级×3 导致线宽爆炸、填充过重），既保持道路随缩放变宽又显著降低渲染负担",
   "publishedAt": "2026-12-30"
 }
