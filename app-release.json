@@ -1,14 +1,14 @@
 {
-    "latestVersion":  "0.3.87",
-    "versionCode":  89,
-    "apkUrl":  "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk",
-    "apkMirrors":  [
-                       "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk",
-                       "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk",
-                       "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk"
-                   ],
-    "sha256":  "4b3cc844fed33a98bc48ec93294dd713b80901ba856f8b7abeaa8cf4a240d10e",
-    "size":  139676616,
-    "releaseNotes":  "0.3.87 鏇存柊鍐呭\r\n- 杞集鎻愮ず鍗＄墖鍙湪銆岃缃?鈫?瀵艰埅涓庣埇鍧″弬鏁般€嶄腑鍏抽棴锛屼篃鍙嚜瀹氫箟鎻愬墠澶氬皯绫虫彁閱掞紙50鈥?000m锛岄粯璁?500m锛?\n- 璇ヨ缃細鍚屾鍒板凡杩炴帴鐮佽〃锛氬叧闂悗鐮佽〃鍦板浘椤典笌 2脳2 鍙婁互涓婅〃鐩樺湴鍥炬牸涓嶅啀鏄剧ず杞集鍗★紝鑷畾涔夎窛绂诲悓鏍风敓鏁?",
-    "publishedAt":  "2026-12-30"
+  "latestVersion": "0.3.88",
+  "versionCode": 90,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk",
+  "apkMirrors": [
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk"
+  ],
+  "sha256": "315207066a7859a51407f975493ee9d91fec1ec56387b2dad0251045a56c6894",
+  "size": 139677076,
+  "releaseNotes": "0.3.88 更新内容\n- 转弯提示改为码表同款顶部深色双行小窗：上排大字当前弯箭头+距离，下排小字下一个弯；只剩一个弯时整块放大为单行\n- 过弯时下排翻滚升到上排放大，旧上排翻走；下一个弯自动滚入下排\n- 地图页顶部显示；骑行首页仅在表盘放了地图格且地图格≥2×2 时在地图格内部显示（无地图格/小格不显示，大格固定尺寸不缩小）\n- 同步码表固件：导航转弯卡改为深色双行/单行大卡，支持第二弯",
+  "publishedAt": "2026-12-31"
 }
