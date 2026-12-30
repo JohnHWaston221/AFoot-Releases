@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.91",
-  "versionCode": 93,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk",
+  "latestVersion": "0.3.92",
+  "versionCode": 94,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.91/AFoot-0.3.91-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk"
   ],
-  "sha256": "2c1a038a2262a3d1d99eb48b9af409daf9576e7f4e59d3b34b5a13e86ecafd53",
+  "sha256": "c197e88dc200315cce610c8274546fb1b367dd23326ff6f89228b68847d8380d",
   "size": 139677076,
-  "releaseNotes": "0.3.91 更新内容\r\n- 修复表盘地图无法拖动/双指缩放：手指按在地图上时临时关闭表盘翻页和页面滚动\r\n- 爬坡规划格改为四列指标，同一格标签/数值字号统一（1×2 标签 10 / 数值 17）\r\n- 设置 → 自定义表盘的爬坡规划预览同步放大字号，与首页/骑行页一致\r\n- 空态不再显示两条细线，有坡度数据时柱状图占满剩余高度并按真实坡度着色\r\n- 爬坡规划继续按当前/前方规划坡的真实海拔剖面与局部坡度着色，识别进入爬坡自动跳到爬坡表盘",
+  "releaseNotes": "0.3.92 更新内容\r\n- 表盘地图：有地图时只有屏幕左右边缘起手才翻页；中间拖动/缩放地图不再误翻页，无地图表盘仍任意位置翻页\r\n- 表盘地图头像旁新增蓝色朝向箭头，随手机朝向旋转（有头像画头像+箭头，无头像也有箭头）\r\n- 导航时表盘地图按当前路线段方向旋转（前方行进路线朝上），未导航正北朝上\r\n- 导航中未点“开始骑行”也显示前方/当前规划坡；仍只认当前导航/路书路线上的坡，取顺路最近一个\r\n- 爬坡规划四列指标字号统一（1×2 标签 10 / 数值 17），设置预览同步\r\n- 地图页导航中新增“下发码表”按钮，已连接码表时随时可把当前路线下发并开始码表导航",
   "publishedAt": "2026-12-31"
 }
