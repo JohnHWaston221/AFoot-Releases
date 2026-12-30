@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.70",
-  "versionCode": 72,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk",
+  "latestVersion": "0.3.71",
+  "versionCode": 73,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.71/AFoot-0.3.71-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.70/AFoot-0.3.70-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.71/AFoot-0.3.71-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.71/AFoot-0.3.71-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.71/AFoot-0.3.71-arm64.apk"
   ],
-  "sha256": "b3fbe3235ab266eaec634c0e758684e00687039088b3d67757d1f93e71fa7a16",
-  "size": 139543884,
-  "releaseNotes": "0.3.70 更新内容\r\n- 定位点改为“圆圈 + 实心方向箭头”（高德地图样式）\r\n- 删除路面和导航路线上的导向箭头\r\n- 修复高缩放时主干道路面消失（地图样式过滤条件兼容问题）\r\n- 补齐渠江路在锦绣跨线桥处的断口\r\n- 更新页只保留 GitHub 自动更新，并显示本次更新内容",
+  "sha256": "e1d9d4812e116df2b730cda8e231f8bd5aa0b39920b35864f6fccc0e9ab02359",
+  "size": 139543920,
+  "releaseNotes": "0.3.71 更新内容\r\n- 定位点改为高德同款“白边圆盘 + 一体实心三角方向箭头”，静止时也随手机罗盘转动\r\n- 恢复路面单向方向箭头，居中贴在车道内，不再歪出路面\r\n- 修复双幅路/立交匝道线宽错乱、看起来像一条路叠上去的问题\r\n- 地铁 A/B/C/D 出口、公交站等地图图标点击可弹出信息并导航\r\n- 修复回到我/看全程后定位突然飘走，导航镜头防抖减少闪屏",
   "publishedAt": "2026-12-30"
 }
