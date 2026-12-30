@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.86",
-  "versionCode": 88,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk",
-  "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.86/AFoot-0.3.86-arm64.apk"
-  ],
-  "sha256": "ece8241ff4548518cc2786469ae69c40ffc30c577483c9d7b90cc806d96fd10f",
-  "size": 139676616,
-  "releaseNotes": "0.3.86 更新内容\n- 导航转弯提示：手机地图页与表盘地图格（2×2 及以上）显示绿色转向卡片，前方 500m 内实时倒数，过弯自动切到下一弯或消失；码表端 2×2 及以上表盘地图格同步显示\n- 码表端按真实转弯点计算距离与左右方向，密集直行采样点不再误触发或算错转弯距离",
-  "publishedAt": "2026-12-30"
+    "latestVersion":  "0.3.87",
+    "versionCode":  89,
+    "apkUrl":  "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk",
+    "apkMirrors":  [
+                       "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk",
+                       "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk",
+                       "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.87/AFoot-0.3.87-arm64.apk"
+                   ],
+    "sha256":  "4b3cc844fed33a98bc48ec93294dd713b80901ba856f8b7abeaa8cf4a240d10e",
+    "size":  139676616,
+    "releaseNotes":  "0.3.87 鏇存柊鍐呭\r\n- 杞集鎻愮ず鍗＄墖鍙湪銆岃缃?鈫?瀵艰埅涓庣埇鍧″弬鏁般€嶄腑鍏抽棴锛屼篃鍙嚜瀹氫箟鎻愬墠澶氬皯绫虫彁閱掞紙50鈥?000m锛岄粯璁?500m锛?\n- 璇ヨ缃細鍚屾鍒板凡杩炴帴鐮佽〃锛氬叧闂悗鐮佽〃鍦板浘椤典笌 2脳2 鍙婁互涓婅〃鐩樺湴鍥炬牸涓嶅啀鏄剧ず杞集鍗★紝鑷畾涔夎窛绂诲悓鏍风敓鏁?",
+    "publishedAt":  "2026-12-30"
 }
