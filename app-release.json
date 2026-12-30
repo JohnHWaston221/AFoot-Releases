@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.76",
-  "versionCode": 78,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk",
+  "latestVersion": "0.3.77",
+  "versionCode": 79,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.77/AFoot-0.3.77-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.76/AFoot-0.3.76-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.77/AFoot-0.3.77-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.77/AFoot-0.3.77-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.77/AFoot-0.3.77-arm64.apk"
   ],
-  "sha256": "a73b169569ce75ddb80927dd199480c997b49c7a3d63cc66307e72cb5085238f",
-  "size": 139676420,
-  "releaseNotes": "0.3.76 更新内容\n- 修复结束导航/移动地图后重新开始导航时定位点与路线脱节：地图蓝线改为直接使用“从当前定位点出发/按已骑里程裁剪”的生效路线，蓝点移动只刷新路线不重建其他图层\n- 导航蓝线不再插进定位圆点：线头停在定位圆盘外缘（按屏幕圆盘半径换算并随缩放变化）\n- 沿途补给入口提前到选完路线即可使用（底部卡片「开始导航」旁新增「沿途补给」按钮），无需先开始导航\n- 最大缩放时“飘在路外”的方向箭头修复：箭头只画在真实渲染的道路上，不再出现在未渲染的小径/人行道上\n- 最大缩放滑动掉帧优化：高缩放道路线宽改为每放大一级×2 等比变宽（原样式每级×3 导致线宽爆炸、填充过重），既保持道路随缩放变宽又显著降低渲染负担",
+  "sha256": "86540061e769959680a4915acb6a7136322c681c0f04148c2fab8b5c06931bac",
+  "size": 139676456,
+  "releaseNotes": "0.3.77 更新内容\r\n- 修复 0.3.76 高缩放整屏发灰、道路与楼宇消失：撤销每级×2 的线宽放大，恢复官方线宽曲线，z>18 改为温和增长（最大 2 倍封顶），道路/建筑/路名恢复显示\r\n- 修复导航蓝线与定位圆盘之间空一大段：按 MapLibre 512 像素世界宽度重新换算圆盘半径，线头正好贴住圆盘外缘\r\n- 最大缩放时道路方向箭头不再散落、重新落在道路中心线上（随道路宽度恢复）",
   "publishedAt": "2026-12-30"
 }
