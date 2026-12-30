@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.88",
-  "versionCode": 90,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk",
+  "latestVersion": "0.3.89",
+  "versionCode": 91,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.88/AFoot-0.3.88-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.89/AFoot-0.3.89-arm64.apk"
   ],
-  "sha256": "315207066a7859a51407f975493ee9d91fec1ec56387b2dad0251045a56c6894",
+  "sha256": "7ffaf48a40a945bddfdd448c57cfbe00ef7bbf0aaa293f513fd019478816f8b9",
   "size": 139677076,
-  "releaseNotes": "0.3.88 更新内容\n- 转弯提示改为码表同款顶部深色双行小窗：上排大字当前弯箭头+距离，下排小字下一个弯；只剩一个弯时整块放大为单行\n- 过弯时下排翻滚升到上排放大，旧上排翻走；下一个弯自动滚入下排\n- 地图页顶部显示；骑行首页仅在表盘放了地图格且地图格≥2×2 时在地图格内部显示（无地图格/小格不显示，大格固定尺寸不缩小）\n- 同步码表固件：导航转弯卡改为深色双行/单行大卡，支持第二弯",
+  "releaseNotes": "0.3.89 更新内容\r\n- 修复导航中定位丢失：Android 强制 GPS 通道设置被注释吞掉的问题；无 GPS 首点时先用路线起点兜底，头像/镜头/转弯卡不再空白\r\n- 修复导航初始下一弯距离错误（之前按整条路线长度算），2×2+ 表盘地图格恢复顶部深色双行转弯卡（当前弯+下一弯）\r\n- 接近转弯/双岔路/连续岔路 140m 内自动放大地图，过弯后恢复\r\n- 「我的」首页新增转弯提示开关与提前距离：可关闭，可在 50–2000m 内预设或自定义\r\n- 表盘地图格与地图页同一套显示：当前头像、起点/终点红点、路线；支持手指缩放平移，删除右下角误触的蓝色悬浮按钮\r\n- 表盘地图格与地图页的定位互通，地图页已定位后表盘格不再显示“等待定位”；全屏导航“回到我”在定位未到时给出明确提示并重试定位\r\n- 表盘爬坡卡“当前坡度/均坡”改为占满整行且自动缩放不截断；普通骑行非爬坡路段也实时显示当前坡度与本次均坡，数据来自实时定位/码表帧",
   "publishedAt": "2026-12-31"
 }
