@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.102",
-  "versionCode": 104,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk",
+  "latestVersion": "0.3.103",
+  "versionCode": 105,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk"
   ],
-  "sha256": "09b4b218952f442514b28ded8ec4f4d85b9c0ac022a7637b763fc6c3f0a3f9d9",
-  "size": 141161391,
-  "releaseNotes": "0.3.102 更新内容\n- 天气首页动效增强：雨滴落地溅起水冠涟漪、云底受光（夜间冷蓝/雨雷冷银/白天暖金反照光）\n- 逐小时预报页重做：整页统一色调渐变、卡片与底色融合（不再纯白硬接）；温度折线图可左右滑动查看过去 24 小时、现在与未来 48 小时；逐小时明细带时刻/日期/天气/空气 AQI/降水概率/温度\n- 空气质量页新增：逐小时 AQI 柱状图（24 根、标出现在与峰值）与污染物分项（PM2.5/PM10/O3/SO2/NO2/CO 当前浓度及国标二级限值参考）\n- 某天天气详情页支持左右滑动切换相邻日期\n- 骑行数据页排版收紧：顶部常驻分区跳转条（日历/统计/目标/每周/纪录/趋势/记录），日历可一键折叠、格子更紧凑，年度统计改三列；选日期后提示与清除更顺手",
+  "sha256": "2de937f675325abfb1947ac5776a05b202ce951dcb336753975700b0d2a7e1ce",
+  "size": 141161419,
+  "releaseNotes": "0.3.103 更新内容\n- 底部导航栏第一项改名为「天气 / Weather」，图标换成云朵（该页本来就是天气首页，之前标签还写着骑行）\n- 修复天气首页底部“数据发布于 / 天气来源”一行在窄屏（320dp）下右侧溢出 22px 的问题\n- 新增骑行数据页三种备选排法示意图（仅设计预览，正式页面暂未替换）：A 顶部分段 Tab、B 仪表盘+二级入口、C 横向滑动卡片分页",
   "publishedAt": "2026-12-31"
 }
