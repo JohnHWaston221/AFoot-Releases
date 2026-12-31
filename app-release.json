@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.101",
-  "versionCode": 103,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk",
+  "latestVersion": "0.3.102",
+  "versionCode": 104,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.102/AFoot-0.3.102-arm64.apk"
   ],
-  "sha256": "0d1e9f14f3e577ac89fd9b85040d1b04a392812c9d50d2b5a2472fddfca146b4",
-  "size": 141030147,
-  "releaseNotes": "0.3.101 更新内容\n- 天气页背景升级为写实风：积云/雨云/云带真人照片质感云层分层漂移（多张写实云精灵按风速移动、呼吸缩放、镜像翻转、夜色/晨昏调色），太阳改为过曝柔核+大气光晕+镜头眩光，雨丝、玻璃水珠、雪花、闪电、星空全部实时动画\n- 首页所有天气信息都能点：大温度区域、逐小时预报、7 日预报每一行、体感温度、风向风力、湿度、紫外线、能见度、气压、日出日落、空气质量，右上角均有 › 提示\n- 新增天气详情页：某天详情（温度/降水/7 日走势）、逐小时详情（温度曲线+逐小时明细）、空气质量详情（AQI 等级色条+健康建议+分级说明）、体感/风（罗盘+蒲福风级表）/湿度/紫外线/能见度/气压详情、日出日落详情（太阳弧+昼长）",
+  "sha256": "09b4b218952f442514b28ded8ec4f4d85b9c0ac022a7637b763fc6c3f0a3f9d9",
+  "size": 141161391,
+  "releaseNotes": "0.3.102 更新内容\n- 天气首页动效增强：雨滴落地溅起水冠涟漪、云底受光（夜间冷蓝/雨雷冷银/白天暖金反照光）\n- 逐小时预报页重做：整页统一色调渐变、卡片与底色融合（不再纯白硬接）；温度折线图可左右滑动查看过去 24 小时、现在与未来 48 小时；逐小时明细带时刻/日期/天气/空气 AQI/降水概率/温度\n- 空气质量页新增：逐小时 AQI 柱状图（24 根、标出现在与峰值）与污染物分项（PM2.5/PM10/O3/SO2/NO2/CO 当前浓度及国标二级限值参考）\n- 某天天气详情页支持左右滑动切换相邻日期\n- 骑行数据页排版收紧：顶部常驻分区跳转条（日历/统计/目标/每周/纪录/趋势/记录），日历可一键折叠、格子更紧凑，年度统计改三列；选日期后提示与清除更顺手",
   "publishedAt": "2026-12-31"
 }
