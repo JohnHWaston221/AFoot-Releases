@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.99",
-  "versionCode": 101,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk",
+  "latestVersion": "0.3.100",
+  "versionCode": 102,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk"
   ],
-  "sha256": "5e8822e8c5e5b1ec9533f388c27d16837c118c384b4274d4465752a2f6e99301",
+  "sha256": "3f75df4ae34575e8694ff6a1ac658ecf8488fdde052770064271d7cbcb0b31c5",
   "size": 139743532,
-  "releaseNotes": "0.3.99 更新内容\n- 首页天气页按 vivo/iQOO 天气重做：背景随实时天气变化并带流动动画（晴/多云/阴/雨/雷阵雨/雪/雾、夜间星空月亮），版式含大温度、逐小时温度曲线、7 日预报（今天/明天/周X、降水概率、温度区间条）与体感温度/风/湿度/紫外线/能见度/气压/空气质量卡片\n- 删除天气页里的「开始骑行」大按钮（开始骑行保留在底部导航栏中间按钮）\n- 开始骑行后表盘铺满整屏，不再留上下大边距；删除表盘底部圆点和「左右滑动切换表盘」提示\n- 0.3.98 同批：App 更新下载剔除失效镜像、中途变慢自动重新测速切回最快线路",
+  "releaseNotes": "0.3.100 更新内容\r\n- 天气页背景铺满整屏：状态栏后面也是流动天气背景（不再有顶部白色条），状态栏图标改为白色透明\r\n- 能见度分级按 vivo 口径修正（3.6km 显示「一般」），气压新增 3 小时趋势「上升/下降/平稳」，空气质量仪表按等级着色\r\n- 沿用 0.3.99：首页 vivo/iQOO 风格动态天气页（大温度、逐小时曲线、7 日预报、体感/风/湿度/紫外线/能见度/气压/空气质量卡片，背景随晴/阴/雨/雷/雪/雾与昼夜变化并带流动动画）\r\n- 沿用 0.3.99：天气页无「开始骑行」大按钮（仅底栏中键）；开始骑行后表盘铺满整屏、无底部圆点和翻页提示",
   "publishedAt": "2026-12-31"
 }
