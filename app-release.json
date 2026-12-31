@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.110",
-  "versionCode": 112,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk",
+  "latestVersion": "0.3.111",
+  "versionCode": 113,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.111/AFoot-0.3.111-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.111/AFoot-0.3.111-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.111/AFoot-0.3.111-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.111/AFoot-0.3.111-arm64.apk"
   ],
-  "sha256": "3b029e108ad2efab653b179a348766263c8b52b6e003d754c80277a1a1b2545c",
-  "size": 141178303,
-  "releaseNotes": "0.3.110 更新内容（2027-01-01 凌晨反馈：底部导航切页更丝滑、去残影）\n- 底部导航切 Tab 动画重做：去掉「新页半透明淡入 + 旧页半透明淡出」的双层叠加（残影/重影来源）\n- 改为原生风格整屏推入：新页不透明从整屏侧边滑入盖在旧页上方；旧页不透明只做 24% 视差后退 + 轻微压暗\n- 380ms 快起慢停曲线；动画期间当前页置顶，Tab 用 Key 重排不丢状态；每页包 RepaintBoundary，离屏 Tab 继续停动画\n- 保留 0.3.109 天气改版：阴/雨/雪云层成团同速漂移、云底横条根因修复、雾天软边雾团、更真实雨雪",
+  "sha256": "ecb53903c70e1ffc1059c9d09ad89675ffad8d30123a630af61cb8efded130af",
+  "size": 141178159,
+  "releaseNotes": "0.3.111 更新内容（2027-01-01 凌晨反馈：传感器页重做、胎压乱扫设备修复）\n- 传感器页重新设计：顶部「我的传感器」一屏看全 7 个外设状态（心率带 / 速度·踏频 / 功率计 / 后视雷达 / 前轮胎压 / 后轮胎压），不用一直往下刷\n- 删掉永远点不了的旧版「扫描（码表执行）/ 手动配对」死按钮（AFoot 码表走 0xFF10 协议，旧 Helm 指令连不上，这些按钮以前只能置灰）；右上角刷新和「立即重扫 3 秒」现在真实调用手机直连 BLE 重扫\n- 手机直连标准 BLE：自动发现/保存/回连/忘记/立即重扫全部保留可用，并显示已连/已配对状态\n- 胎压区修复乱扫设备 bug：通用两帧解码的待确认设备不再混进「附近胎压传感器」（之前 Mesh 开关等无关蓝牙设备都会列出来）；关闭「显示全部蓝牙设备」时自动清掉非胎压候选\n- 胎压大段说明精简为一行，移除模拟注入调试按钮\n- 保留 0.3.110 底部导航整屏推入无残影切页动画与 0.3.109 天气动画真实化",
   "publishedAt": "2027-01-01"
 }
