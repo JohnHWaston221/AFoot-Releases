@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.96",
-  "versionCode": 98,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.96/AFoot-0.3.96-arm64.apk",
+  "latestVersion": "0.3.97",
+  "versionCode": 99,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.96/AFoot-0.3.96-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.96/AFoot-0.3.96-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.96/AFoot-0.3.96-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk"
   ],
-  "sha256": "ac9ca6d09a3124ed24e56466255671f080a6f003052834828c7856d260766e61",
-  "size": 139677076,
-  "releaseNotes": "0.3.96 更新内容\n- 点「开始骑行」进入表盘后：表盘铺满整屏，隐藏底部导航栏\n- 骑行中下拉系统通知栏：常驻「AFoot 骑行中」通知，可直接点「暂停骑行 / 继续骑行」和「结束骑行」\n- 底部导航栏显示时（未开始骑行）：切换页面只点底部导航栏，屏幕中间左右滑不再切页；开始骑行后左右滑才切换表盘（有地图格时从屏幕左右边缘起手，无地图格任意位置可滑）",
+  "sha256": "e90baef759e0e511bfef8ef6b024e5823fa91f4a641cbd61b02392f53cc2e04c",
+  "size": 139677632,
+  "releaseNotes": "0.3.97 更新内容\n- 首页改为与码表端首页一致的天气页：当前温度、天气现象与今日高/低、体感/湿度、风/AQI/降水、7 日预报，并带「开始骑行」按钮\n- 底部导航仍为 5 项（首页 / 数据 / 开始骑行 / 地图 / 我的）；点「开始骑行」后表盘铺满整屏，左右滑切表盘按地图格规则\n- 骑行中通过系统通知栏「AFoot 骑行中」直接 暂停 / 继续 / 结束骑行",
   "publishedAt": "2026-12-31"
 }
