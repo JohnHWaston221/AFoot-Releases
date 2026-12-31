@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.103",
-  "versionCode": 105,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk",
+  "latestVersion": "0.3.104",
+  "versionCode": 106,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.104/AFoot-0.3.104-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.103/AFoot-0.3.103-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.104/AFoot-0.3.104-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.104/AFoot-0.3.104-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.104/AFoot-0.3.104-arm64.apk"
   ],
-  "sha256": "2de937f675325abfb1947ac5776a05b202ce951dcb336753975700b0d2a7e1ce",
-  "size": 141161419,
-  "releaseNotes": "0.3.103 更新内容\n- 底部导航栏第一项改名为「天气 / Weather」，图标换成云朵（该页本来就是天气首页，之前标签还写着骑行）\n- 修复天气首页底部“数据发布于 / 天气来源”一行在窄屏（320dp）下右侧溢出 22px 的问题\n- 新增骑行数据页三种备选排法示意图（仅设计预览，正式页面暂未替换）：A 顶部分段 Tab、B 仪表盘+二级入口、C 横向滑动卡片分页",
+  "sha256": "99745e39f90903bebe8c4a630a002fc9962e96fd27e6f3f0ece70046861c6b34",
+  "size": 141161931,
+  "releaseNotes": "0.3.104 更新内容\n- 骑行数据页改为「仪表盘 + 二级入口」：首页只留年度概览大卡（可切年份）+ 2×2 入口（骑行日历 / 年度统计 / 个人纪录 / 目标与挑战，每个入口带一句现状摘要：本月几次多少公里、均速、最长单次、年度与本周目标百分比）+ 最近骑行 3 条\n- 点入口进入二级页：骑行日历（月历 + 选日期看当天记录 + 全部时间线）、年度统计（统计大卡 + 训练负荷与体能 + 最近趋势）、个人纪录、目标与挑战（年度目标 + 本周目标与连续骑行）\n- 最近骑行右上角「全部 N 次」进入完整记录列表（按月份分组，改名/导出 GPX/删除与之前一致）",
   "publishedAt": "2026-12-31"
 }
