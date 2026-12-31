@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.112",
-  "versionCode": 114,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.112/AFoot-0.3.112-arm64.apk",
+  "latestVersion": "0.3.113",
+  "versionCode": 115,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.112/AFoot-0.3.112-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.112/AFoot-0.3.112-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.112/AFoot-0.3.112-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk"
   ],
-  "sha256": "9f784e9c5b805bc39b614d38bd5a6e79782d24194b81e2bef7d6f70fb2456945",
-  "size": 141178619,
-  "releaseNotes": "0.3.112 更新内容（2027-01-01 凌晨反馈：仿 vivo 天气改版）\r\n- 天气图标全部重做为彩色立体实心图标（太阳/月牙带光芒、双层云、带雨丝和降水%的雨云、闪电、雪花、雾线），替换原来的空心线框图标，逐小时与 7 日一致\r\n- 逐小时预报左右横滑聚焦：滑到哪一小时那一列放大变清晰并显示降水%，其余列缩小变淡\r\n- 温度曲线上方新增跟随选中时刻移动的白色圆形温度气泡，选中点高亮虚线\r\n- 选中小时下方显示该小时详细数据（空气质量叶标 + 降水概率 + 天气现象），其他小时不显示；点已选中小时进详情页\r\n- 天气首屏顶部新增三列彩色重点数据：风向风力 / 空气质量 / 紫外线\r\n- 保留 0.3.111 传感器页重做与胎压修复、0.3.110 无残影切页、0.3.109 天气动画真实化",
+  "sha256": "79fe322e0d56a67a2a79641a33be8e02f69cea30937573c454fac115aa0f92af",
+  "size": 141244751,
+  "releaseNotes": "0.3.113 更新内容（2027-01-01 凌晨反馈：训练计划进数据页 + 自动同步码表 + 练完反馈 + 帮助全面更新）\r\n- 数据页顶部新增「训练计划」卡：今天练什么、类型/时长/备注、今日进度条、一周 7 天完成点、本周完成次数/分钟/达成率一屏看完\r\n- 训练计划如何生效：点「调整计划 / 本周安排」改周一到周日安排；默认「自动同步到码表」开启，修改计划或连上码表会自动下发（码表 0xFF23 特征），码表首页显示 TODAY: ENDURANCE 60 MIN / REST DAY；可关自动同步或点「立即同步」手动下发\r\n- 开始今日训练：一键自动匹配对应结构课程（阈值/甜区/耐力/长距离）并开始记录；休息日按钮显示今天休息\r\n- 练完反馈：当天累计骑行时长达到计划 80% 计完成，卡片显示已完成/进行中/未完成与完成度；结束骑行保存后弹出 4 秒自动消失的轻量训练反馈，不弹窗不挡操作；昨天漏练只在卡内温和提示\r\n- 帮助与功能指南全面更新为「现在的功能与用法」：新增 天气（彩色立体图标/逐小时横滑聚焦/温度气泡/动态背景）、底部导航与切页、训练计划与执行反馈；重写 传感器总览与手机直连、胎压传感器；保留并更新码表/数据/隐私等说明\r\n- 码表固件 0.3.113-fw 同步：新增 0xFF23 训练计划 ATP1 同步特征、首页今日训练显示、PROFILE 菜单新增 HELP 帮助页；保留天气动画 15fps/低电隔帧/离开暂停/玻璃缓存优化",
   "publishedAt": "2027-01-01"
 }
