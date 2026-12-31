@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.92",
-  "versionCode": 94,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk",
+  "latestVersion": "0.3.93",
+  "versionCode": 95,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.92/AFoot-0.3.92-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk"
   ],
-  "sha256": "c197e88dc200315cce610c8274546fb1b367dd23326ff6f89228b68847d8380d",
+  "sha256": "3e1e7007a3246f366efff466cbf0670aeda09965097ce8b05f4fb0ab1c09bdce",
   "size": 139677076,
-  "releaseNotes": "0.3.92 更新内容\r\n- 表盘地图：有地图时只有屏幕左右边缘起手才翻页；中间拖动/缩放地图不再误翻页，无地图表盘仍任意位置翻页\r\n- 表盘地图头像旁新增蓝色朝向箭头，随手机朝向旋转（有头像画头像+箭头，无头像也有箭头）\r\n- 导航时表盘地图按当前路线段方向旋转（前方行进路线朝上），未导航正北朝上\r\n- 导航中未点“开始骑行”也显示前方/当前规划坡；仍只认当前导航/路书路线上的坡，取顺路最近一个\r\n- 爬坡规划四列指标字号统一（1×2 标签 10 / 数值 17），设置预览同步\r\n- 地图页导航中新增“下发码表”按钮，已连接码表时随时可把当前路线下发并开始码表导航",
+  "releaseNotes": "0.3.93 更新内容\r\n- 首页未开始骑行时，表盘里的地图格也能手指拖动、双指缩放（地图整块都能起手，不会误切到别的 Tab，也不会带着页面滚动）\r\n- 表盘动态变色（心率/功率/踏频/速度随数值低于低阈值绿色、达到低阈值橙色、达到高阈值红色；可选只变数字或变格子底色）已用真实 Flutter 渲染逐项核对生效\r\n- 设置→自定义表盘预览的动态变色指标与默认阈值和首页实时表盘完全对齐（平均心率/平均功率/NP/最大速度等格子预览同样会变色）",
   "publishedAt": "2026-12-31"
 }
