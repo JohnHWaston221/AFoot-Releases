@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.94",
-  "versionCode": 96,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk",
+  "latestVersion": "0.3.95",
+  "versionCode": 97,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.95/AFoot-0.3.95-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.95/AFoot-0.3.95-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.95/AFoot-0.3.95-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.95/AFoot-0.3.95-arm64.apk"
   ],
-  "sha256": "3001085e3d7efde8dbf76b88f8bce161a0a3da24a339a2be3801956a47f76555",
+  "sha256": "37477d7c080f8d66e927b797514a163133202cb7ba9449fd033aea37f885f804",
   "size": 139677076,
-  "releaseNotes": "0.3.94 更新内容\n- 表盘里有地图格时：在地图格上拖动、双指缩放只操作地图；要切换表盘/底部页面，请从屏幕左边缘或右边缘起手横滑，避免误翻页\n- 表盘里没有地图格时：在屏幕任意位置左右滑都能直接切换页面\n- 帮助与功能指南新增「表盘里的地图格与左右滑切页」说明（骑行中与未开始骑行的首页表盘通用）",
+  "releaseNotes": "0.3.95 更新内容\n- 底部导航栏（骑行 / 数据 / 开始骑行 / 地图 / 我的）显示时：切换页面只点底部导航栏，在屏幕中间左右滑不再切页，避免误触\n- 点「开始骑行」进入表盘后：左右滑才用于切换表盘，并遵守地图格规则——表盘有地图格时从屏幕左/右边缘起手才翻页，地图格上拖动/双指缩放只操作地图；没有地图格时任意位置左右滑切换表盘\n- 帮助与功能指南同步更新「表盘里的地图格与左右滑切页」说明",
   "publishedAt": "2026-12-31"
 }
