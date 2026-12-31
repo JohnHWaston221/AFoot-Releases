@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.109",
-  "versionCode": 111,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.109/AFoot-0.3.109-arm64.apk",
+  "latestVersion": "0.3.110",
+  "versionCode": 112,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.109/AFoot-0.3.109-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.109/AFoot-0.3.109-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.109/AFoot-0.3.109-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.110/AFoot-0.3.110-arm64.apk"
   ],
-  "sha256": "835ad1694d168250faf4a881b209f6a043666ed2403e5d05698e14c47b69417a",
+  "sha256": "3b029e108ad2efab653b179a348766263c8b52b6e003d754c80277a1a1b2545c",
   "size": 141178303,
-  "releaseNotes": "0.3.109 更新内容（2027-01-01 凌晨反馈：天气动画更真实——阴天/雾不再一条一条）\n- 阴天/多云/雨/雪的天空云层改为「一整片同速缓慢漂移」：多朵积云/雨云精灵连成成团的满天云海，删掉会看成条带的宽幅云带精灵；云盖的体积明暗从 9 条扁椭圆改成 4 团大而圆的柔边体积光\n- 修掉一个藏得很深的渲染问题：积云云底反照光/云盖亮斑原来用「扁平椭圆 + 圆形径向渐变」，竖直方向被裁断形成一排排横向亮条（就是截图里一条条吹过去的东西），现改为按椭圆比例变形的柔边光斑\n- 雾天：7 条横向矩形雾带改成几片相互叠合的巨大柔边雾团同速飘过，整体一团雾\n- 雨幕：远处水汽帘幕同速整体推进，配三层雨丝和阵风摆动；雪天：整片雪云 + 三层飘雪\n- 同步码表端固件（0.3.108-fw）：状态栏图标按底色深浅自适应、所有主页/详情切换滑动动画+导航指示条动画、真实穿衣建议、天气背景 15fps + 低电量降半速 + 离开页面暂停定时器 + 磨砂卡片缓存、雾改整体软边雾团、雨雪三层景深",
+  "releaseNotes": "0.3.110 更新内容（2027-01-01 凌晨反馈：底部导航切页更丝滑、去残影）\n- 底部导航切 Tab 动画重做：去掉「新页半透明淡入 + 旧页半透明淡出」的双层叠加（残影/重影来源）\n- 改为原生风格整屏推入：新页不透明从整屏侧边滑入盖在旧页上方；旧页不透明只做 24% 视差后退 + 轻微压暗\n- 380ms 快起慢停曲线；动画期间当前页置顶，Tab 用 Key 重排不丢状态；每页包 RepaintBoundary，离屏 Tab 继续停动画\n- 保留 0.3.109 天气改版：阴/雨/雪云层成团同速漂移、云底横条根因修复、雾天软边雾团、更真实雨雪",
   "publishedAt": "2027-01-01"
 }
