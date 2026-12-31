@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.97",
-  "versionCode": 99,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk",
+  "latestVersion": "0.3.98",
+  "versionCode": 100,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.97/AFoot-0.3.97-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk"
   ],
-  "sha256": "e90baef759e0e511bfef8ef6b024e5823fa91f4a641cbd61b02392f53cc2e04c",
+  "sha256": "a537500a84ae224629862cf2965d7e065784e018b0aad780c5e41cf4221ab38b",
   "size": 139677632,
-  "releaseNotes": "0.3.97 更新内容\n- 首页改为与码表端首页一致的天气页：当前温度、天气现象与今日高/低、体感/湿度、风/AQI/降水、7 日预报，并带「开始骑行」按钮\n- 底部导航仍为 5 项（首页 / 数据 / 开始骑行 / 地图 / 我的）；点「开始骑行」后表盘铺满整屏，左右滑切表盘按地图格规则\n- 骑行中通过系统通知栏「AFoot 骑行中」直接 暂停 / 继续 / 结束骑行",
+  "releaseNotes": "0.3.98 更新内容\n- 修复 App 更新下载有时越下越慢：下载前剔除已失效/无速度的备用镜像，只保留实测可用且最快的线路；下载中途某条线路变慢或断流时自动重新测速并切回当前最快线路",
   "publishedAt": "2026-12-31"
 }
