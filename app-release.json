@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.105",
-  "versionCode": 107,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.105/AFoot-0.3.105-arm64.apk",
+  "latestVersion": "0.3.106",
+  "versionCode": 108,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.105/AFoot-0.3.105-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.105/AFoot-0.3.105-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.105/AFoot-0.3.105-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk"
   ],
-  "sha256": "2da4131c8bd8c420143ece77300402b374f6fa16061044bc0dc9435455629a26",
+  "sha256": "b297da95b8b17df8ec85ae766308b780fc4b4c8aca50d0f6e154365f78deab12",
   "size": 141178343,
-  "releaseNotes": "0.3.105 更新内容（2026-12-31 晚反馈修复）\r\n- 天气首页：删掉右上角与背景风格不一致的大号月亮/云图标；逐小时预报改为「未来 24 小时」左右滑动；底部导航条改为与天空最底色同色渐变（不再是另一层蒙版）\r\n- 所有天气详情页（某天详情 / 逐小时 / 空气质量 / 体感 / 风 / 湿度 / 紫外线 / 能见度 / 气压 / 日出日落）：整页底色改成与顶部天气色同色的满铺渐变，卡片改半透明玻璃卡，不再上深下浅两截\r\n- 字体与柱状图：详情页各项小字整体放大（柱状图数值 9→12.5、小时刻度 8.5→10.5，折线温度标签 11.5→13/14.5 等）\r\n- 排版：竖排「键: 值」列表改为指标磁贴网格（某天详情的温度 3 列、实况指标 2 列，其它详情页实况数值同样磁贴化）\r\n- 骑行数据页 / 其它带 AppBar 的页面：状态栏与顶栏统一同一底色，滚动不再出现 M3 灰紫蒙版（顶部一色到底）\r\n- 地图页：地图一直铺到状态栏后面，顶部浮层自动下移状态栏高度，不再「状态栏白 + 下面灰」\r\n- 骑行防返回误退出：骑行中系统返回键 / 侧边返回手势只把 App 退到后台，不结束骑行、不弹栈；只有通知栏/底部面板的暂停/结束骑行能改变状态；修复重复开始骑行会叠一条新记录\r\n- 天气地点：切换城市后自动强制刷新（失败自动重试一次，不用手动下拉）；切回「跟随定位」自动重新取当前区县名；地名统一简体（如「锦江区」，不再出现繁体「錦江區」）",
-  "publishedAt": "2026-12-31"
+  "releaseNotes": "0.3.106 更新内容（2027-01-01 凌晨真机反馈修复）\n- 天气首页底部导航条：不再做由浅到深的渐变，整条统一为与天空最底色相同的纯色\n- 天气详情页：所有天气（阴 / 小雨 / 晴 / 霾 / 雪…）整页底色统一为同一套深蓝灰，不再因天气不同深浅不一\n- 骑行表盘：开始骑行后顶部地图一直铺到手机状态栏后面（去掉顶部白条），其它表盘格自动下移避开状态栏\n- 骑行通知：控制条通知被划掉后自动重新贴回，不会出现「通知没了没法暂停、只能退出 App」的情况\n- 状态栏图标：地图页 / 骑行表盘按背景亮度自动切深色或浅色状态栏图标，白底时时间、电量、信号不再是白色看不清\n- 逐小时 AQI 柱状图：不再把 24 根柱子硬挤一屏——改为横向滑动查看，每根柱顶固定显示 16px 加粗数值、底部 13px 时刻，默认自动滚到「现在」\n- 逐小时温度折线图 / 7 日温度走势：数值与刻度整体放大（13→14.5~16.5），每小时一列可左右滑动\n- 页面切换不再白闪：所有详情页进入 / 返回改为在上一页画面上淡入 + 轻微上滑（300ms），去掉系统默认在两个页面之间垫白底的转场；主界面切 Tab 同样改为在上一页底色上淡入",
+  "publishedAt": "2027-01-01"
 }
