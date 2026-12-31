@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.106",
-  "versionCode": 108,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk",
+  "latestVersion": "0.3.108",
+  "versionCode": 110,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.108/AFoot-0.3.108-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.106/AFoot-0.3.106-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.108/AFoot-0.3.108-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.108/AFoot-0.3.108-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.108/AFoot-0.3.108-arm64.apk"
   ],
-  "sha256": "b297da95b8b17df8ec85ae766308b780fc4b4c8aca50d0f6e154365f78deab12",
-  "size": 141178343,
-  "releaseNotes": "0.3.106 更新内容（2027-01-01 凌晨真机反馈修复）\n- 天气首页底部导航条：不再做由浅到深的渐变，整条统一为与天空最底色相同的纯色\n- 天气详情页：所有天气（阴 / 小雨 / 晴 / 霾 / 雪…）整页底色统一为同一套深蓝灰，不再因天气不同深浅不一\n- 骑行表盘：开始骑行后顶部地图一直铺到手机状态栏后面（去掉顶部白条），其它表盘格自动下移避开状态栏\n- 骑行通知：控制条通知被划掉后自动重新贴回，不会出现「通知没了没法暂停、只能退出 App」的情况\n- 状态栏图标：地图页 / 骑行表盘按背景亮度自动切深色或浅色状态栏图标，白底时时间、电量、信号不再是白色看不清\n- 逐小时 AQI 柱状图：不再把 24 根柱子硬挤一屏——改为横向滑动查看，每根柱顶固定显示 16px 加粗数值、底部 13px 时刻，默认自动滚到「现在」\n- 逐小时温度折线图 / 7 日温度走势：数值与刻度整体放大（13→14.5~16.5），每小时一列可左右滑动\n- 页面切换不再白闪：所有详情页进入 / 返回改为在上一页画面上淡入 + 轻微上滑（300ms），去掉系统默认在两个页面之间垫白底的转场；主界面切 Tab 同样改为在上一页底色上淡入",
+  "sha256": "34c113a90cc4cb2ee690e13c55b8bdf6df7688fd2485da4072598310afd35103",
+  "size": 141178303,
+  "releaseNotes": "0.3.108 更新内容（2027-01-01 凌晨反馈：界面精简、下拉刷新动画、天气页掉帧、全页面滑动转场、真实建议）\n- 天气首页：删掉「数据发布于 HH:mm」「天气来源 Open-Meteo」和右上角刷新按钮（顶部只留地点名）\n- 天气页下拉刷新改为自定义动画：跟随天空皮肤的「进度环 + 云朵」徽标，下拉→「松开刷新」→「正在更新…」→「已更新」\n- 天气页掉帧治理：天空渐变/暗角/颗粒拆成静态缓存层只画一次；云/星/雨雪背景动画量化到 15fps；去掉云盖/雨幕上的超大半径模糊；云精灵降采样质量；离开天气 Tab 时停掉背景动画（其它页面不再被拖累）\n- 所有页面切换改为滑动动画：进二级页从右侧整屏推入、旧页同时左移视差（返回反向滑回）；底部导航切 Tab 新页按方向滑入淡入、旧页反向滑出淡出，不再「闪过去」\n- 出行/穿衣建议按体感温度分档给真建议：6°C/体感 3°C 给「很冷：羽绒服/厚棉服+毛衣抓绒+手套」，不再出现「薄外套」；体感温度、风力详情页的骑行建议同步按体感温度分档\n- 承接 0.3.107：全 App 状态栏图标按页面底色自动深/浅（天气页默认深色天空 → 浅色图标，截图可见）",
   "publishedAt": "2027-01-01"
 }
