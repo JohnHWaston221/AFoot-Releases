@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.93",
-  "versionCode": 95,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk",
+  "latestVersion": "0.3.94",
+  "versionCode": 96,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.93/AFoot-0.3.93-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.94/AFoot-0.3.94-arm64.apk"
   ],
-  "sha256": "3e1e7007a3246f366efff466cbf0670aeda09965097ce8b05f4fb0ab1c09bdce",
+  "sha256": "3001085e3d7efde8dbf76b88f8bce161a0a3da24a339a2be3801956a47f76555",
   "size": 139677076,
-  "releaseNotes": "0.3.93 更新内容\r\n- 首页未开始骑行时，表盘里的地图格也能手指拖动、双指缩放（地图整块都能起手，不会误切到别的 Tab，也不会带着页面滚动）\r\n- 表盘动态变色（心率/功率/踏频/速度随数值低于低阈值绿色、达到低阈值橙色、达到高阈值红色；可选只变数字或变格子底色）已用真实 Flutter 渲染逐项核对生效\r\n- 设置→自定义表盘预览的动态变色指标与默认阈值和首页实时表盘完全对齐（平均心率/平均功率/NP/最大速度等格子预览同样会变色）",
+  "releaseNotes": "0.3.94 更新内容\n- 表盘里有地图格时：在地图格上拖动、双指缩放只操作地图；要切换表盘/底部页面，请从屏幕左边缘或右边缘起手横滑，避免误翻页\n- 表盘里没有地图格时：在屏幕任意位置左右滑都能直接切换页面\n- 帮助与功能指南新增「表盘里的地图格与左右滑切页」说明（骑行中与未开始骑行的首页表盘通用）",
   "publishedAt": "2026-12-31"
 }
