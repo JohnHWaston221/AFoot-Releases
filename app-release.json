@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.100",
-  "versionCode": 102,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk",
+  "latestVersion": "0.3.101",
+  "versionCode": 103,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.100/AFoot-0.3.100-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.101/AFoot-0.3.101-arm64.apk"
   ],
-  "sha256": "3f75df4ae34575e8694ff6a1ac658ecf8488fdde052770064271d7cbcb0b31c5",
-  "size": 139743532,
-  "releaseNotes": "0.3.100 更新内容\r\n- 天气页背景铺满整屏：状态栏后面也是流动天气背景（不再有顶部白色条），状态栏图标改为白色透明\r\n- 能见度分级按 vivo 口径修正（3.6km 显示「一般」），气压新增 3 小时趋势「上升/下降/平稳」，空气质量仪表按等级着色\r\n- 沿用 0.3.99：首页 vivo/iQOO 风格动态天气页（大温度、逐小时曲线、7 日预报、体感/风/湿度/紫外线/能见度/气压/空气质量卡片，背景随晴/阴/雨/雷/雪/雾与昼夜变化并带流动动画）\r\n- 沿用 0.3.99：天气页无「开始骑行」大按钮（仅底栏中键）；开始骑行后表盘铺满整屏、无底部圆点和翻页提示",
+  "sha256": "0d1e9f14f3e577ac89fd9b85040d1b04a392812c9d50d2b5a2472fddfca146b4",
+  "size": 141030147,
+  "releaseNotes": "0.3.101 更新内容\n- 天气页背景升级为写实风：积云/雨云/云带真人照片质感云层分层漂移（多张写实云精灵按风速移动、呼吸缩放、镜像翻转、夜色/晨昏调色），太阳改为过曝柔核+大气光晕+镜头眩光，雨丝、玻璃水珠、雪花、闪电、星空全部实时动画\n- 首页所有天气信息都能点：大温度区域、逐小时预报、7 日预报每一行、体感温度、风向风力、湿度、紫外线、能见度、气压、日出日落、空气质量，右上角均有 › 提示\n- 新增天气详情页：某天详情（温度/降水/7 日走势）、逐小时详情（温度曲线+逐小时明细）、空气质量详情（AQI 等级色条+健康建议+分级说明）、体感/风（罗盘+蒲福风级表）/湿度/紫外线/能见度/气压详情、日出日落详情（太阳弧+昼长）",
   "publishedAt": "2026-12-31"
 }
