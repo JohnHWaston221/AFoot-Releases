@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.113",
-  "versionCode": 115,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk",
+  "latestVersion": "0.3.114",
+  "versionCode": 116,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.114/AFoot-0.3.114-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.113/AFoot-0.3.113-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.114/AFoot-0.3.114-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.114/AFoot-0.3.114-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.114/AFoot-0.3.114-arm64.apk"
   ],
-  "sha256": "79fe322e0d56a67a2a79641a33be8e02f69cea30937573c454fac115aa0f92af",
-  "size": 141244751,
-  "releaseNotes": "0.3.113 更新内容（2027-01-01 凌晨反馈：训练计划进数据页 + 自动同步码表 + 练完反馈 + 帮助全面更新）\r\n- 数据页顶部新增「训练计划」卡：今天练什么、类型/时长/备注、今日进度条、一周 7 天完成点、本周完成次数/分钟/达成率一屏看完\r\n- 训练计划如何生效：点「调整计划 / 本周安排」改周一到周日安排；默认「自动同步到码表」开启，修改计划或连上码表会自动下发（码表 0xFF23 特征），码表首页显示 TODAY: ENDURANCE 60 MIN / REST DAY；可关自动同步或点「立即同步」手动下发\r\n- 开始今日训练：一键自动匹配对应结构课程（阈值/甜区/耐力/长距离）并开始记录；休息日按钮显示今天休息\r\n- 练完反馈：当天累计骑行时长达到计划 80% 计完成，卡片显示已完成/进行中/未完成与完成度；结束骑行保存后弹出 4 秒自动消失的轻量训练反馈，不弹窗不挡操作；昨天漏练只在卡内温和提示\r\n- 帮助与功能指南全面更新为「现在的功能与用法」：新增 天气（彩色立体图标/逐小时横滑聚焦/温度气泡/动态背景）、底部导航与切页、训练计划与执行反馈；重写 传感器总览与手机直连、胎压传感器；保留并更新码表/数据/隐私等说明\r\n- 码表固件 0.3.113-fw 同步：新增 0xFF23 训练计划 ATP1 同步特征、首页今日训练显示、PROFILE 菜单新增 HELP 帮助页；保留天气动画 15fps/低电隔帧/离开暂停/玻璃缓存优化",
+  "sha256": "4329e4b79f37b5537cb2ab9ffd5380008986caf266e00e44fdd06354c2050e51",
+  "size": 141244895,
+  "releaseNotes": "0.3.114 更新内容（2027-01-01 用户直接反馈：天气首页 & 数据页训练计划重做）\r\n- 天气首页：修复云「向右移一点又闪回左边」——背景动画改用连续计时（不再每 30 秒归零），云层回卷处加淡入淡出包络，整片云持续向右飘不闪回\r\n- 天气首页：逐小时条改成「播放头」选中——正圆环直接压在温度曲线选中列的点上（起点贴左「现在」、滑到中部居中、滑到最右贴右）；下方固定两行显示该小时：时间·降水%·天气 / 风速 km/h·空气质量·紫外线（图标按等级着色：优绿·良黄·轻度橙·中度红；紫外线 弱绿·中等黄·强橙·很强紫）；顶部原风/空气/紫外线三列已删\r\n- 天气首页：7 日预报每行补 MM/DD 具体日期\r\n- 数据页：训练计划卡从顶部挪到年度统计卡之下，改为紧凑横条样式并与其它卡片同宽；一周 7 天可左右滑动回看上周/往周执行情况（最多 8 周）\r\n- 数据页：点训练计划卡进入新的「训练详情」页——按周左右滑动/箭头切换（可回看 12 周、可看下周），每天一行显示计划、实骑分钟数、完成度条与状态（已完成/部分完成/未完成/休息日），顶部周汇总（完成次数/已骑计划分钟/达成率），右上角「调整计划」进计划编辑页\r\n- 帮助与功能指南同步更新（天气首页、天气图标与逐小时横滑、动态天气背景、训练计划与执行反馈）\r\n- 码表固件无同步改动（仍为 0.3.113-fw）",
   "publishedAt": "2027-01-01"
 }
