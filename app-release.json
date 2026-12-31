@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.98",
-  "versionCode": 100,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk",
+  "latestVersion": "0.3.99",
+  "versionCode": 101,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.98/AFoot-0.3.98-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.99/AFoot-0.3.99-arm64.apk"
   ],
-  "sha256": "a537500a84ae224629862cf2965d7e065784e018b0aad780c5e41cf4221ab38b",
-  "size": 139677632,
-  "releaseNotes": "0.3.98 更新内容\n- 修复 App 更新下载有时越下越慢：下载前剔除已失效/无速度的备用镜像，只保留实测可用且最快的线路；下载中途某条线路变慢或断流时自动重新测速并切回当前最快线路",
+  "sha256": "5e8822e8c5e5b1ec9533f388c27d16837c118c384b4274d4465752a2f6e99301",
+  "size": 139743532,
+  "releaseNotes": "0.3.99 更新内容\n- 首页天气页按 vivo/iQOO 天气重做：背景随实时天气变化并带流动动画（晴/多云/阴/雨/雷阵雨/雪/雾、夜间星空月亮），版式含大温度、逐小时温度曲线、7 日预报（今天/明天/周X、降水概率、温度区间条）与体感温度/风/湿度/紫外线/能见度/气压/空气质量卡片\n- 删除天气页里的「开始骑行」大按钮（开始骑行保留在底部导航栏中间按钮）\n- 开始骑行后表盘铺满整屏，不再留上下大边距；删除表盘底部圆点和「左右滑动切换表盘」提示\n- 0.3.98 同批：App 更新下载剔除失效镜像、中途变慢自动重新测速切回最快线路",
   "publishedAt": "2026-12-31"
 }
