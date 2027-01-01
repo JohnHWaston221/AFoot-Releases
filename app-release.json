@@ -1,14 +1,15 @@
 {
-  "latestVersion": "0.3.131",
-  "versionCode": 133,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk",
+  "latestVersion": "0.3.132",
+  "versionCode": 134,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk"
   ],
-  "sha256": "8d48d149f8da24a4e7be4550b0c3938e727ce40325d232efb733ba98c027e947",
-  "size": 141379287,
-  "releaseNotes": "0.3.131 更新内容（2027-01-01 22:13 用户真机截图：天气页切换时仍看到上一页与新页并排的残影）\n- 天气页进出转场不再横滑：原先旧页视差 + 新页从右滑入会让两页同时出现在屏内（看起来像残影）\n- 改为先淡到深色遮罩、再淡入天气页；返回时先淡出天气页到遮罩、再淡回上一页，任何时刻两页不同屏\n- 转场期间仍暂停天气背景重绘，避免拖影/掉帧；帮助页中英文说明同步\n- 新增 0.3.131 转场回归测试（遮罩淡入阶段新页完全不可见）",
+  "sha256": "1074b6ca9236d1887bbd811485ffb2b658a5fe5ca25c1d956cb2e9ca54c3d011",
+  "size": 141379291,
+  "releaseNotes": "0.3.132 更新内容（2027-01-01 23:00/23:07 直反馈）\n- 修复更新下载经常很慢、卡住后直接失败：低速判定改为按连接分摊（不再在总速偏低时把 16 路同时断开重连）\n- 任一分段本轮重试耗尽后自动保留断点续传最多 3 轮，不再因单段抖动导致整包下载失败\n- GitHub Release 下载内置 ghproxy.net / gh-proxy.org / gh-proxy.com / ghfast.top 备用线路并先去重测速，坏线路自动剔除\n- 天气页恢复整屏滑动转场：上一页固定不位移、新页带不透明底色从右侧滑入覆盖（不再闪切，旧页不透出不重影）",
   "publishedAt": "2027-01-01"
 }
