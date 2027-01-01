@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.118",
-  "versionCode": 120,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk",
+  "latestVersion": "0.3.119",
+  "versionCode": 121,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.119/AFoot-0.3.119-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.119/AFoot-0.3.119-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.119/AFoot-0.3.119-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.119/AFoot-0.3.119-arm64.apk"
   ],
-  "sha256": "f470a6d2efdac8bf2cca371fc012837bfbf24d085417ac197536aa44c62a4c50",
-  "size": 141245999,
-  "releaseNotes": "0.3.118 更新内容（2027-01-01 用户反馈：地图缩小后路网密密麻麻）\n- 离线底图道路按等级做缩放分级（LOD，同高德/Google 的做法）：缩到城市全域时只显示高速/城市快速路/主干道，不再把整城支路、小区路画成满屏细绿线\n- 放大后逐级出现：次干道约 10→11 级淡入、支路约 12→13 级淡入、小区路约 13→14 级淡入、服务路与小路 14 级以上才出现；匝道跟随主路级别出现\n- 同一等级的道路、描边、桥、隧道、阴影整套一起出现/隐藏，不会只剩一根描边线\n- 低缩放文字降噪：街道/社区级地名约 11.5 级起显示、POI 图标约 13 级起显示（缩小看全域不再满屏村名/小店）\n- 低缩放绿色路网配色保持不变；放大到 15 级以上仍是原来的灰色路面\n- 帮助页新增「地图缩放与道路显示（离线底图）」说明\n- 新增回归测试 d422（样式 LOD 门限与帮助文案）",
+  "sha256": "5d923791e90ed894de46e421c83817288879965fbf9e9405cc456c16ea698dfa",
+  "size": 141247427,
+  "releaseNotes": "0.3.119 更新内容（2027-01-01 用户反馈：0.3.118 缩小后还是太密、要单根线）\n- 缩小时每条路只画成一根细线：约 12.6 级以下不再画道路描边/镂空/阴影（之前是绿描边+白间隙+绿芯的粗绿带，把旁边几条路糊成一片绿）\n- 更干净的骨架：缩到城市全域（约 z10）只显示高速/城市快速路/主干道；放大才依次出现主干道 → 次干道 → 支路 → 小区路 → 服务路\n- 修正高速描边过粗的历史问题：高速描边改为 1 像素，桥/隧道的白色镂空与阴影同步按路面宽度计算\n- 门限停靠更精确：未到显示级别的道路在低一级缩放时完全隐藏，不再提前淡入\n- 帮助页「地图缩放与道路显示」说明同步更新；回归测试 d422 覆盖单根线/门限/高速描边\n- 离线地图内置资源版本 v37（安装后首次打开会重新解包底图样式）",
   "publishedAt": "2027-01-01"
 }
