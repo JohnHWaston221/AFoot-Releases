@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.127",
-  "versionCode": 129,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk",
+  "latestVersion": "0.3.128",
+  "versionCode": 130,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.128/AFoot-0.3.128-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.128/AFoot-0.3.128-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.128/AFoot-0.3.128-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.128/AFoot-0.3.128-arm64.apk"
   ],
-  "sha256": "d2c37aa5c4603ee36fd39dd6b7a88de233fc88f8238807a772b5214323b952d5",
-  "size": 141444827,
-  "releaseNotes": "0.3.127 更新内容（2027-01-01 用户直反馈：详情页退出还是卡、会卡顿）\n- 修复路书详情页 / 骑行详情页退出卡顿：不再在返回瞬间整页重建并把原生离线地图拆掉（此前 isCurrent 一变就把地图换回占位块，原生视图销毁正好落在退场第一帧）\n- 修复天气页返回卡顿：上层页面进出时不再整页重建（天气页 194KB + 天空动画重绘）\n- 返回带地图的页面（首页表盘地图 / 地图页等）时，退场动画播完后再挂回原生地图：动画期间先保持占位色块，返回滑动不再被原生地图重建拖到掉帧\n- 被新页面盖住时仍立刻卸载原生地图，同一时刻最多一张原生地图在渲染\n- 新增 0.3.127 回归测试（地图延迟恢复状态机 + 重页不再依赖 ModalRoute 源码契约）\n- 真机返回手感待验收：若仍有个别页面退出卡，请告知具体页面路径",
+  "sha256": "6187cca2e802e8e0c8f1148c9341c0d38423822c2f2cba94016336167fc069d6",
+  "size": 141379291,
+  "releaseNotes": "0.3.128 更新内容（2027-01-01 用户直反馈：还是卡顿 + 天气页掉帧严重，雨只上半部分下）\n- 天气页雨/雪只下在顶部天空区（屏高 38%），删除全屏前景雨线/玻璃水珠层：不再全屏下雨、不再盖住下方卡片\n- 天气页大幅降 GPU 开销：每条雨丝不再单独建渐变/模糊，雨丝/雪片数量缩减约 2/3，远处雨幕不再模糊，去掉下半屏溅水，背景动效 30fps→24fps\n- 修复所有二级页「退出顿一下」：统一整屏滑入/滑出 + 上一页视差（不再只滑 10% 屏宽就整页消失，也去掉淡入层）\n- 打开二级天气详情/切换地点时暂停天气背景动画，返回再恢复\n- 路书详情/骑行详情的离线地图延后到滑入转场结束再挂载，转场首帧不再卡\n- 新增 0.3.128 回归测试（上半屏雨雪裁剪 + 转场/地图延迟源码契约）",
   "publishedAt": "2027-01-01"
 }
