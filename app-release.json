@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.134",
-  "versionCode": 136,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
+  "latestVersion": "0.3.135",
+  "versionCode": 137,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk"
   ],
-  "sha256": "0eb5cbb393accbce57790864ea147fb6c9469607aa16a27d5d81b2356531fdc3",
-  "size": 141379287,
-  "releaseNotes": "0.3.134 更新内容（2027-01-02 00:43/00:45 直反馈）\n- 修复天气页转场旧页未真正滑出的根因：路由改为 MaterialPageRoute 驱动旧页 secondaryAnimation，数据页先整屏向左滑出，天气页再从右侧滑入，任何一帧都不会两页并排残影（进场垫天气深底色、退场垫数据浅底色，不露黑/白屏、不闪切）\n- 天气页字体统一：逐小时预报「现在」与后面时间标签统一为 15/w700，温度统一 16/w700；7 日预报日期与「今天/明天/周几」统一 13.5 同字重同色；逐小时卡底部「现在」与风/空气/紫外线一排统一 12.5",
+  "sha256": "03453311545f1a284684f16a82019f895701bd888eade19f3fd75fd90d673f64",
+  "size": 141379291,
+  "releaseNotes": "0.3.135 更新内容（2027-01-02 01:38 直反馈）\n- 修复数据页↔天气页转场残影：改为同步整屏滑动（旧页向左滑出与新页从右侧滑入同一进度，边缘始终紧贴），不再出现半屏深色空底/静止旧页/两页重叠，保留 340/280ms 滑动与背景动画冻结\n- 天气页字色字重统一：7 日预报所有日期与「今天/明天/周X」统一纯白 + 13.5 + w600（不再今天白、其余灰）；逐小时卡底部摘要「现在/降水/天气/风」统一同一种纯白 + 12.5 + w600，空气/紫外线保留各自等级色但字号字重一致\n- 同步合并 App 英文残留第 3 批：天气首页与天气详情页切 app_ui + 补全英文词条/模板",
   "publishedAt": "2027-01-02"
 }
