@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.122",
-  "versionCode": 124,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk",
+  "latestVersion": "0.3.123",
+  "versionCode": 125,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk"
   ],
-  "sha256": "e00f419ce2bbef8b0c8266b29dc3a1b7bfc56d85de656ca13e50fc4a24c4a173",
-  "size": 141246835,
-  "releaseNotes": "0.3.122 更新内容（2027-01-01 用户反馈：缩小地图市中心空白/路网断开/线太细）\n- 离线底图低缩放线宽再略加粗（z<=12 加粗 45%，z14 回到原宽），不再过细\n- 道路显示门限整体再提前一档：主干 9.0、次干 9.8、支路 10.2、小区路 10.8、服务路 12.4，缩小时市中心不再空白、周边路网连成片不断线\n- 保持低缩放单根线（z<12.6 不画描边/阴影/光晕），桥阴影与桥面等宽；绿色道路配色不变\n- 帮助页「地图缩放与道路显示」说明同步更新；d422 回归测试同步更新",
+  "sha256": "cffd860acca6738dd32de80e30cf6f49e7a0ac7aea725ffa17c2ec6232087d7c",
+  "size": 141379527,
+  "releaseNotes": "0.3.123 更新内容（2027-01-01 用户反馈：雨雪太阳更真实/刮风可见、数据页融合卡更松、路书详情/批量/左滑、骑行地图可缩放）\n- 天气：雨改为四层雨丝+阵风摆角+雨幕+亮头雨滴+落地涟漪水花；太阳改为多层大气散射/柔光柱/临边昏暗日盘；新增风速≥8km/h 可见风丝与飞叶；雪重做冷蓝灰雪雾+四层景深雪片（六角冰晶、虚焦大雪花、风雪细丝）\n- 数据页：正式落地「天气 + 今日训练」融合大卡（同一渐变底色、无分隔线、留白加大），天气取天气页缓存\n- 路书：点路书进详情页（可双指缩放路线地图、里程/爬升/下降/预计用时、备注最多 500 字、出发/到达天气变化/沿途补给/路况爬坡提示）；列表左滑删除、长按进批量管理（批量下发码表不启动导航/批量删除）\n- 骑行详情页顶部轨迹地图支持双指缩放与拖动（仍保留查看大图）\n- 路书备注入库 v6 并随备份往返；帮助页同步更新",
   "publishedAt": "2027-01-01"
 }
