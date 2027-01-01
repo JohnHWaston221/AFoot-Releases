@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.115",
-  "versionCode": 117,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.115/AFoot-0.3.115-arm64.apk",
+  "latestVersion": "0.3.116",
+  "versionCode": 118,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.116/AFoot-0.3.116-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.115/AFoot-0.3.115-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.115/AFoot-0.3.115-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.115/AFoot-0.3.115-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.116/AFoot-0.3.116-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.116/AFoot-0.3.116-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.116/AFoot-0.3.116-arm64.apk"
   ],
-  "sha256": "0ebd24a11cf8519b8ccc2eb8e848f71060b0ef61e955c461827b0f23260ad56a",
+  "sha256": "6b857970463d911c0938d4202b6d3ee6ce0a18aea88bac6a38abc5d9dd1ce138",
   "size": 141244979,
-  "releaseNotes": "0.3.115 更新内容（2027-01-01 用户直接反馈：天气图标重绘 + 训练详情点天看骑行 + 数据页去重）\n- 天气图标全部重绘（晴 / 多云 / 阴 / 云 / 雨 / 雷 / 雪 / 雾 + 夜间月亮星芒）：云用多圆并成单一剪影后加三段渐变、左上高光、底部冷色暗部和顶部描边反光；太阳带柔光晕和圆头光芒；弯月用两圆咬合、带高光和四角星芒；雨滴为水滴形带青蓝渐变与白点高光；雪花为六臂分枝晶体；闪电带橙色光晕；雾为两端渐隐的圆头横条。逐小时（32px）与 7 日预报（24px）行同步换新并整体放大 8%，小尺寸更清晰饱满\n- 训练详情页：当天有骑行记录的那天才可点（右侧带 ›），点进去直接打开当天那次骑行的详细数据页；同一天骑了多次会先弹出当天列表（显示名称、实骑时长、距离）选一条再进详情\n- 数据页：删除最上面与下方「年度统计」入口点进去完全重复的年度统计大卡，把「训练计划」卡提到最上面第一卡位；保留 2×2 入口（骑行日历 / 年度统计 / 个人纪录 / 目标与挑战）和最近骑行\n- 帮助页同步更新（训练计划卡位置、训练详情点某天看骑行详情）\n- 码表固件无同步改动（仍为 0.3.113-fw）",
+  "releaseNotes": "0.3.116 更新内容（2027-01-01 用户直接反馈：联网却一直显示「天气离线」刷新不出来、点逐小时/7日/详情都没反应）\n- 天气页刷新不再被定位卡死：定位服务关闭、权限被拒、室内取不到新定位或定位超时（总超时 9 秒）时，自动沿用上次成功定位（或手动所选城市）的坐标继续拉取天气；每次刷新成功都会记下当前定位供下次兜底\n- 刷新失败不再静默停在「天气离线」：顶部建议行直接写明原因（请求超时 / 网络不可用（…）/ 网络请求失败（…）/ 服务返回 HTTP 429：… / 天气数据格式异常），按 2 次自动重试（间隔 0.9 秒），天气请求超时从 10 秒放宽到 15 秒、空气质量 4→6 秒\n- 缓存不再超过 2 小时就丢弃：拉取失败时照样显示上次缓存的天气，并标注「离线缓存 月/日 时:分」，逐小时、7 日预报、空气质量/风速/紫外线等详情照常可点；定位沿用旧坐标时提示「定位未更新，按上次位置刷新」\n- 没数据时不再「点了没反应」：点逐小时空白卡片、7 日任意一行或 8 个详情卡片都会弹出提示并立即重新获取；7 日标题右侧显示「点击重试刷新 ›」\n- 从后台切回天气页时，如果还没有数据或数据已超过 15 分钟，会自动刷新一次\n- 推给码表的天气同步同一套定位兜底（定位不可用/超时也按上次位置拉取并推送），App 帮助页同步说明\n- 新增回归测试 d420（定位兜底、失败原因、过期缓存照常显示可点、空态点按重试）",
   "publishedAt": "2027-01-01"
 }
