@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.135",
-  "versionCode": 137,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
+  "latestVersion": "0.3.136",
+  "versionCode": 138,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.135/AFoot-0.3.135-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk"
   ],
-  "sha256": "03453311545f1a284684f16a82019f895701bd888eade19f3fd75fd90d673f64",
+  "sha256": "839ec831fbfd4f30aae213bbe1846c1e74ed1db68439e5c748b8324f9921a2e9",
   "size": 141379291,
-  "releaseNotes": "0.3.135 更新内容（2027-01-02 01:38 直反馈）\n- 修复数据页↔天气页转场残影：改为同步整屏滑动（旧页向左滑出与新页从右侧滑入同一进度，边缘始终紧贴），不再出现半屏深色空底/静止旧页/两页重叠，保留 340/280ms 滑动与背景动画冻结\n- 天气页字色字重统一：7 日预报所有日期与「今天/明天/周X」统一纯白 + 13.5 + w600（不再今天白、其余灰）；逐小时卡底部摘要「现在/降水/天气/风」统一同一种纯白 + 12.5 + w600，空气/紫外线保留各自等级色但字号字重一致\n- 同步合并 App 英文残留第 3 批：天气首页与天气详情页切 app_ui + 补全英文词条/模板",
+  "releaseNotes": "0.3.136 更新内容（2027-01-02 02:26 录屏直反馈）\n- 修复天气页进出转场时扫过数据页的「阴影」：根因是天气页云层/云底投影按超出页面边界的跨度绘制，整屏滑动时未裁剪而画到相邻数据页上；现给转场位移内部、旧页视差层与天气页根节点统一加 ClipRect，云影只在天气页自身矩形内显示，不再投影到数据页\n- 新增像素级回归测试（白色数据页可见区不得被越界云影污染）与源码契约断言\n- 同步更新帮助页/英文文案：说明页面按自身边界裁剪、云影不会投影到相邻页面",
   "publishedAt": "2027-01-02"
 }
