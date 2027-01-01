@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.117",
-  "versionCode": 119,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.117/AFoot-0.3.117-arm64.apk",
+  "latestVersion": "0.3.118",
+  "versionCode": 120,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.117/AFoot-0.3.117-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.117/AFoot-0.3.117-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.117/AFoot-0.3.117-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.118/AFoot-0.3.118-arm64.apk"
   ],
-  "sha256": "eb40b4b69f5fe0846a38322972fc83504bf231cdc3e7f1da9e20d9d83d3d6a76",
-  "size": 141244739,
-  "releaseNotes": "0.3.117 更新内容（2027-01-01 用户直接反馈：删掉多余提示语 + 训练卡更简洁）\n- 天气页：删掉建议行尾巴上的「· 离线缓存 月/日 时:分，下拉重试」与「· 定位未更新，按上次位置刷新」提示语；过期缓存照样显示，逐小时/7 日预报/详情照样可点\n- 全 App 删掉「左滑/右滑可以看」类手势提示语：天气首页逐小时标题右侧不再写「左右滑动 · 看当前选中」、某天详情页不再写「左右滑动切换相邻日期（n/7）」、逐小时详情页不再写「左右滑动看 过去 · 现在 · 未来」、逐小时页底注去掉「折线图可左右滑动查看…」、数据页训练卡不再写「左右滑看往日」、训练详情页底注不再写「左右滑动或点箭头切换周」（手势本身全部保留可用）\n- 数据页训练卡精简：删掉每个星期数字上方的小图标（不再图标+数字叠两层），改用圆底颜色表示每天状态——绿色实心=已完成、橙色实心=部分完成、浅蓝圆=休息日、浅灰数字=未完成、普通数字=待练，今天外圈描边；同时去掉卡片左上大图标与标题后的「›」、副标题不再显示达成率（详情页看）、同步行文案缩短为「自动同步到码表 · 已连接/未连接/固件不支持 · 几分钟前同步」\n- 训练详情页底注只保留达成口径说明与「点带 › 的那天看当天骑行详情」\n- 帮助页同步更新天气与训练卡说明\n- 新增/更新回归测试 d401/d416/d420",
+  "sha256": "f470a6d2efdac8bf2cca371fc012837bfbf24d085417ac197536aa44c62a4c50",
+  "size": 141245999,
+  "releaseNotes": "0.3.118 更新内容（2027-01-01 用户反馈：地图缩小后路网密密麻麻）\n- 离线底图道路按等级做缩放分级（LOD，同高德/Google 的做法）：缩到城市全域时只显示高速/城市快速路/主干道，不再把整城支路、小区路画成满屏细绿线\n- 放大后逐级出现：次干道约 10→11 级淡入、支路约 12→13 级淡入、小区路约 13→14 级淡入、服务路与小路 14 级以上才出现；匝道跟随主路级别出现\n- 同一等级的道路、描边、桥、隧道、阴影整套一起出现/隐藏，不会只剩一根描边线\n- 低缩放文字降噪：街道/社区级地名约 11.5 级起显示、POI 图标约 13 级起显示（缩小看全域不再满屏村名/小店）\n- 低缩放绿色路网配色保持不变；放大到 15 级以上仍是原来的灰色路面\n- 帮助页新增「地图缩放与道路显示（离线底图）」说明\n- 新增回归测试 d422（样式 LOD 门限与帮助文案）",
   "publishedAt": "2027-01-01"
 }
