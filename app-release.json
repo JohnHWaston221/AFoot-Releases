@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.125",
-  "versionCode": 127,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.125/AFoot-0.3.125-arm64.apk",
+  "latestVersion": "0.3.126",
+  "versionCode": 128,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.125/AFoot-0.3.125-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.125/AFoot-0.3.125-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.125/AFoot-0.3.125-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk"
   ],
-  "sha256": "7adc0b2027bebb530edf2ea00430da050f489c09b6ac71803d034a83f722ab2e",
-  "size": 141379291,
-  "releaseNotes": "0.3.125 更新内容（2027-01-01 用户直反馈）\n- 天气页：修复文字下方异常黄色双下划线——全页文字强制清除下划线/装饰线（DefaultTextStyle decoration none + 透明装饰色），逐小时/7 日/顶部温度等所有文本统一生效\n- 路书详情：去掉左上角「双指缩放 · 拖动查看全程」手势提示胶囊\n- 路书详情：修复地图真机无法双指缩放/拖动——触摸地图期间临时锁住外层列表滚动，抬手恢复，原生地图赢下手势；骑行详情顶部轨迹地图同步修复\n- 帮助页同步路书地图手势说明；新增 0.3.125 手势与文字装饰回归测试",
+  "sha256": "5109b00b143bcff6ab1870d939cbd9c9f2c8b92383207469ca5c159e99287076",
+  "size": 141444823,
+  "releaseNotes": "0.3.126 更新内容（2027-01-01 用户直反馈）\n- 修复所有详情页返回退出时「卡一下、顿一下」：页面转场曲线改为由转场组件创建一次并释放，不再每帧新建（此前每次转场都给动画控制器叠挂监听、用久了越来越卡）\n- 退出动画曲线改柔和起停：不再退场第一帧猛冲约 14% 屏宽再卡住；详情页整屏滑出、上一页视差回位都平滑连贯\n- 入页滑动与二级页（天气 / 路书详情等）轻滑动+淡入观感保持不变，仍不闪白\n- 新增 0.3.126 转场回归测试：退场首帧不猛冲 / 逐帧单调 / 末帧收住 / 上一页视差平滑回位",
   "publishedAt": "2027-01-01"
 }
