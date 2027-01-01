@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.133",
-  "versionCode": 135,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
+  "latestVersion": "0.3.134",
+  "versionCode": 136,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.134/AFoot-0.3.134-arm64.apk"
   ],
-  "sha256": "aa6303e413f1620a4ae5f90ec646a546965ffe68a8b561ffc24c204127e9a394",
+  "sha256": "0eb5cbb393accbce57790864ea147fb6c9469607aa16a27d5d81b2356531fdc3",
   "size": 141379287,
-  "releaseNotes": "0.3.133 更新内容（2027-01-01 23:50 直反馈）\n- 天气页进出改为两段式整屏滑动：旧页先向左滑出，新页再从右侧滑入，任何一帧都不会两页并排重叠（彻底去残影）\n- 保留明显滑动动画，不用淡入/遮罩闪切，不闪屏\n- 转场期间仍冻结天气背景动画，避免拖影",
-  "publishedAt": "2027-01-01"
+  "releaseNotes": "0.3.134 更新内容（2027-01-02 00:43/00:45 直反馈）\n- 修复天气页转场旧页未真正滑出的根因：路由改为 MaterialPageRoute 驱动旧页 secondaryAnimation，数据页先整屏向左滑出，天气页再从右侧滑入，任何一帧都不会两页并排残影（进场垫天气深底色、退场垫数据浅底色，不露黑/白屏、不闪切）\n- 天气页字体统一：逐小时预报「现在」与后面时间标签统一为 15/w700，温度统一 16/w700；7 日预报日期与「今天/明天/周几」统一 13.5 同字重同色；逐小时卡底部「现在」与风/空气/紫外线一排统一 12.5",
+  "publishedAt": "2027-01-02"
 }
