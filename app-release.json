@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.121",
-  "versionCode": 123,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk",
+  "latestVersion": "0.3.122",
+  "versionCode": 124,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.122/AFoot-0.3.122-arm64.apk"
   ],
-  "sha256": "6d6753e1c85c46bab116e6f1ad0958e074662627a4ee8cbd9f46ed2cfbc71f99",
-  "size": 141247575,
-  "releaseNotes": "0.3.121 更新内容（2027-01-01 用户反馈：顶部加日落、随日期时间变化）\n- 天气首页地点名下方新增「日落」胶囊条：琥珀色日落图标 + 当天日落时间（如「日落 18:12」）+ 距日落倒计时（「还有 6 小时 7 分」，不足 1 小时按分钟）\n- 日落后自动变为「已日落 · 明天 07:58 日出」，每分钟刷新，不用等天气刷新\n- 日落/日出时间取自当天天气数据（按日期与城市经纬度计算），随日期、季节和所选城市变化；没有数据时不显示，不伪造时间\n- 帮助页「天气首页」说明同步更新；新增回归测试 d424",
+  "sha256": "e00f419ce2bbef8b0c8266b29dc3a1b7bfc56d85de656ca13e50fc4a24c4a173",
+  "size": 141246835,
+  "releaseNotes": "0.3.122 更新内容（2027-01-01 用户反馈：缩小地图市中心空白/路网断开/线太细）\n- 离线底图低缩放线宽再略加粗（z<=12 加粗 45%，z14 回到原宽），不再过细\n- 道路显示门限整体再提前一档：主干 9.0、次干 9.8、支路 10.2、小区路 10.8、服务路 12.4，缩小时市中心不再空白、周边路网连成片不断线\n- 保持低缩放单根线（z<12.6 不画描边/阴影/光晕），桥阴影与桥面等宽；绿色道路配色不变\n- 帮助页「地图缩放与道路显示」说明同步更新；d422 回归测试同步更新",
   "publishedAt": "2027-01-01"
 }
