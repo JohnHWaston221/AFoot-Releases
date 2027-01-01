@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.130",
-  "versionCode": 132,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.130/AFoot-0.3.130-arm64.apk",
+  "latestVersion": "0.3.131",
+  "versionCode": 133,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.130/AFoot-0.3.130-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.130/AFoot-0.3.130-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.130/AFoot-0.3.130-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.131/AFoot-0.3.131-arm64.apk"
   ],
-  "sha256": "2566dccf47f318619d9236bcb2f8266c64717b12d88bfd9bd90065a3517e173f",
+  "sha256": "8d48d149f8da24a4e7be4550b0c3938e727ce40325d232efb733ba98c027e947",
   "size": 141379287,
-  "releaseNotes": "0.3.130 更新内容（2027-01-01 用户真机连续反馈：雨去线条/要真实/掉帧 + 背景分层 + 逐小时信息左对齐 + 7日预报标题间距）\n- 雨景彻底去线条化：删除全部线段雨丝，改为细密低对比雨雾颗粒 + 柔焦短水滴 + 近镜头散景柔斑\n- 雨景动画优化：去掉逐滴旋转/多层嵌套，粒子与绘制次数大幅下降，雨天背景更流畅\n- 背景无缝：雨带顶部压暗/雨雾渐隐到透明，水汽雨幕改径向渐隐椭圆云团，消除 38% 屏高处横向分层边\n- 逐小时卡选中小时下方 风/空气质量/紫外线 统一左对齐换行排布；「7日预报」标题间距与「逐小时预报」统一\n- 帮助页中英文同步新雨景说明；新增 0.3.130 雨景/对齐回归测试",
+  "releaseNotes": "0.3.131 更新内容（2027-01-01 22:13 用户真机截图：天气页切换时仍看到上一页与新页并排的残影）\n- 天气页进出转场不再横滑：原先旧页视差 + 新页从右滑入会让两页同时出现在屏内（看起来像残影）\n- 改为先淡到深色遮罩、再淡入天气页；返回时先淡出天气页到遮罩、再淡回上一页，任何时刻两页不同屏\n- 转场期间仍暂停天气背景重绘，避免拖影/掉帧；帮助页中英文说明同步\n- 新增 0.3.131 转场回归测试（遮罩淡入阶段新页完全不可见）",
   "publishedAt": "2027-01-01"
 }
