@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.126",
-  "versionCode": 128,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk",
+  "latestVersion": "0.3.127",
+  "versionCode": 129,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.126/AFoot-0.3.126-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.127/AFoot-0.3.127-arm64.apk"
   ],
-  "sha256": "5109b00b143bcff6ab1870d939cbd9c9f2c8b92383207469ca5c159e99287076",
-  "size": 141444823,
-  "releaseNotes": "0.3.126 更新内容（2027-01-01 用户直反馈）\n- 修复所有详情页返回退出时「卡一下、顿一下」：页面转场曲线改为由转场组件创建一次并释放，不再每帧新建（此前每次转场都给动画控制器叠挂监听、用久了越来越卡）\n- 退出动画曲线改柔和起停：不再退场第一帧猛冲约 14% 屏宽再卡住；详情页整屏滑出、上一页视差回位都平滑连贯\n- 入页滑动与二级页（天气 / 路书详情等）轻滑动+淡入观感保持不变，仍不闪白\n- 新增 0.3.126 转场回归测试：退场首帧不猛冲 / 逐帧单调 / 末帧收住 / 上一页视差平滑回位",
+  "sha256": "d2c37aa5c4603ee36fd39dd6b7a88de233fc88f8238807a772b5214323b952d5",
+  "size": 141444827,
+  "releaseNotes": "0.3.127 更新内容（2027-01-01 用户直反馈：详情页退出还是卡、会卡顿）\n- 修复路书详情页 / 骑行详情页退出卡顿：不再在返回瞬间整页重建并把原生离线地图拆掉（此前 isCurrent 一变就把地图换回占位块，原生视图销毁正好落在退场第一帧）\n- 修复天气页返回卡顿：上层页面进出时不再整页重建（天气页 194KB + 天空动画重绘）\n- 返回带地图的页面（首页表盘地图 / 地图页等）时，退场动画播完后再挂回原生地图：动画期间先保持占位色块，返回滑动不再被原生地图重建拖到掉帧\n- 被新页面盖住时仍立刻卸载原生地图，同一时刻最多一张原生地图在渲染\n- 新增 0.3.127 回归测试（地图延迟恢复状态机 + 重页不再依赖 ModalRoute 源码契约）\n- 真机返回手感待验收：若仍有个别页面退出卡，请告知具体页面路径",
   "publishedAt": "2027-01-01"
 }
