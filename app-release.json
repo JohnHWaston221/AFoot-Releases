@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.120",
-  "versionCode": 122,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.120/AFoot-0.3.120-arm64.apk",
+  "latestVersion": "0.3.121",
+  "versionCode": 123,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.120/AFoot-0.3.120-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.120/AFoot-0.3.120-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.120/AFoot-0.3.120-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.121/AFoot-0.3.121-arm64.apk"
   ],
-  "sha256": "9e5567702d4c81e1f0d87c91a92a38f5310f2cd89930133fafa86c3ee39920ad",
-  "size": 141247383,
-  "releaseNotes": "0.3.120 更新内容（2027-01-01 用户反馈：0.3.118 缩小后还是太密、要单根线）\n- 缩小时每条路只画成一根细线：约 12.6 级以下不再画道路描边/镂空/阴影（之前是绿描边+白间隙+绿芯的粗绿带，把旁边几条路糊成一片绿）\n- 更干净的骨架：缩到城市全域（约 z10）只显示高速/城市快速路/主干道；放大才依次出现主干道 → 次干道 → 支路 → 小区路 → 服务路\n- 修正高速描边过粗的历史问题：高速描边改为 1 像素，桥/隧道阴影与桥面同宽、白色镂空按路面宽度计算\n- 门限停靠更精确：未到显示级别的道路在低一级缩放时完全隐藏，不再提前淡入\n- 帮助页「地图缩放与道路显示」说明同步更新；回归测试 d422 覆盖单根线/门限/高速描边\n- 离线地图内置资源版本 v37（安装后首次打开会重新解包底图样式）",
+  "sha256": "6d6753e1c85c46bab116e6f1ad0958e074662627a4ee8cbd9f46ed2cfbc71f99",
+  "size": 141247575,
+  "releaseNotes": "0.3.121 更新内容（2027-01-01 用户反馈：顶部加日落、随日期时间变化）\n- 天气首页地点名下方新增「日落」胶囊条：琥珀色日落图标 + 当天日落时间（如「日落 18:12」）+ 距日落倒计时（「还有 6 小时 7 分」，不足 1 小时按分钟）\n- 日落后自动变为「已日落 · 明天 07:58 日出」，每分钟刷新，不用等天气刷新\n- 日落/日出时间取自当天天气数据（按日期与城市经纬度计算），随日期、季节和所选城市变化；没有数据时不显示，不伪造时间\n- 帮助页「天气首页」说明同步更新；新增回归测试 d424",
   "publishedAt": "2027-01-01"
 }
