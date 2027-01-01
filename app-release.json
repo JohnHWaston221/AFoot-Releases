@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.132",
-  "versionCode": 134,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
+  "latestVersion": "0.3.133",
+  "versionCode": 135,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.132/AFoot-0.3.132-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.133/AFoot-0.3.133-arm64.apk"
   ],
-  "sha256": "1074b6ca9236d1887bbd811485ffb2b658a5fe5ca25c1d956cb2e9ca54c3d011",
-  "size": 141379291,
-  "releaseNotes": "0.3.132 更新内容（2027-01-01 23:00/23:07 直反馈）\n- 修复更新下载经常很慢、卡住后直接失败：低速判定改为按连接分摊（不再在总速偏低时把 16 路同时断开重连）\n- 任一分段本轮重试耗尽后自动保留断点续传最多 3 轮，不再因单段抖动导致整包下载失败\n- GitHub Release 下载内置 ghproxy.net / gh-proxy.org / gh-proxy.com / ghfast.top 备用线路并先去重测速，坏线路自动剔除\n- 天气页恢复整屏滑动转场：上一页固定不位移、新页带不透明底色从右侧滑入覆盖（不再闪切，旧页不透出不重影）",
+  "sha256": "aa6303e413f1620a4ae5f90ec646a546965ffe68a8b561ffc24c204127e9a394",
+  "size": 141379287,
+  "releaseNotes": "0.3.133 更新内容（2027-01-01 23:50 直反馈）\n- 天气页进出改为两段式整屏滑动：旧页先向左滑出，新页再从右侧滑入，任何一帧都不会两页并排重叠（彻底去残影）\n- 保留明显滑动动画，不用淡入/遮罩闪切，不闪屏\n- 转场期间仍冻结天气背景动画，避免拖影",
   "publishedAt": "2027-01-01"
 }
