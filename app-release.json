@@ -1,14 +1,14 @@
 {
-  "latestVersion": "0.3.123",
-  "versionCode": 125,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk",
+  "latestVersion": "0.3.124",
+  "versionCode": 126,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.124/AFoot-0.3.124-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.123/AFoot-0.3.123-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.124/AFoot-0.3.124-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.124/AFoot-0.3.124-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.124/AFoot-0.3.124-arm64.apk"
   ],
-  "sha256": "cffd860acca6738dd32de80e30cf6f49e7a0ac7aea725ffa17c2ec6232087d7c",
-  "size": 141379527,
-  "releaseNotes": "0.3.123 更新内容（2027-01-01 用户反馈：雨雪太阳更真实/刮风可见、数据页融合卡更松、路书详情/批量/左滑、骑行地图可缩放）\n- 天气：雨改为四层雨丝+阵风摆角+雨幕+亮头雨滴+落地涟漪水花；太阳改为多层大气散射/柔光柱/临边昏暗日盘；新增风速≥8km/h 可见风丝与飞叶；雪重做冷蓝灰雪雾+四层景深雪片（六角冰晶、虚焦大雪花、风雪细丝）\n- 数据页：正式落地「天气 + 今日训练」融合大卡（同一渐变底色、无分隔线、留白加大），天气取天气页缓存\n- 路书：点路书进详情页（可双指缩放路线地图、里程/爬升/下降/预计用时、备注最多 500 字、出发/到达天气变化/沿途补给/路况爬坡提示）；列表左滑删除、长按进批量管理（批量下发码表不启动导航/批量删除）\n- 骑行详情页顶部轨迹地图支持双指缩放与拖动（仍保留查看大图）\n- 路书备注入库 v6 并随备份往返；帮助页同步更新",
+  "sha256": "580648364995d748b7b3dabee505ef22cd69f3490a7ed955580aa05c1b591735",
+  "size": 141379431,
+  "releaseNotes": "0.3.124 更新内容（2027-01-01 用户直反馈）\n- 雪景重做：低对比度冷灰蓝雪幕压平天空/云层；远景细雪尘与顺风短拖线，中景蓬松柔边雪片（错位柔斑不规则轮廓），中近景少量半透明六角冰晶（无发光亮芯），近景软边失焦雪团，窗前多瓣低透明虚焦雪团，底部贴地低吹雪雾与积雪反光；去掉像“白色发光圆球/散景灯”的大光晕+亮芯画法\n- 底栏合并为方案 C：数据 / 路书 / 开始骑行（居中）/ 地图 / 我的；天气不再占 Tab，只有从数据页点天气才创建天气页，退出即停止动画，省电\n- 路书独立 Tab 页：左滑删除、长按/批量管理、批量下发码表（不启动导航）、批量删除、点进详情\n- 数据页顶部融合卡改 vivo 式顶排：时间（纯展示，不跳转）/ 日期（轻滑动进骑行日历）/ 天气（轻滑动进天气页，340ms 轻滑+淡入无闪切）\n- 去掉训练卡「自动同步到码表」小字和同步开关：连上码表自动同步天气与训练计划，连接期间计划变更自动重推；卡片内边距加大到 16、与下方卡片统一\n- 帮助页同步雪景/训练同步/导航说明；新增雪景真实渲染预览与契约测试",
   "publishedAt": "2027-01-01"
 }
