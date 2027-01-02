@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.147",
-  "version": "0.3.147",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.147/AFoot-0.3.147-main.bin",
-  "sha256": "03306259e2fc26abdcc5e36bd4f6ab61ad402b995aebdf8e9ee5e705cc6e4422",
-  "size": 2584140,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.147/AFoot-0.3.147-bootloader.bin",
+  "latestVersion": "0.3.148",
+  "version": "0.3.148",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.148/AFoot-0.3.148-main.bin",
+  "sha256": "6048d7462d3fdd4a8862dde3285be142f274731ffe045051ea9e8e32cf1a51e5",
+  "size": 2584164,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.148/AFoot-0.3.148-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.147 (weather temp x10 int16 clamp: 3276.8C wrapped to -32768, frac clamped to 7 at whole==3276; +8 host checks, fw-host-selftest +1 assert)",
+  "releaseNotes": "AFoot firmware 0.3.148 (tpms ble candidate slot reuse: memset slot on owner change so recognized/pressure/temp/batt of evicted sensor no longer leak to new sensor; test 10b + fw-host-selftest #83)",
   "publishedAt": "2027-01-02"
 }
