@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.138",
-  "version": "0.3.138",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.138/AFoot-0.3.138-main.bin",
-  "sha256": "49b602c8d0b459217fcb111095c6314678c0cade84c9e30d7e1cca195888315a",
+  "latestVersion": "0.3.139",
+  "version": "0.3.139",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.139/AFoot-0.3.139-main.bin",
+  "sha256": "0b8000024fb3726468e78f200e88fd82c48b57e1de98b080d4fafead8cb85b38",
   "size": 2583732,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.138/AFoot-0.3.138-bootloader.bin",
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.139/AFoot-0.3.139-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.138: weather bg daylight palette + AQI/visibility haze sync with app 0.3.138, bright statusbar tone for cloudy/overcast/fog, test_wx_bench pixel asserts",
+  "releaseNotes": "AFoot firmware 0.3.139: app 0.3.139 sync (night UV zero/precip 0 no firmware change) + remote shifter light HAL wired to AW9523B board light; weather bg daylight palette + AQI/visibility haze already in 0.3.138",
   "publishedAt": "2027-01-02"
 }
