@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.138",
-  "versionCode": 140,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
+  "latestVersion": "0.3.139",
+  "versionCode": 141,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk"
   ],
-  "sha256": "d5a5238f8653ad972eaca709a9fa82fd2af1bef64419bc1dbeb65765c3805cf6",
+  "sha256": "3e0d3e55cfe204405ddef5ad3fe2e7a783cfac23efaf582ca084be41a286dbb2",
   "size": 141510359,
-  "releaseNotes": "0.3.138 更新内容（2027-01-02 直反馈）\n- 修复天气详情「能见度 -- km / 紫外线 0 级 --」：0.3.121 起天气主请求改用 ECMWF IFS 0.25°（修阴天误判），但该模型不提供 visibility / uv_index（返回整列空值）。现保留 ECMWF 主请求，能见度与紫外线另向默认 best_match 模型单独请求并按小时时间戳对齐合并；辅助请求失败不影响主天气显示\n- 修复天气背景昏淡压抑、蓝天不蓝：背景不再只按天气码套固定灰蓝配色。白昼晴/多云改通透蔚蓝；阴天用真实白天的明亮灰蓝（旧版近黑藏青）；小雨用中灰蓝雨云（旧版近黑）；雷阵雨保留压顶深灰蓝；雪/雾用冷白浅色。所有白昼天气按实时 AQI 与能见度计算雾霾系数叠加暖灰霾色——空气好时通透鲜亮，污染重时更灰白偏暖但不压暗，地平线亮霾与暗角也随空气通透度变化；夜间/黄昏配色保持不变\n- 新增 0.3.138 回归测试与发布断言（能见度/紫外线辅助请求合并与失败降级、雾霾系数与混色、全天气白昼配色）",
+  "releaseNotes": "0.3.139 更新内容（2027-01-02 直反馈）\n- 修复逐小时预报夜间「紫外线--」：夜间紫外线为真实 0 值不再当成缺失（有数据时显示「紫外线无」，缺失才显示「--」）；主紫外线取数失败时诚实按缺失处理，不再伪造成 0 级\n- 7 日预报与选中小时的降水概率 0% 也显示「0%」，不再留空造成列错位\n- 路书页排版整理：去掉顶部「路书」与下面「路书库」重复标题及旁边说明行，整页只保留一个一级大标题「路书」；搜索/筛选/排序与每条路书改用和首页一致的浅底 + 白色圆角卡片布局\n- 同步 0.3.138 天气能见度/紫外线补取与白昼全天气配色（AQI/能见度雾霾联动）\n- 新增 0.3.139 夜间紫外线 0 值回归测试与发布断言",
   "publishedAt": "2027-01-02"
 }
