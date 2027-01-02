@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.150",
-  "version": "0.3.150",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.150/AFoot-0.3.150-main.bin",
-  "sha256": "a2410b11fab53493489d5d96ffe4a5005ccbd276f141332a6fb28088c477c506",
-  "size": 2892268,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.150/AFoot-0.3.150-bootloader.bin",
+  "latestVersion": "0.3.151",
+  "version": "0.3.151",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.151/AFoot-0.3.151-main.bin",
+  "sha256": "d2c155519653475e80ad31197f51e920a5a07d0b64f6c3a83e9643fe60f3694b",
+  "size": 2892284,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.151/AFoot-0.3.151-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot 固件 0.3.150（2027-01-02 21:2x）：码表端表盘单格字号适配——1x1/1x2/2x2 主数值按格跨度与可用宽高放大（基准 24/32/48px），长文本按 0.62em 自动降档收缩；标题保持 14px；新增 28/32/36/40/48 五档 Montserrat 字体（省 44 档控 ROM，main.bin 2892268B）。手机 App 天气地图仅 App 端提供，码表端不做。",
+  "releaseNotes": "AFoot firmware 0.3.0 (main.bin + bootloader.bin)",
   "publishedAt": "2027-01-02"
 }
