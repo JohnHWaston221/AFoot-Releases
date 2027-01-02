@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.141",
-  "versionCode": 143,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.141/AFoot-0.3.141-arm64.apk",
+  "latestVersion": "0.3.142",
+  "versionCode": 144,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.141/AFoot-0.3.141-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.141/AFoot-0.3.141-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.141/AFoot-0.3.141-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.141/AFoot-0.3.141-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk"
   ],
-  "sha256": "9b533d8d0ce1b1154516add1ee1c4c782ecf8830100a37c45e072d5279d2d952",
-  "size": 141510503,
-  "releaseNotes": "0.3.141 更新内容（2027-01-02 直反馈 + 手变能力上报）\r\n- 手变映射改为固件能力驱动：码表 0xFF24「AFRC」上报真实接线的动作与外设能力，App 映射页顶部新增「外设与能力」卡（手变/车灯/后视雷达按能力展示，不按名字猜）；旧固件退回已知动作表\r\n- 新增常规动作：本地音乐 播放/暂停、下一首、上一首（映射到码表 AUDIO 音乐控制），与翻页/回主页/响铃/车灯同列可选；导航重算等未接线项不放入列表\r\n- 修复逐小时预报夜间「紫外线--」：夜间紫外线为真实 0 值不再当成缺失（有数据时显示「紫外线无」，缺失才显示「--」）；主紫外线取数失败时诚实按缺失处理，不再伪造成 0 级\r\n- 7 日预报与选中小时的降水概率 0% 也显示「0%」，不再留空造成列错位\r\n- 路书页排版整理：去掉顶部「路书」与下面「路书库」重复标题及旁边说明行，整页只保留一个一级大标题「路书」；搜索/筛选/排序与每条路书改用和首页一致的浅底 + 白色圆角卡片布局\r\n- 同步 0.3.138 天气能见度/紫外线补取与白昼全天气配色（AQI/能见度雾霾联动）\r\n- 新增 0.3.141 夜间紫外线 0 值回归测试与发布断言",
+  "sha256": "8b6d9df88f003257ba3f0a533de57d7a38bc7733c110ed39382164c734acf967",
+  "size": 141510347,
+  "releaseNotes": "0.3.142 更新内容（2027-01-02 15:36 直反馈 + 稳定性修复）\n- 「连接与设备」排版整理：去掉右上角看不懂的漏斗筛选按钮，进入页面默认扫描附近全部蓝牙设备\n- 识别到的胎压传感器固定排在「附近蓝牙设备」最上方「胎压传感器」分组，不用再滑到底；去掉「（1）·」这类计数和点号；点设备弹出「前轮 / 后轮」绑定\n- 删除下方重复的独立胎压卡和重复雷达行；胎压读数、目标胎压/报警范围、解绑合并到「我的传感器」的前/后轮胎压行，点行即可设置\n- 手机搜不到 ANT+ 胎压的说明：手机蓝牙只扫 BLE，ANT+ 胎压由码表端 ANT+ 协处理器直接接收并显示在码表表盘\n- 合并修复 Companion 会话断连时骑行等待者未清理导致 5 秒卡顿，以及天气云精灵缓存失败不可重试、离线语音并发初始化空等 60 秒\n- 新增连接与设备/胎压统一回归测试与英文文案同步",
   "publishedAt": "2027-01-02"
 }
