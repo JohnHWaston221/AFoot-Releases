@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.148",
-  "version": "0.3.148",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.148/AFoot-0.3.148-main.bin",
-  "sha256": "6048d7462d3fdd4a8862dde3285be142f274731ffe045051ea9e8e32cf1a51e5",
-  "size": 2584164,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.148/AFoot-0.3.148-bootloader.bin",
+  "latestVersion": "0.3.149",
+  "version": "0.3.149",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.149/AFoot-0.3.149-main.bin",
+  "sha256": "db6d23c8583044ff59a95bca75528ab4e16fcdd409bda7ef19f7b81ff79aca26",
+  "size": 2584220,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.149/AFoot-0.3.149-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.148 (tpms ble candidate slot reuse: memset slot on owner change so recognized/pressure/temp/batt of evicted sensor no longer leak to new sensor; test 10b + fw-host-selftest #83)",
+  "releaseNotes": "AFoot firmware 0.3.149 (BLE central Shimano D-Fly remote packet queue session isolation: flush s_rem_q on disconnect/unbind and never drain queued shifter notifications after session ended; source assertion #84)",
   "publishedAt": "2027-01-02"
 }
