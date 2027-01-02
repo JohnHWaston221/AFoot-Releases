@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.141",
-  "version": "0.3.141",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.141/AFoot-0.3.141-main.bin",
-  "sha256": "790eddca62b2525026146d87b5fac7251ee2cc33c135c15032bcac1d455d9cec",
-  "size": 2584028,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.141/AFoot-0.3.141-bootloader.bin",
+  "latestVersion": "0.3.142",
+  "version": "0.3.142",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.142/AFoot-0.3.142-main.bin",
+  "sha256": "6f0bbcbac502d19ad1ab5198ec2bb1a7c75210e8c1d49755171dee9727832352",
+  "size": 2584044,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.142/AFoot-0.3.142-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.141 (remote caps AFRC 0xFF24 + hand-shifter media controls toggle/next/prev; OTA READY guard)",
+  "releaseNotes": "AFoot firmware 0.3.142 (OTA night auto-install: auto_fill now fills charging from BQ25890 so low-battery-while-charging bypass works; + host selftest source assert)",
   "publishedAt": "2027-01-02"
 }
