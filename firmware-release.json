@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.145",
-  "version": "0.3.145",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.145/AFoot-0.3.145-main.bin",
-  "sha256": "4f00ec190e69af9f96a1080bfa436f60a4d05845c4703357ce8d71c8310636e2",
-  "size": 2584228,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.145/AFoot-0.3.145-bootloader.bin",
+  "latestVersion": "0.3.146",
+  "version": "0.3.146",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.146/AFoot-0.3.146-main.bin",
+  "sha256": "7aff5b29389f9408a0fba9cb9411eb88dfe22828dbcb13d4c5bf961b56ba4552",
+  "size": 2584132,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.146/AFoot-0.3.146-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.145 (BLE companion GATT read buffer overflow fix: s_read_buf sized AFOOT_COMP_WEATHER_LEN 160B instead of DEV_INFO 113B, guard weather/training reads, s_started only after BLE thread startup; + host source assert companion_read_buf_bounds)",
+  "releaseNotes": "AFoot firmware 0.3.146 (search parse \\\\u escape NUL-bounds: afsp_hex4 stops at NUL, removes unbounded p[0..3]/p[2..5] reads on truncated JSON, +4 host checks; fw-host-selftest +1 assert)",
   "publishedAt": "2027-01-02"
 }
