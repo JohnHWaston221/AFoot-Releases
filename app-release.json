@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.152",
-  "versionCode": 154,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.152/AFoot-0.3.152-arm64.apk",
+  "latestVersion": "0.3.153",
+  "versionCode": 155,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.152/AFoot-0.3.152-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.152/AFoot-0.3.152-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.152/AFoot-0.3.152-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.152/AFoot-0.3.152-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk"
   ],
-  "sha256": "96c1d0eeb77675a4b31a45240449abae2570b25623c8c5ba84befccca0f1e613",
-  "size": 149159471,
-  "releaseNotes": "0.3.152 更新内容（2027-01-02 用户反馈）\n- 删除天气页的 4 个天气地图（气温 / 降水 / 风场 / 空气质量）卡片及天气地图详情页，页面更简洁，相关自绘地图与在线天气地图数据代码一并移除。\n- 月相：去掉外发光与模糊阴影，晨昏线改为月面内整面线性渐变过渡（宽约直径 16%），暗面边缘干净不再泛白“散光”，新月保持深蓝灰暗球。\n- 逐小时温度条：选中环固定贴左与底部摘要对齐，内容在环下方 1:1 跟手滑动；环高度沿同一条曲线连续起伏，修复向右拉不动/选中与可见列不同步。\n- 温度曲线按每小时真实温度逐点着色：低温为蓝/青蓝，逐步过渡到青绿→绿→黄→橙→红，低温不再一律绿色。\n- 保留顶部透明遮罩、六项指标详情页未来 24 小时趋势图。",
+  "sha256": "ffd09e1d7a5a016548545ffb7223a771a65353ca74f3f33027d967bf1dcabec9",
+  "size": 149160619,
+  "releaseNotes": "0.3.153 更新内容（2027-01-03 用户反馈）\n- 大地图页顶部加入与骑行表盘一致的白色渐变过渡层，地图/控件与状态栏自然融合，不再硬分隔。\n- 骑行通知栏控制条改为自定义视图：暂停、继续、结束三个按钮直接平铺露出，不用点最右侧展开箭头；当前不可用的按钮自动置灰。\n- 保留 0.3.152 的天气页改动：移除 4 个天气地图、月相柔和晨昏渐变去外发光、逐小时固定播放头跟手滑动与低温蓝色逐点着色。",
   "publishedAt": "2027-01-02"
 }
