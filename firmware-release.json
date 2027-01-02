@@ -1,9 +1,12 @@
 {
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.2.0/AFoot-D350-main-20261224.bin",
-  "size": 2338428,
-  "version": "D350-20261224",
-  "releaseNotes": "与 App 0.2.0 同步：矢量道路渲染遇到 OSM 跳跃段自动断线，修复地图上凭空横插的假路。",
-  "sha256": "eff50a931361c896728a6bc0ec4c12306a5f712c2f33619a2310b86922c77fe1",
-  "publishedAt": "2026-12-24",
-  "latestVersion": "0.2.0"
+  "latestVersion": "0.3.137",
+  "version": "0.3.137",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.137/AFoot-0.3.137-main.bin",
+  "sha256": "12faadcb3bd2da36129d7deb7d4e540f46fdc3c090e13dd12334cf64ca152f4a",
+  "size": 2583420,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.137/AFoot-0.3.137-bootloader.bin",
+  "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
+  "bootloaderSize": 42000,
+  "releaseNotes": "AFoot fw 0.3.137: wxicons, oneway cls gate, bridge shadow/halo, climb toast/page, rotate.",
+  "publishedAt": "2027-01-02"
 }
