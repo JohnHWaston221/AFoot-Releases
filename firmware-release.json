@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.140",
-  "version": "0.3.140",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.140/AFoot-0.3.140-main.bin",
-  "sha256": "01abcd4d5fde0eb70a76f1b995e5f5272904c1e1000a9c3f6784da7ae796f651",
-  "size": 2583732,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.140/AFoot-0.3.140-bootloader.bin",
+  "latestVersion": "0.3.141",
+  "version": "0.3.141",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.141/AFoot-0.3.141-main.bin",
+  "sha256": "790eddca62b2525026146d87b5fac7251ee2cc33c135c15032bcac1d455d9cec",
+  "size": 2584028,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.141/AFoot-0.3.141-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.140: OTA port check_start refuses while state READY (staged firmware pending reboot) so the READY prompt and night auto-install are not clobbered by a manual check; no other changes",
+  "releaseNotes": "AFoot firmware 0.3.141 (remote caps AFRC 0xFF24 + hand-shifter media controls toggle/next/prev; OTA READY guard)",
   "publishedAt": "2027-01-02"
 }
