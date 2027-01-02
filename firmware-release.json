@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.143",
-  "version": "0.3.143",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.143/AFoot-0.3.143-main.bin",
-  "sha256": "f22a61f2b6e001b5b49e93055ed45dccc6d426d70130f99d8cb25221d8e4b9aa",
-  "size": 2584052,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.143/AFoot-0.3.143-bootloader.bin",
+  "latestVersion": "0.3.144",
+  "version": "0.3.144",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.144/AFoot-0.3.144-main.bin",
+  "sha256": "8328dd21a0890dd0820f95923d430a234c9511b0d329a8175f0526a4ce23e9a3",
+  "size": 2584084,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.144/AFoot-0.3.144-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.143 (local music: failed track switch while PLAYING/PAUSED now falls back to STOPPED since sdk closed old session; + 7 host checks in test_music)",
+  "releaseNotes": "AFoot firmware 0.3.144 (GNSS task start cleanup: rt_sem_detach rollback when rt_thread_init fails, check rt_thread_startup rc, detach thread+sem and keep s_started=0 on failure; + host source assert gnss_task_start_cleanup 94/0)",
   "publishedAt": "2027-01-02"
 }
