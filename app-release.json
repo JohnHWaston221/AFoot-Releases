@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.139",
-  "versionCode": 141,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
+  "latestVersion": "0.3.140",
+  "versionCode": 142,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.140/AFoot-0.3.140-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.139/AFoot-0.3.139-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.140/AFoot-0.3.140-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.140/AFoot-0.3.140-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.140/AFoot-0.3.140-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.140/AFoot-0.3.140-arm64.apk"
   ],
-  "sha256": "3e0d3e55cfe204405ddef5ad3fe2e7a783cfac23efaf582ca084be41a286dbb2",
-  "size": 141510359,
-  "releaseNotes": "0.3.139 更新内容（2027-01-02 直反馈）\n- 修复逐小时预报夜间「紫外线--」：夜间紫外线为真实 0 值不再当成缺失（有数据时显示「紫外线无」，缺失才显示「--」）；主紫外线取数失败时诚实按缺失处理，不再伪造成 0 级\n- 7 日预报与选中小时的降水概率 0% 也显示「0%」，不再留空造成列错位\n- 路书页排版整理：去掉顶部「路书」与下面「路书库」重复标题及旁边说明行，整页只保留一个一级大标题「路书」；搜索/筛选/排序与每条路书改用和首页一致的浅底 + 白色圆角卡片布局\n- 同步 0.3.138 天气能见度/紫外线补取与白昼全天气配色（AQI/能见度雾霾联动）\n- 新增 0.3.139 夜间紫外线 0 值回归测试与发布断言",
+  "sha256": "74f230c1afe947071287e717855dbf64b7a3a6a0a4bf72555e630de8168d2065",
+  "size": 141510503,
+  "releaseNotes": "0.3.140 更新内容（2027-01-02 直反馈 + 手变能力上报）\r\n- 手变映射改为固件能力驱动：码表 0xFF24「AFRC」上报真实接线的动作与外设能力，App 映射页顶部新增「外设与能力」卡（手变/车灯/后视雷达按能力展示，不按名字猜）；旧固件退回已知动作表\r\n- 新增常规动作：本地音乐 播放/暂停、下一首、上一首（映射到码表 AUDIO 音乐控制），与翻页/回主页/响铃/车灯同列可选；导航重算等未接线项不放入列表\r\n- 修复逐小时预报夜间「紫外线--」：夜间紫外线为真实 0 值不再当成缺失（有数据时显示「紫外线无」，缺失才显示「--」）；主紫外线取数失败时诚实按缺失处理，不再伪造成 0 级\r\n- 7 日预报与选中小时的降水概率 0% 也显示「0%」，不再留空造成列错位\r\n- 路书页排版整理：去掉顶部「路书」与下面「路书库」重复标题及旁边说明行，整页只保留一个一级大标题「路书」；搜索/筛选/排序与每条路书改用和首页一致的浅底 + 白色圆角卡片布局\r\n- 同步 0.3.138 天气能见度/紫外线补取与白昼全天气配色（AQI/能见度雾霾联动）\r\n- 新增 0.3.140 夜间紫外线 0 值回归测试与发布断言",
   "publishedAt": "2027-01-02"
 }
