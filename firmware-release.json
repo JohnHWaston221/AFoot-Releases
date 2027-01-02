@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.139",
-  "version": "0.3.139",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.139/AFoot-0.3.139-main.bin",
-  "sha256": "0b8000024fb3726468e78f200e88fd82c48b57e1de98b080d4fafead8cb85b38",
+  "latestVersion": "0.3.140",
+  "version": "0.3.140",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.140/AFoot-0.3.140-main.bin",
+  "sha256": "01abcd4d5fde0eb70a76f1b995e5f5272904c1e1000a9c3f6784da7ae796f651",
   "size": 2583732,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.139/AFoot-0.3.139-bootloader.bin",
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.140/AFoot-0.3.140-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.139: app 0.3.139 sync (night UV zero/precip 0 no firmware change) + remote shifter light HAL wired to AW9523B board light; weather bg daylight palette + AQI/visibility haze already in 0.3.138",
+  "releaseNotes": "AFoot firmware 0.3.140: OTA port check_start refuses while state READY (staged firmware pending reboot) so the READY prompt and night auto-install are not clobbered by a manual check; no other changes",
   "publishedAt": "2027-01-02"
 }
