@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.146",
-  "versionCode": 148,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.146/AFoot-0.3.146-arm64.apk",
+  "latestVersion": "0.3.147",
+  "versionCode": 149,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.146/AFoot-0.3.146-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.146/AFoot-0.3.146-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.146/AFoot-0.3.146-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.146/AFoot-0.3.146-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk"
   ],
-  "sha256": "771f3bef905376a4fa661b429208237fda99d8f5f5113993f1888dbdf3580d10",
-  "size": 146059039,
-  "releaseNotes": "0.3.146 更新内容（2027-01-02 17:25 直反馈）\r\n- 月相卡月面改用真实写实月球纹理：月海、环形山、第谷辐射纹、细腻月壤，叠加真实月相阴影、边缘暗化与地照微光，不再是纯色圆盘+圆点自绘\r\n- 月相滑条改为 Apple 天气式轻量细轨 + 白色小圆钮（细描边/软阴影），去掉粗黑轨和大黑点\r\n- 天气页列表上滑时，顶部系统状态栏区域加天空同色渐变遮罩，滚动内容不再遮挡时间、电量等状态栏图标\r\n- 其余功能与 0.3.143 一致（连接与设备/胎压置顶绑定、天气字色修正、月相卡）",
+  "sha256": "126cfcc8fe2254c95dac8593997f9f141816feeb28b63feb61454647ff62f9c2",
+  "size": 149159671,
+  "releaseNotes": "0.3.147 更新内容（2027-01-02 18:xx 用户直反馈）\r\n- 月相卡月面升级为 1536×1536 更高清写实月球纹理：月海、环形山、第谷辐射纹与坑洼细节更清楚，月面显示放大到 204，减轻边缘暗化\r\n- 新增「天气地图」区：气温热力图、降水图、风场图、空气质量图四张卡片，与详情卡同宽同圆角同墨色排版；数据来自实况（气温/降水概率/风力风向/AQI），不伪造雷达瓦片\r\n- 天气地图卡片可点开详情页（参考 Apple 天气地图）：顶部四图层切换（气温/降水/风场/空气质量）、大图+地名胶囊+定位复位、颜色刻度图例、未来 12 小时时间轴（拖动 + 播放/暂停），沿用整页深蓝灰底/玻璃卡/统一字体墨色\r\n- 状态栏保护升级：列表上滑时状态栏区域用 100% 不透明天空同色实底遮罩（覆盖真实状态栏高度，兼容 viewPadding），滚动内容不再透出遮挡时间/电量\r\n- 修复 AQI 英文等级显示为中文等级，字体与排版统一",
   "publishedAt": "2027-01-02"
 }
