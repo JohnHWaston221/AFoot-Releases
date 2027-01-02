@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.152",
-  "version": "0.3.152",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.152/AFoot-0.3.152-main.bin",
-  "sha256": "ae67deef41fa45ca65b3c95d22899dc373a6eddba331be61296f0be1218aace6",
-  "size": 2892316,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.152/AFoot-0.3.152-bootloader.bin",
+  "latestVersion": "0.3.153",
+  "version": "0.3.153",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.153/AFoot-0.3.153-main.bin",
+  "sha256": "6b736ff287501fa91ff8f63f589ba68868f8c8e84f9b3bd929be7729f6fe5517",
+  "size": 2892332,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.153/AFoot-0.3.153-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.0 (main.bin + bootloader.bin)",
+  "releaseNotes": "AFoot firmware 0.3.153: ride record stop keeps active summary/track when archive fails (reboot archives as interrupted)",
   "publishedAt": "2027-01-02"
 }
