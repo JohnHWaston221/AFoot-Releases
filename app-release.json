@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.136",
-  "versionCode": 138,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
+  "latestVersion": "0.3.137",
+  "versionCode": 139,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.136/AFoot-0.3.136-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk"
   ],
-  "sha256": "839ec831fbfd4f30aae213bbe1846c1e74ed1db68439e5c748b8324f9921a2e9",
-  "size": 141379291,
-  "releaseNotes": "0.3.136 更新内容（2027-01-02 02:26 录屏直反馈）\n- 修复天气页进出转场时扫过数据页的「阴影」：根因是天气页云层/云底投影按超出页面边界的跨度绘制，整屏滑动时未裁剪而画到相邻数据页上；现给转场位移内部、旧页视差层与天气页根节点统一加 ClipRect，云影只在天气页自身矩形内显示，不再投影到数据页\n- 新增像素级回归测试（白色数据页可见区不得被越界云影污染）与源码契约断言\n- 同步更新帮助页/英文文案：说明页面按自身边界裁剪、云影不会投影到相邻页面",
+  "sha256": "d3ee7430f688584900269df21512c5c75744dfe819b7533a0f419fd161b6f1c6",
+  "size": 141510363,
+  "releaseNotes": "0.3.137 更新内容（2027-01-02 11:2x 直反馈「冷启动刚点进天气页明显掉帧」）\n- 修复冷启动首次点进天气页掉帧：① 去掉天气背景（太阳/云/风/闪电）与天气图标里的全部逐帧模糊滤镜——冷启动时 Skia 模糊管线缓存为空，首帧逐个编译会明显卡顿；② 云精灵 PNG 解码完成不再整页 setState 重建（小时条/7日/详情全部重建），改为只重绘动态背景这一层；③ 96×96 颗粒贴图改在 App 启动后的空闲时段预热烘焙，不再压进天气页第一帧同步执行；④ 天气图标的云/弯月 Path 布尔运算结果按几何参数缓存，小时条 24 格 + 7 日 + 详情卡首帧不再重复计算上百次\n- 新增 0.3.137 回归测试与发布断言（逐帧模糊清零 / 解码完成不再整页重建 / 启动预热 / 图标 Path 缓存）",
   "publishedAt": "2027-01-02"
 }
