@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.150",
-  "versionCode": 152,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
+  "latestVersion": "0.3.151",
+  "versionCode": 153,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.151/AFoot-0.3.151-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.151/AFoot-0.3.151-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.151/AFoot-0.3.151-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.151/AFoot-0.3.151-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.151/AFoot-0.3.151-arm64.apk"
   ],
-  "sha256": "d2b67093c9f017a20b6c2f6bccdd55374a9af344ef81474a794498f9e6d5e382",
-  "size": 149159667,
-  "releaseNotes": "0.3.150 更新内容（2027-01-02 21:22/21:24 用户真机反馈）\n- 逐小时预报对齐修复：「现在」与 5° 选中圆环整体左移，与下方摘要行「现在」左边缘对齐（同为卡片内边距 12dp），曲线起点同步左移。\n- 天气页字体统一：状态名/体感温度/穿衣建议统一同一字重与纯白墨色，去掉过宽字距，全页显式统一同一字体族；底部摘要的空气/紫外线文字并入同色白字（图标保留等级色）。\n- 天气地图按 Apple 天气风格重做：暗色真实底图（陆地/河流/道路/成都周边城市标注）+ 四图层色场，气温等温色带、降水雷达回波、风场流线、空气质量污染带都随逐小时数值与时间轴相位明显变化（拖动时间轴/播放每帧地图肉眼可见变化）；城市标注使用页面主题字体；播放键改为带「播放/暂停」文字的胶囊按钮并补充说明。\n- 月相卡进一步精致化：月面外围加入暗夜星野与月晕，月盘补受光面球体明暗、地照与多层柔和晨昏线，修正上/下弦背光方向。\n- 码表端同步适配表盘字号（1×1/1×2/2×2 主数值放大，超长文本自动缩档；天气地图仅手机 App 提供，码表端不做）。",
+  "sha256": "dfab6f4bb5339371a7c012bbe7ae9b95a4e67fe7388835b4d3c12fc085992b0a",
+  "size": 149301986,
+  "releaseNotes": "0.3.151 更新内容（2027-01-02 22:39–22:55 用户真机反馈）\n- 天气页顶部：停在顶部时状态栏区域不再有黑色遮罩，天空背景延伸到屏幕最顶端；只有上滑/下拉离开顶部后才渐显半透明蓝灰遮罩（非纯黑）。\n- 逐小时温度曲线重做：Catmull-Rom 圆滑波浪线、按温度渐变着色（冷蓝→绿→黄→橙→红），选中圆环横向滑动时沿曲线高度连续起伏，不再走直线或整点跳。\n- 月相晨昏线柔化：阴影路径高斯羽化过渡，阴影改为带地照的蓝灰深空色，去掉硬切分界线。\n- 天气地图重做：全国真实省界地图（内置离线省界数据），支持双指缩放与拖动，去掉商店 POI 与支路；降水采用浅色底图+蓝色回波带、风场采用青蓝底图+白色弧形流线，参考 iPhone 天气风格；时间轴可连续拖动、播放连续插值并限帧，画面平滑过渡。\n- 体感/风速/湿度/紫外线/能见度/气压详情页新增「未来 24 小时趋势」折线图与可拖动进度条，逐小时显示当前选中时刻数值；数据来自 Open-Meteo 实时联网刷新（新增逐小时体感/湿度/气压/能见度解析）。",
   "publishedAt": "2027-01-02"
 }
