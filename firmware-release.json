@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.144",
-  "version": "0.3.144",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.144/AFoot-0.3.144-main.bin",
-  "sha256": "8328dd21a0890dd0820f95923d430a234c9511b0d329a8175f0526a4ce23e9a3",
-  "size": 2584084,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.144/AFoot-0.3.144-bootloader.bin",
+  "latestVersion": "0.3.145",
+  "version": "0.3.145",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.145/AFoot-0.3.145-main.bin",
+  "sha256": "4f00ec190e69af9f96a1080bfa436f60a4d05845c4703357ce8d71c8310636e2",
+  "size": 2584228,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.145/AFoot-0.3.145-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.144 (GNSS task start cleanup: rt_sem_detach rollback when rt_thread_init fails, check rt_thread_startup rc, detach thread+sem and keep s_started=0 on failure; + host source assert gnss_task_start_cleanup 94/0)",
+  "releaseNotes": "AFoot firmware 0.3.145 (BLE companion GATT read buffer overflow fix: s_read_buf sized AFOOT_COMP_WEATHER_LEN 160B instead of DEV_INFO 113B, guard weather/training reads, s_started only after BLE thread startup; + host source assert companion_read_buf_bounds)",
   "publishedAt": "2027-01-02"
 }
