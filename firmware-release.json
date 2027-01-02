@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.3.153",
-  "version": "0.3.153",
-  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.153/AFoot-0.3.153-main.bin",
-  "sha256": "6b736ff287501fa91ff8f63f589ba68868f8c8e84f9b3bd929be7729f6fe5517",
-  "size": 2892332,
-  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.153/AFoot-0.3.153-bootloader.bin",
+  "latestVersion": "0.3.154",
+  "version": "0.3.154",
+  "binUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.154/AFoot-0.3.154-main.bin",
+  "sha256": "a1ea270b11b4042a6dcc014b7572ba4ad83c8bdb28f428f9b55b15017887dc6d",
+  "size": 2892708,
+  "bootloaderUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/fw-v0.3.154/AFoot-0.3.154-bootloader.bin",
   "bootloaderSha256": "3e3e92f2aa77da2138aced5020f4cd6d25df4e1347ad8968812a698f53ffe5bd",
   "bootloaderSize": 42000,
-  "releaseNotes": "AFoot firmware 0.3.153: ride record stop keeps active summary/track when archive fails (reboot archives as interrupted)",
-  "publishedAt": "2027-01-02"
+  "releaseNotes": "AFoot firmware 0.3.154（同步 App 0.3.152 天气与尺寸口径）：码表天气详情页卡片宽高/间距改为按屏幕画布常量推导（320x480→卡宽138/卡高75/行距83），逐小时温度按 App 同色阶着色（低温蓝/青蓝→绿→黄→橙→红），并补充核心单测；主机自检 94/0/0。",
+  "publishedAt": "2027-01-03"
 }
