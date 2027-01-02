@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.137",
-  "versionCode": 139,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
+  "latestVersion": "0.3.138",
+  "versionCode": 140,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.137/AFoot-0.3.137-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.138/AFoot-0.3.138-arm64.apk"
   ],
-  "sha256": "d3ee7430f688584900269df21512c5c75744dfe819b7533a0f419fd161b6f1c6",
-  "size": 141510363,
-  "releaseNotes": "0.3.137 更新内容（2027-01-02 11:2x 直反馈「冷启动刚点进天气页明显掉帧」）\n- 修复冷启动首次点进天气页掉帧：① 去掉天气背景（太阳/云/风/闪电）与天气图标里的全部逐帧模糊滤镜——冷启动时 Skia 模糊管线缓存为空，首帧逐个编译会明显卡顿；② 云精灵 PNG 解码完成不再整页 setState 重建（小时条/7日/详情全部重建），改为只重绘动态背景这一层；③ 96×96 颗粒贴图改在 App 启动后的空闲时段预热烘焙，不再压进天气页第一帧同步执行；④ 天气图标的云/弯月 Path 布尔运算结果按几何参数缓存，小时条 24 格 + 7 日 + 详情卡首帧不再重复计算上百次\n- 新增 0.3.137 回归测试与发布断言（逐帧模糊清零 / 解码完成不再整页重建 / 启动预热 / 图标 Path 缓存）",
+  "sha256": "d5a5238f8653ad972eaca709a9fa82fd2af1bef64419bc1dbeb65765c3805cf6",
+  "size": 141510359,
+  "releaseNotes": "0.3.138 更新内容（2027-01-02 直反馈）\n- 修复天气详情「能见度 -- km / 紫外线 0 级 --」：0.3.121 起天气主请求改用 ECMWF IFS 0.25°（修阴天误判），但该模型不提供 visibility / uv_index（返回整列空值）。现保留 ECMWF 主请求，能见度与紫外线另向默认 best_match 模型单独请求并按小时时间戳对齐合并；辅助请求失败不影响主天气显示\n- 修复天气背景昏淡压抑、蓝天不蓝：背景不再只按天气码套固定灰蓝配色。白昼晴/多云改通透蔚蓝；阴天用真实白天的明亮灰蓝（旧版近黑藏青）；小雨用中灰蓝雨云（旧版近黑）；雷阵雨保留压顶深灰蓝；雪/雾用冷白浅色。所有白昼天气按实时 AQI 与能见度计算雾霾系数叠加暖灰霾色——空气好时通透鲜亮，污染重时更灰白偏暖但不压暗，地平线亮霾与暗角也随空气通透度变化；夜间/黄昏配色保持不变\n- 新增 0.3.138 回归测试与发布断言（能见度/紫外线辅助请求合并与失败降级、雾霾系数与混色、全天气白昼配色）",
   "publishedAt": "2027-01-02"
 }
