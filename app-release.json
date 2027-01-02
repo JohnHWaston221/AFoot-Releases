@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.153",
-  "versionCode": 155,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
+  "latestVersion": "0.3.155",
+  "versionCode": 156,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.155/AFoot-0.3.155-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.153/AFoot-0.3.153-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.155/AFoot-0.3.155-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.155/AFoot-0.3.155-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.155/AFoot-0.3.155-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.155/AFoot-0.3.155-arm64.apk"
   ],
-  "sha256": "ffd09e1d7a5a016548545ffb7223a771a65353ca74f3f33027d967bf1dcabec9",
-  "size": 149160619,
-  "releaseNotes": "0.3.153 更新内容（2027-01-03 用户反馈）\n- 大地图页顶部加入与骑行表盘一致的白色渐变过渡层，地图/控件与状态栏自然融合，不再硬分隔。\n- 骑行通知栏控制条改为自定义视图：暂停、继续、结束三个按钮直接平铺露出，不用点最右侧展开箭头；当前不可用的按钮自动置灰。\n- 保留 0.3.152 的天气页改动：移除 4 个天气地图、月相柔和晨昏渐变去外发光、逐小时固定播放头跟手滑动与低温蓝色逐点着色。",
-  "publishedAt": "2027-01-02"
+  "sha256": "30c38c92202f13b447528c3ad638db7a71cbb7c73355e9c5f73e434575948db1",
+  "size": 149160447,
+  "releaseNotes": "0.3.155 更新内容（2027-01-03 用户反馈）\n- 通知栏骑行控制条：去掉“AFoot 骑行中/正在记录…”描述文字，只保留 暂停/继续/结束 三个等宽大号文字按钮（16sp 加粗、无方框、48dp 点击区），暂停/继续不可用时置灰。\n- 天气详情页所有趋势进度条（温度/体感/风/湿度/紫外线/能见度/气压）：从整点吸附改为一格一格连续平滑滑动，时间按分钟插值、数值与曲线选中点连续插值。\n- 骑行记录防静止漂移：必须连续 1 秒速度≥3km/h 才确认在移动，未确认不累计里程/移动时长/爬升；单帧位移超过当前速度合理距离的跳点直接丢弃。实时速度与自动暂停仍每帧更新、停车即归零。\n- 天气页逐小时温度条：去掉尾部多余空白滚动区，向右滑到最后一列正好贴右边距停住，与左侧首列对称，不再能一直往左拉出空档。\n- 保留 0.3.153 的大地图页顶部渐变过渡、通知栏三按钮直接露出，以及 0.3.152 的月相与低温蓝色曲线改动。",
+  "publishedAt": "2027-01-03"
 }
