@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.149",
-  "versionCode": 151,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
+  "latestVersion": "0.3.150",
+  "versionCode": 152,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.150/AFoot-0.3.150-arm64.apk"
   ],
-  "sha256": "162ee8db09cca752d7f78460d73aff83b63174c662a2398c2a6f2a8d40666d49",
+  "sha256": "d2b67093c9f017a20b6c2f6bccdd55374a9af344ef81474a794498f9e6d5e382",
   "size": 149159667,
-  "releaseNotes": "0.3.149 更新内容（2027-01-02 19:39/19:43 用户真机反馈）\n- 骑行铺满 + 顶部自然过渡：开始骑行后顶部铺到状态栏后面，状态栏高度内加白色→透明渐变遮罩（状态栏图标区纯白干净、地图/表盘从遮罩下沿柔和淡入，去上圆角不留硬边白角）；底部表盘格一直铺到手势导航条/屏幕最底并去掉下圆角。\n- 清除数据后首页不再是空白占位：仍显示完整的数据页仪表盘（今日训练/本周计划、骑行日历、年度统计、个人纪录、目标与挑战），没有骑行数据时各卡显示 0 / 未设置，只在「最近骑行」卡内给出空态提示。\n- 修复清除应用数据后开始骑行时状态栏没有骑行控制通知（无法在下拉通知栏暂停/继续/结束骑行）：Android 13+ 通知权限被重置为未授予，原代码从未运行时申请 POST_NOTIFICATIONS；现开始骑行显示常驻通知时若未授权会先弹系统授权框，授权后立刻补发通知；拒绝时会提示到系统设置开启通知。\n- 表盘所有尺寸单元格字号参考佳明等码表重新拉大：1×1 主数值 20→30、单位 9→12、AVG/MAX 统计 11→14、统计标签 8→9.5；1×2 约 42、2×2 封顶 56，大格右侧 AVG/MAX 列同步加宽；标题保持原字号不很大，附注小字略增，首页实时表盘与设置预览同步。",
+  "releaseNotes": "0.3.150 更新内容（2027-01-02 21:22/21:24 用户真机反馈）\n- 逐小时预报对齐修复：「现在」与 5° 选中圆环整体左移，与下方摘要行「现在」左边缘对齐（同为卡片内边距 12dp），曲线起点同步左移。\n- 天气页字体统一：状态名/体感温度/穿衣建议统一同一字重与纯白墨色，去掉过宽字距，全页显式统一同一字体族；底部摘要的空气/紫外线文字并入同色白字（图标保留等级色）。\n- 天气地图按 Apple 天气风格重做：暗色真实底图（陆地/河流/道路/成都周边城市标注）+ 四图层色场，气温等温色带、降水雷达回波、风场流线、空气质量污染带都随逐小时数值与时间轴相位明显变化（拖动时间轴/播放每帧地图肉眼可见变化）；城市标注使用页面主题字体；播放键改为带「播放/暂停」文字的胶囊按钮并补充说明。\n- 月相卡进一步精致化：月面外围加入暗夜星野与月晕，月盘补受光面球体明暗、地照与多层柔和晨昏线，修正上/下弦背光方向。\n- 码表端同步适配表盘字号（1×1/1×2/2×2 主数值放大，超长文本自动缩档；天气地图仅手机 App 提供，码表端不做）。",
   "publishedAt": "2027-01-02"
 }
