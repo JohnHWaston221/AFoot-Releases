@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.148",
-  "versionCode": 150,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
+  "latestVersion": "0.3.149",
+  "versionCode": 151,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.149/AFoot-0.3.149-arm64.apk"
   ],
-  "sha256": "0e4e0444ad23131e4c0b046809d3b0adb0cb90a41990b4af709fc755cf93a136",
+  "sha256": "162ee8db09cca752d7f78460d73aff83b63174c662a2398c2a6f2a8d40666d49",
   "size": 149159667,
-  "releaseNotes": "0.3.148 更新内容（2027-01-02 19:0x 用户直反馈）\n- 修复更新下载最后阶段网速变慢、卡在最后一点点不动、最后报“分段下载失败”：\n  旧的 16 路大分段（每段约 9MB）先下完的分段会退出，最后往往只剩 1 路在啃剩余 9MB，总速度掉到单连接几十 KB/s，遇到差线路就卡 0 甚至重试耗尽失败；\n  现改为约 512KB 的小块（最多 256 块）动态调度：固定 16 路连接共享队列领块，哪路先下完就继续领下一块，尾段仍保持多连接并行，最后一块也只有约 0.5MB；\n  每块独立断点续传、独立低速看门狗重连、最多 3 轮自动续传，不再因尾块抖动整包失败。\n- 同时包含 0.3.147 更新：月相卡 1536 高清写实月面（环形山/月海更清楚、204px）；天气页新增天气地图四卡（气温/降水/风场/空气质量）并可点进详情页（图层切换/图例/未来 12 小时时间轴播放/定位复位）；状态栏区域 100% 不透明实底遮罩防上滑透出；AQI 等级中文显示。",
+  "releaseNotes": "0.3.149 更新内容（2027-01-02 19:39/19:43 用户真机反馈）\n- 骑行铺满 + 顶部自然过渡：开始骑行后顶部铺到状态栏后面，状态栏高度内加白色→透明渐变遮罩（状态栏图标区纯白干净、地图/表盘从遮罩下沿柔和淡入，去上圆角不留硬边白角）；底部表盘格一直铺到手势导航条/屏幕最底并去掉下圆角。\n- 清除数据后首页不再是空白占位：仍显示完整的数据页仪表盘（今日训练/本周计划、骑行日历、年度统计、个人纪录、目标与挑战），没有骑行数据时各卡显示 0 / 未设置，只在「最近骑行」卡内给出空态提示。\n- 修复清除应用数据后开始骑行时状态栏没有骑行控制通知（无法在下拉通知栏暂停/继续/结束骑行）：Android 13+ 通知权限被重置为未授予，原代码从未运行时申请 POST_NOTIFICATIONS；现开始骑行显示常驻通知时若未授权会先弹系统授权框，授权后立刻补发通知；拒绝时会提示到系统设置开启通知。\n- 表盘所有尺寸单元格字号参考佳明等码表重新拉大：1×1 主数值 20→30、单位 9→12、AVG/MAX 统计 11→14、统计标签 8→9.5；1×2 约 42、2×2 封顶 56，大格右侧 AVG/MAX 列同步加宽；标题保持原字号不很大，附注小字略增，首页实时表盘与设置预览同步。",
   "publishedAt": "2027-01-02"
 }
