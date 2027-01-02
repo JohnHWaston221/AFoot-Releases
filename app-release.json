@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.147",
-  "versionCode": 149,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
+  "latestVersion": "0.3.148",
+  "versionCode": 150,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.147/AFoot-0.3.147-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.148/AFoot-0.3.148-arm64.apk"
   ],
-  "sha256": "126cfcc8fe2254c95dac8593997f9f141816feeb28b63feb61454647ff62f9c2",
-  "size": 149159671,
-  "releaseNotes": "0.3.147 更新内容（2027-01-02 18:xx 用户直反馈）\r\n- 月相卡月面升级为 1536×1536 更高清写实月球纹理：月海、环形山、第谷辐射纹与坑洼细节更清楚，月面显示放大到 204，减轻边缘暗化\r\n- 新增「天气地图」区：气温热力图、降水图、风场图、空气质量图四张卡片，与详情卡同宽同圆角同墨色排版；数据来自实况（气温/降水概率/风力风向/AQI），不伪造雷达瓦片\r\n- 天气地图卡片可点开详情页（参考 Apple 天气地图）：顶部四图层切换（气温/降水/风场/空气质量）、大图+地名胶囊+定位复位、颜色刻度图例、未来 12 小时时间轴（拖动 + 播放/暂停），沿用整页深蓝灰底/玻璃卡/统一字体墨色\r\n- 状态栏保护升级：列表上滑时状态栏区域用 100% 不透明天空同色实底遮罩（覆盖真实状态栏高度，兼容 viewPadding），滚动内容不再透出遮挡时间/电量\r\n- 修复 AQI 英文等级显示为中文等级，字体与排版统一",
+  "sha256": "0e4e0444ad23131e4c0b046809d3b0adb0cb90a41990b4af709fc755cf93a136",
+  "size": 149159667,
+  "releaseNotes": "0.3.148 更新内容（2027-01-02 19:0x 用户直反馈）\n- 修复更新下载最后阶段网速变慢、卡在最后一点点不动、最后报“分段下载失败”：\n  旧的 16 路大分段（每段约 9MB）先下完的分段会退出，最后往往只剩 1 路在啃剩余 9MB，总速度掉到单连接几十 KB/s，遇到差线路就卡 0 甚至重试耗尽失败；\n  现改为约 512KB 的小块（最多 256 块）动态调度：固定 16 路连接共享队列领块，哪路先下完就继续领下一块，尾段仍保持多连接并行，最后一块也只有约 0.5MB；\n  每块独立断点续传、独立低速看门狗重连、最多 3 轮自动续传，不再因尾块抖动整包失败。\n- 同时包含 0.3.147 更新：月相卡 1536 高清写实月面（环形山/月海更清楚、204px）；天气页新增天气地图四卡（气温/降水/风场/空气质量）并可点进详情页（图层切换/图例/未来 12 小时时间轴播放/定位复位）；状态栏区域 100% 不透明实底遮罩防上滑透出；AQI 等级中文显示。",
   "publishedAt": "2027-01-02"
 }
