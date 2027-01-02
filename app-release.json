@@ -1,15 +1,15 @@
 {
-  "latestVersion": "0.3.142",
-  "versionCode": 144,
-  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
+  "latestVersion": "0.3.143",
+  "versionCode": 145,
+  "apkUrl": "https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.143/AFoot-0.3.143-arm64.apk",
   "apkMirrors": [
-    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
-    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
-    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk",
-    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.142/AFoot-0.3.142-arm64.apk"
+    "https://ghproxy.net/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.143/AFoot-0.3.143-arm64.apk",
+    "https://gh-proxy.org/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.143/AFoot-0.3.143-arm64.apk",
+    "https://gh-proxy.com/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.143/AFoot-0.3.143-arm64.apk",
+    "https://ghfast.top/https://github.com/JohnHWaston221/AFoot-Releases/releases/download/v0.3.143/AFoot-0.3.143-arm64.apk"
   ],
-  "sha256": "8b6d9df88f003257ba3f0a533de57d7a38bc7733c110ed39382164c734acf967",
+  "sha256": "85e4a9644c931bf285d8002452699a27edd92e92a85e80ac06ba75cdd330dc33",
   "size": 141510347,
-  "releaseNotes": "0.3.142 更新内容（2027-01-02 15:36 直反馈 + 稳定性修复）\n- 「连接与设备」排版整理：去掉右上角看不懂的漏斗筛选按钮，进入页面默认扫描附近全部蓝牙设备\n- 识别到的胎压传感器固定排在「附近蓝牙设备」最上方「胎压传感器」分组，不用再滑到底；去掉「（1）·」这类计数和点号；点设备弹出「前轮 / 后轮」绑定\n- 删除下方重复的独立胎压卡和重复雷达行；胎压读数、目标胎压/报警范围、解绑合并到「我的传感器」的前/后轮胎压行，点行即可设置\n- 手机搜不到 ANT+ 胎压的说明：手机蓝牙只扫 BLE，ANT+ 胎压由码表端 ANT+ 协处理器直接接收并显示在码表表盘\n- 合并修复 Companion 会话断连时骑行等待者未清理导致 5 秒卡顿，以及天气云精灵缓存失败不可重试、离线语音并发初始化空等 60 秒\n- 新增连接与设备/胎压统一回归测试与英文文案同步",
+  "releaseNotes": "0.3.143 更新内容（2027-01-02 16:04 直反馈）\r\n- 天气页新增「月相」卡：写实月面（月海、环形山、第谷辐射纹、球面明暗与真实月相阴影），拖动滑条可查看未来 30 天光照变化、下次满月/新月\r\n- 月相卡沿用天气页同一卡片、字体与主文字颜色，不再出现灰字\r\n- 天气页排版修正：删掉「日落 18:12」后的圆点；倒计时与「日落」同色；主温度/°C/最高低温/体感同色；删掉「最高 / 最低」文字；「未来 24 小时」等分区右侧文字改主墨色\r\n- 天气数据源保持 Open-Meteo ECMWF IFS 0.25°（能见度/紫外线由辅助请求补齐），不伪造数据\r\n- 同时包含 0.3.142 连接与设备/胎压统一列表、ANT+ 说明与稳定性修复",
   "publishedAt": "2027-01-02"
 }
